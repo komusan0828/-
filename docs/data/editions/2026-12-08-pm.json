@@ -1,0 +1,1209 @@
+{
+ "id": "2026-12-08-pm",
+ "date": "2026-12-08",
+ "slot": "pm",
+ "label": "夜",
+ "generatedAt": "2026-12-07T19:14:17.779Z",
+ "intro": "みなさん、今日もお疲れ様です！平均年齢94歳のゲーム大会がギネスに認定されたほっこりニュースから、気になる給付金の話題まで、サクッと紹介しますね。",
+ "ai": true,
+ "categories": [
+  {
+   "id": "saitama",
+   "name": "埼玉",
+   "emoji": "📍"
+  },
+  {
+   "id": "fun",
+   "name": "ほっこり・話題",
+   "emoji": "😊"
+  },
+  {
+   "id": "politics",
+   "name": "政治",
+   "emoji": "🏛️"
+  },
+  {
+   "id": "economy",
+   "name": "経済",
+   "emoji": "💴"
+  },
+  {
+   "id": "world",
+   "name": "国際",
+   "emoji": "🌏"
+  },
+  {
+   "id": "society",
+   "name": "社会",
+   "emoji": "🏙️"
+  },
+  {
+   "id": "life",
+   "name": "くらし",
+   "emoji": "🛒"
+  },
+  {
+   "id": "business",
+   "name": "ビジネス",
+   "emoji": "💼"
+  },
+  {
+   "id": "science",
+   "name": "科学・IT",
+   "emoji": "🔬"
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-08-pm-0",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "中国副首相上海トップ兼任",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MSFo4LXZVSTA0RHl4dkYwaWt2RXNYbGJSU2xWV3hYUWwyeU8xUURxNVEzZDhqWVhwRURnLXctNS15eGk3V3BGZThkVUU4WnRoWVFGVjdFNA?oc=5",
+   "source": "埼玉新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T13:27:00.000Z",
+   "buzz": 8,
+   "top": false,
+   "summary": "中国の副首相が、上海市のトップである党書記を兼任することが決まりました。中国の重要都市である上海の動向が、今後のニュースでも注目されそうです。",
+   "points": [
+    "中国の副首相が上海のトップを兼任",
+    "主要都市の動きとして注目される"
+   ],
+   "why": "世界の主要都市のニュースとして、今後の経済や国際情勢に影響する可能性があります。",
+   "talk": "中国の副首相が上海のトップも兼任することになったらしいよ。",
+   "term": {
+    "word": "兼任",
+    "meaning": "一人で二つ以上の役職や仕事を兼ねて行うこと。"
+   },
+   "emoji": "中国"
+  },
+  {
+   "id": "2026-12-08-pm-1",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "『魔入りました！入間くん if Episode of 魔フィア』来年1月4日放送 キャラビジュアル解禁",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qbXJzYjFqWVp3elRvcTNXS2xmb2N6MDZVRExrWFBvSkFQQm5kSzhWVjhOYUdjRk5kQ2ZQRnpTNUZ1TWtpYk16REFpd21HUmdSTFJLeHphN3RjTG92UllzUTlKOWxOZmlTMjhYOHljdw?oc=5",
+   "source": "山陽新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-06T20:33:21.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "人気アニメ関連作品『魔入りました！入間くん if Episode of 魔フィア』が、来年1月4日から放送されることが発表されました。あわせてキャラクターの新しいビジュアルも公開され、ファンの間で期待が高まっています。",
+   "points": [
+    "来年1月4日から放送開始",
+    "キャラクタービジュアルが公開"
+   ],
+   "why": "冬休みの終わりや新年のテレビアニメ番組として、子どもと一緒に話題にできます。",
+   "talk": "アニメの『魔入りました！入間くん』の新作、来年1月4日から放送されるんだって！",
+   "term": null,
+   "emoji": "📺"
+  },
+  {
+   "id": "2026-12-08-pm-2",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "昼めし旅【栃木宇都宮＆埼玉所沢でアポなしご飯調査】",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNblMwNGJ6ZW96aGo0aE5VajkyS2IzNjJlSE9JazhuU25zVnJDTExoSWFxbVlCR3ZzbU54UGxIRm0tNWdWMmJRZU9UTXN2LXNhNjFSeV9KU0xndFdlcDgwbGp5ak9vTWFFcEZ5WC1raDNUX1FwdkFFUU1MU2NJWmFwaFpJd1R4aUxKek1mX3J1Yw?oc=5",
+   "source": "テレビ東京",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T16:51:49.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "テレビ東京の番組「昼めし旅」で、栃木県宇都宮市と埼玉県所沢市を舞台にしたアポなしご飯調査が放送されます。地元の人たちが普段どんなお昼ご飯を食べているのか、身近な食卓の様子が紹介されます。",
+   "points": [
+    "栃木宇都宮と埼玉所沢でアポなしご飯調査",
+    "地元の日常の昼ご飯を紹介"
+   ],
+   "why": "毎日の献立の参考にしたり、近隣地域の身近な食卓の様子を楽しんだりできます。",
+   "talk": "テレビの「昼めし旅」で所沢と宇都宮のお昼ご飯を調査するみたいだよ。何食べてるか気になるね！",
+   "term": null,
+   "emoji": "🍚"
+  },
+  {
+   "id": "2026-12-08-pm-3",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "川越ギャンブ郎 (@drDhNc21iw3tArT) on X",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1taVFkaVBScE95VlpGeUUxWEJfOERBem5naWJ6djdNZ05DelFHYk5LdFd4X1RkWmd4NjYw?oc=5",
+   "source": "Howl.Link",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T14:08:43.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "X（旧Twitter）上で「川越ギャンブ郎」というアカウントが更新されています。埼玉県の川越に関する話題などを発信している個人アカウントの情報です。",
+   "points": [
+    "X（旧Twitter）のアカウント紹介",
+    "川越に関する投稿を実施"
+   ],
+   "why": "SNS上の特定の地域関連アカウントとして、興味に合わせてチェックできます。",
+   "talk": "川越ギャンブ郎っていうSNSアカウントがあるみたいだよ。",
+   "term": null,
+   "emoji": "📱"
+  },
+  {
+   "id": "2026-12-08-pm-4",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "池袋暴走事故遺族 高校生に向け講演 埼玉 所沢",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RdHZTWkJ3WDB6SS0tQ2tqdkRGMWc2UFk3SXR5OHh3enVkcnF4WmJ5UWR5akNKbEhkajNBMXJMbmdzM1l4bThCbVZaZk1aZUtsSENUWjZ0N1BQNTZuNEVF?oc=5",
+   "source": "NHKニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T10:26:09.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "池袋の暴走事故で家族を亡くした遺族の方が、埼玉県所沢市で高校生に向けて講演を行いました。命の大切さや交通事故の悲しさを伝える内容です。悲しい事故を二度と繰り返さないために、若い世代へ交通安全の意識を高めてもらう取り組みが広がっています。",
+   "points": [
+    "池袋暴走事故の遺族が高校生へ講演した",
+    "所沢市で命の大切さや交通安全を訴えた"
+   ],
+   "why": "家族の登下校や自分の買い物など、身近な交通事故を防ぐ意識を高めるきっかけになります。",
+   "talk": "池袋の事故の遺族の方が高校生に講演したんだって。事故のない世の中になってほしいね。",
+   "term": null,
+   "emoji": "🚗"
+  },
+  {
+   "id": "2026-12-08-pm-5",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "埼玉県川越市からJリーグを目指す「COEDO KAWAGOE F.C」、株式会社Reと2026シーズンのサポートパートナー契約を締結",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4a01XWGhkQlJoWDIyWDI4a1gwUmU4LURQOXVjLWI4eEQ4U0xvdDNMR1MyZDYyU0JPejV4S2tYd3lUMldLRWJJMkw0V2xJbF9xQkY2OVE2ai00Um1HRnEybksyT0dWU1V5UHc?oc=5",
+   "source": "PR TIMES",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T09:00:02.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "埼玉県川越市からJリーグ参入を目指すサッカーチーム「COEDO KAWAGOE F.C」が、株式会社Reと2026シーズンのパートナー契約を結びました。地元のチームを企業が支えることで、地域の活性化やスポーツの盛り上がりが期待されています。",
+   "points": [
+    "川越からJリーグを目指すチームが企業と契約",
+    "2026シーズンに向けてサポートを受ける"
+   ],
+   "why": "地元のスポーツチームが活躍することで、地域全体が明るくなり街の応援ムードが高まります。",
+   "talk": "川越からJリーグを目指すサッカーチームがあるんだって！応援したくなるね。",
+   "term": {
+    "word": "サポートパートナー",
+    "meaning": "資金や活動の面でチームを支援・協力する企業や団体のことです。"
+   },
+   "emoji": "⚽"
+  },
+  {
+   "id": "2026-12-08-pm-6",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "画像12 / 15＞所沢駅直結の大型商業施設「グランエミオ所沢」がグランドオープン！駅構内もリニューアル",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14cjZjUE5uV1c2aExmamNlaGZoUU1UeDJ4NVJkWlI5WWx2VGlMWnBoWXBfVG15SE93Z1NtRVY5T2tQZFRLRnA2NnVOQ3dFb0Q2RUlDTldsWGhubWp6R3dadDVxLTNYUGVkMDZlTlBpdm9CUkJuOTdVUnU2WnFaN00?oc=5",
+   "source": "ウォーカープラス",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T08:56:41.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "所沢駅に直結した大型商業施設「グランエミオ所沢」がグランドオープンしました。これに合わせて駅の構内もリニューアルされています。駅を利用するついでに買い物がしやすくなり、お出かけや日々の暮らしがより便利になりそうです。",
+   "points": [
+    "所沢駅直結のグランエミオ所沢がオープン",
+    "駅構内も新しくリニューアルされた"
+   ],
+   "why": "駅直結で買い物が便利になると、仕事帰りや家族でのお出かけの選択肢が増えます。",
+   "talk": "所沢駅のグランエミオがオープンしたみたい！駅も綺麗になったみたいだし行ってみたいね。",
+   "term": null,
+   "emoji": "🛍️"
+  },
+  {
+   "id": "2026-12-08-pm-7",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "【危険動物】埼玉でクマ2頭が出没…周辺に行楽スポット さらにイノシシ5頭を目撃、1.5メートルの大型も 角あるシカ3頭も現れ、東京隣接市でも出没",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiSGJfdnd6cnMzZjc1dE1MZE81bnNtX3lLR2p4Y1V3QktQTHVJNDhMczNqN0JfYmc1cldPamJuSVdBbWluc1dmRmZhLUVqNFFCb0tJZnRqcTEzbVV2RF9BdVp0am8?oc=5",
+   "source": "埼玉新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T09:22:52.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "埼玉県内でクマ2頭やイノシシ5頭、シカ3頭などの野生動物が出没しました。中には1.5メートルほどの大きなイノシシも目撃されています。東京に隣接する市や行楽スポットの周辺でも見つかっており、近隣住民や観光客に注意が呼びかけられています。",
+   "points": [
+    "埼玉の行楽地付近などでクマやイノシシが出没",
+    "大型のイノシシやシカも目撃されている"
+   ],
+   "why": "身近な地域や出かけ先で野生動物に遭遇する危険があるため、安全対策への意識が必要です。",
+   "talk": "埼玉の行楽スポット近くでクマや大きなイノシシが出たらしいよ。出かける時は気をつけないとね。",
+   "term": null,
+   "emoji": "🐻"
+  },
+  {
+   "id": "2026-12-08-pm-8",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "平均年齢94歳の『鉄拳8』大会がギネス世界記録に認定！最年長103歳、高齢者施設をオンラインでつないだ大会は91歳が優勝",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rZkpsaFBYaHFZbE1MUDVNb0JSUnRBX2hubU9YUTY1dF9oLUtvYi1Fc2RZMWtyMWoyQ0VKU3ZyT3NLOFNvMUpkT2ZHZHBFV3NuVWE0alFXQVVhODREVG9SVVdRY3pVUQ?oc=5",
+   "source": "Game*Spark",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T02:00:03.000Z",
+   "buzz": 3,
+   "top": true,
+   "summary": "平均年齢94歳の高齢者たちが対戦格闘ゲーム『鉄拳8』で戦う大会が開かれ、「世界最高齢のesports大会」としてギネス世界記録に認定されました。大会は高齢者施設をオンラインでつないで行われ、103歳の選手も参加するなか、91歳の選手が見事優勝を果たしました。最高齢の参加者たちは力強いプレイで会場を大いに沸かせました。",
+   "points": [
+    "平均年齢94歳のゲーム大会がギネス世界記録に認定",
+    "最高齢103歳も参加し、91歳の選手が優勝",
+    "オンラインで高齢者施設同士をつないで対戦"
+   ],
+   "why": "おじいちゃんおばあちゃんたちがゲームを楽しむ姿は、将来のシニアライフの参考になりそうです。",
+   "talk": "平均年齢94歳のゲーム大会がギネスに載ったんだって！103歳の人も参加したらしいよ。",
+   "term": {
+    "word": "esports",
+    "meaning": "電子機器を使って対戦するスポーツ競技のこと。"
+   },
+   "emoji": "🎮"
+  },
+  {
+   "id": "2026-12-08-pm-9",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "海底火山に無数の卵が…深海に生息する珍しいエイの産卵を初めて映像に、巨大な産卵場を発見",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8taU5wdUJtd2FyZ280TjRVVFhWaG9JMWpaLWljU2I4MmkxX19GSHctNklkWTRqS2VoRWRtUVZUUFh5X3RpaFkwVm5fQi1IWVZXaEljT3kzVXRvbWtndTJz?oc=5",
+   "source": "ニューズウィーク日本版",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T12:37:52.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "カナダ沖の海底火山近くで、珍しいエイが産卵している巨大な場所が見つかり、その様子が初めて映像に収められました。温かい海水が湧き出る深海は、卵が孵化するのに最適な環境になっているようです。研究者たちも滅多に見られない貴重な光景に感動しており、深海の神秘的な生態を解明する大きな一歩として注目されています。",
+   "points": [
+    "カナダ沖の海底火山で珍しいエイの巨大な産卵場を発見",
+    "深海の産卵シーンを初めて映像で捉えることに成功",
+    "温かい水が湧き出る場所が卵の成長を助けている"
+   ],
+   "why": "めったに見られない深海生物のニュースは、子どもとの会話や自然への興味を深めるきっかけになります。",
+   "talk": "深海の海底火山で珍しいエイが卵を産んでいる映像が撮れたんだって、すごいよね！",
+   "term": {
+    "word": "孵化",
+    "meaning": "卵からヒナや赤ちゃんが生まれること。"
+   },
+   "emoji": "🌋"
+  },
+  {
+   "id": "2026-12-08-pm-10",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "長崎県のキャラクター「にゃーが」がご当地キャラクター賞を受賞",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45RDFiOEJFSkpvem5zZldJMEhtS2hRYi15ZUU0ZXhJRTdlb3VvSUdOWm4yNndWTm9TNVdkVmprZFVRZnl1Y1MtbFFFNTdEUThaUjBhaGpZd1FUczQ?oc=5",
+   "source": "共同通信PRワイヤー",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T06:36:53.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "長崎県の公式キャラクターである「にゃーが」が、ご当地キャラクターの魅力を伝える賞を受賞しました。にゃーがは長崎県の特徴や魅力を全国に発信する活動を行っており、その親しみやすい姿が評価されました。今回の受賞をきっかけに、さらに長崎の魅力を広めていくことが期待されています。",
+   "points": [
+    "長崎県のキャラ「にゃーが」がご当地キャラ賞を受賞",
+    "長崎の魅力を発信する活動が評価される",
+    "今後のさらなる活躍に期待が集まる"
+   ],
+   "why": "ご当地キャラのニュースを知っておくと、家族での旅行先選びや雑談の話題に役立ちます。",
+   "talk": "長崎県のキャラ「にゃーが」がご当地キャラの賞をとったらしいよ、かわいいね！",
+   "term": null,
+   "emoji": "🐱"
+  },
+  {
+   "id": "2026-12-08-pm-11",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "最高齢の太平洋無寄港横断 記録更新へ堀江さんヨット進水式",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5seElhWUZuNEVGUzllalp6emhERXRTeXFYeFFFb1RVamFJeHFRZUJraDQtUzVjQlc5VWplcGJhbkRfV3Rxc3lxeHpUa3A5eW1QaV9RVkNRLU9ZQ28?oc=5",
+   "source": "読売新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T02:55:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "最高齢での太平洋無寄港横断記録の更新を目指す堀江謙一さんの、新しいヨットの進水式が行われました。堀江さんはこれまでも冒険を続けてきましたが、今回さらに記録を塗り替えるべく挑戦します。新しい相棒となるヨットが無事に水面に浮かび、新たな挑戦への第一歩を踏み出しました。",
+   "points": [
+    "堀江さんが最高齢での太平洋無寄港横断に挑戦",
+    "挑戦に向けた新しいヨットの進水式が開催",
+    "記録更新を目指して新たな航海へ出発"
+   ],
+   "why": "年齢に負けず挑戦し続ける姿は、日々の生活に勇気や元気を与えてくれます。",
+   "talk": "堀江謙一さんが最高齢で太平洋を渡るために新しいヨットを作ったんだって、元気だよね！",
+   "term": {
+    "word": "進水式",
+    "meaning": "新しく作った船を初めて水に浮かべるときに行う儀式のこと。"
+   },
+   "emoji": "⛵"
+  },
+  {
+   "id": "2026-12-08-pm-12",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "高市首相は「世界一パワフルな女性」 米誌フォーブスが100人選出",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zRVR4cno4d1NIbEd1S2pERnRZZUh0bloyZllTMzROb01YZlltRUxuTXRCbURlWTFVX0p5ZDRFOGozWERad181Z0VlQ1VlQy1UTFpvVFZtVXdXQUQtcXR1RVZCMElOLVlfZTJuMg?oc=5",
+   "source": "日本経済新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T18:40:10.000Z",
+   "buzz": 5,
+   "top": true,
+   "summary": "アメリカの有名経済誌フォーブスが毎年発表している「世界で最もパワフルな女性100人」に、高市首相が選ばれました。世界中の政治家や経営者などの中から選出されたものです。日本の首相として存在感を示したことが評価されたとみられます。",
+   "points": [
+    "米誌フォーブスが「パワフルな女性100人」を発表",
+    "日本の高市首相もその一人に選ばれた"
+   ],
+   "why": "日本の女性リーダーが世界から注目されているという、誇らしいニュースです。",
+   "talk": "ねえ知ってた？高市首相がアメリカの雑誌で「世界でパワフルな女性」に選ばれたんだって！",
+   "term": null,
+   "emoji": "👑"
+  },
+  {
+   "id": "2026-12-08-pm-13",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "反首相派、組閣完了を報告 イスラエル、信任投票へ",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZaDN6cVA5Yk4xbHdKcElOSDkwUHZQOUZnd1pCVHJCWUZKRzU2THpOeDU4NTBVaFJxUnBfcXBoM3FWZVF1WVdVSjhtN003LVFWd3hEQjRkdlozZkE?oc=5",
+   "source": "山陰中央新報デジタル",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T19:00:00.000Z",
+   "buzz": 4,
+   "top": false,
+   "summary": "イスラエルで、首相に反対するグループが新しい内閣のメンバーを決め、報告を行いました。今後は、この新しい体制でいいかどうかを決める議会の信任投票に進むことになります。政治の大きな節目を迎えています。",
+   "points": [
+    "イスラエルで反首相派が新しい組閣を完了",
+    "今後は議会での信任投票へ進む"
+   ],
+   "why": "海外の政治の動きですが、世界の情勢や経済にも影響を与える可能性があります。",
+   "talk": "イスラエルで反対派が新しい組閣を終えて、信任投票になるらしいよ。",
+   "term": {
+    "word": "組閣",
+    "meaning": "内閣総理大臣が新しい内閣のメンバー（大臣）を選ぶこと。"
+   },
+   "emoji": "🏛️"
+  },
+  {
+   "id": "2026-12-08-pm-14",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "所得連動給付 最大28万円 首相表明 29年度以降 4人家族",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kTkFVcUF2Y3NSemFPOVNPeUJDa2Q5QTNVMzhJVHZvNWQzcHd5LVd5N0N3NTNDR0RSMmFQVkN0RjVfSzhJTURGaVlBQkdoT3hfZXNtNnBLYjhzYWdUdEE?oc=5",
+   "source": "沖縄タイムス社",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T18:58:00.000Z",
+   "buzz": 4,
+   "top": false,
+   "summary": "首相は、収入に応じて支給額が変わる「所得連動給付」を導入する方針を表明しました。2029年度以降の実施を目指しており、4人家族の場合は最大で28万円が給付される見込みです。家計への支援として期待されています。",
+   "points": [
+    "収入に応じた給付金を2029年度以降に実施へ",
+    "4人家族なら最大で28万円支給の方向"
+   ],
+   "why": "将来的にまとまった給付金がもらえるかもしれず、我が家の家計にも直接関わってきます。",
+   "talk": "2029年度から収入に合わせた給付金が出て、4人家族で最大28万円になるかもしれないんだって！",
+   "term": {
+    "word": "所得連動給付",
+    "meaning": "人の収入（所得）の多さに合わせて、もらえる金額が変わる手当のこと。"
+   },
+   "emoji": "💰"
+  },
+  {
+   "id": "2026-12-08-pm-15",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "中国 張国清副首相が上海市党委員会書記を兼任へ 前任の陳吉寧氏は事実上の更迭 「重大な規律違反の疑い」で調査",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ScFp0c1hEWUwyWkNwRjBxUXNySVhDYXVrWjUzajVTM3VMYjBlLUR6Y0lvNnpkaFR2TWVUa0EyWHJzNlVSQXpLR050ZFNXbV90OFVxNmlFTUdKcGwtNzZPZDlxLXZtQW9iN2h2dnBiTWtqeFN5YTFEN19DMUY1T0E?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T16:19:48.000Z",
+   "buzz": 4,
+   "top": false,
+   "summary": "中国で人事の大きな動きがありました。張国清副首相が上海市のトップである党委員会書記を兼任することになりました。前任の陳吉寧氏は「重大な規律違反の疑い」で調査を受けており、事実上の更迭とみられています。",
+   "points": [
+    "中国の張副首相が上海トップの書記を兼任へ",
+    "前任者は規律違反の疑いで調査され更迭か"
+   ],
+   "why": "隣国である中国の政治トップの交代は、今後の日中関係にも影響するかもしれません。",
+   "talk": "中国の上海トップが違反の疑いで事実上クビになって、副首相が兼任するらしいね。",
+   "term": {
+    "word": "更迭",
+    "meaning": "会社や組織で、役職についている人を辞めさせて別の人に替えること。"
+   },
+   "emoji": "🇨🇳"
+  },
+  {
+   "id": "2026-12-08-pm-16",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "アイゼンコット氏、イスラエル新政権樹立の準備整ったと大統領に報告",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWWE81Q1BfSExNX3hjdmM5ajNxdFhUQk8zTHdndXBfVXczNVJSRmdIRmpaQlY4bmtLNm9tTlVzSEtNMkM5bXBwWUhMU2xkUTJhR1ZOWUxsQ0ttN0hnTk5zRNIBZkFVX3lxTE5fTmtiNDlGWEtXLXhuYmZPVTFlSGhLUUpvSlVObzVEOXpiUTV2cnpKOW1QelJnTmJvYk0wN1RoQl9vencybWkzbW9taTRTZjJvMmZrMUlIMjkzVkxpb1VvV2RmT0hZUQ?oc=5",
+   "source": "BBC",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T03:11:52.000Z",
+   "buzz": 4,
+   "top": false,
+   "summary": "イスラエルのアイゼンコット氏が、新しい政府をつくる準備ができたと大統領に報告したことがBBCの報道でわかりました。今後の政局の動きが注目されています。",
+   "points": [
+    "アイゼンコット氏が新政権樹立の準備を報告",
+    "大統領へ向けて状況が伝えられた"
+   ],
+   "why": "中東の政治の動きは、私たちの生活や世界情勢に大きな影響を与えることがあります。",
+   "talk": "イスラエルで新しい政府ができるかもしれないってニュースで言ってたよ。",
+   "term": {
+    "word": "政権樹立",
+    "meaning": "新しく国の政治を行う政府をつくることです。"
+   },
+   "emoji": "🏛️"
+  },
+  {
+   "id": "2026-12-08-pm-17",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "スペースXとテスラが経営統合の協議打ち切り 条件合意できず",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261208de88069",
+   "source": "NHK",
+   "desc": "アメリカの実業家、イーロン・マスク氏がともにCEOを務める、宇宙開発やAI事業を展開する「スペースX」と、EV＝電気自動車メーカー「テスラ」は、経営統合に向けた協議を打ち切ったと発表しました。実現すれ…",
+   "img": "",
+   "time": "2026-12-07T18:50:44.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "実業家のイーロン・マスク氏が経営する宇宙開発会社「スペースX」と電気自動車メーカー「テスラ」が、経営統合に向けた話し合いを中止したと発表しました。話し合いの条件で合意できなかったことが理由です。もし実現していれば巨大な企業が誕生すると注目されていましたが、今回の統合は見送られることになりました。",
+   "points": [
+    "スペースXとテスラの経営統合が中止に",
+    "条件が折り合わず協議を打ち切り",
+    "イーロン・マスク氏が率いる巨大企業同士の動き"
+   ],
+   "why": "世界的な大企業やAI技術のニュースは、今後の景気や私たちが使う技術の未来にも関わってきます。",
+   "talk": "テスラとスペースXの会社が統合する話、条件が合わなくてやめたらしいね。",
+   "term": {
+    "word": "EV",
+    "meaning": "電気をエネルギーにしてモーターで走る電気自動車のこと。"
+   },
+   "emoji": "🚀"
+  },
+  {
+   "id": "2026-12-08-pm-18",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "エヌビディア、「デスクロス」接近 10-Q提出遅延と中国審査が株価の重荷に",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HTzFqWEtLNVpZMTNXdlRsQ3B0Nl8yOXA5aUowNVRMRTE0bzZNVk5kRUd2Tnppd185MXZVT0JZeTdheXh6UFhaeFgyaVlmVjdQRmNfNlRyam1oekUzVF9oNFFkVV9sN0R6SnVERFExNFZZeGtq?oc=5",
+   "source": "BigGo ファイナンス",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T17:05:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "半導体大手エヌビディアの株価について、値下がりのサインとされる「デスクロス」が近づいていると報じられました。書類提出の遅れや中国での審査が、株価の重荷になっているようです。",
+   "points": [
+    "エヌビディアの株価に値下がりの兆候",
+    "書類提出の遅れなどが影響"
+   ],
+   "why": "世界的に有名なIT企業の株価の動きは、日本の株価や景気にも影響することがあります。",
+   "talk": "半導体で有名なエヌビディアの株価、ちょっと心配な動きがあるみたいだね。",
+   "term": null,
+   "emoji": "📈"
+  },
+  {
+   "id": "2026-12-08-pm-19",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "ＡＩと貿易再編、物価情勢に相反する影響＝デコスＥＣＢ次期総裁候補",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Nckh6UUpVc0JSYzZvQ01WbHhWVm85T0dHTW1ZWlFZMDA0U0tzOG9PTWdWNlRwdFBPOTZxa1U5NEFQbm5XcDdoVHI4WldDandBTVl4cDhSMGk3WDczSnkxV3VBN1hjUGU4Tm9nZnVMamxfS1NOTElQcFlmcHNmZw?oc=5",
+   "source": "Reuters",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T16:14:30.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "欧州中央銀行（ECB）の次期総裁候補であるデコス氏が、AIの普及と世界の貿易の仕組みが変わる動きについて発言しました。これらは物価に対して、上がる方向と下がる方向の正反対の影響をそれぞれ与える可能性があるとしています。",
+   "points": [
+    "AI普及と貿易の再編が物価に影響",
+    "物価を上げる要素と下げる要素が混在"
+   ],
+   "why": "世界的なAIの広がりや貿易の変化は、回り回って私たちが買う商品の値段にも影響します。",
+   "talk": "AIが広まると、物価が上がったり下がったり色んな影響があるらしいよ。",
+   "term": null,
+   "emoji": "🤖"
+  },
+  {
+   "id": "2026-12-08-pm-20",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "ゴールドマン、円ロング維持推奨－日銀タカ派リスクを市場は過小評価",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vRU1tYWFxWm1XcmVlVV9vbHpLRV9tQXRNUFlOSGlCS213Qjl2ejYwYVZHd2NNb1QwVURGUkFhQmRrdVQwZFliTnFmNFpnenFmdk9kS2x4WXV1OFVYeWIzS1Q0TmozOEZBVXJWMjk0amw3YTNWR2R3?oc=5",
+   "source": "Bloomberg",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T18:36:54.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "大手金融企業のゴールドマン・サックスが、今後「円高」が進むと見込んだ投資姿勢を維持するよう勧めています。市場は日本銀行が利上げなどに積極的になるリスクを甘く見ている、と分析しているようです。",
+   "points": [
+    "ゴールドマンは円高が進む予測を維持",
+    "日銀の今後の動きを市場が甘く見ていると分析"
+   ],
+   "why": "円高や円安の動きは、食品や日用品などの輸入価格に直結し、家庭のやりくりに大きく影響します。",
+   "talk": "プロの予測では、これからも円高が進むかもしれないって言われているみたいだよ。",
+   "term": null,
+   "emoji": "💴"
+  },
+  {
+   "id": "2026-12-08-pm-21",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "花王 パーム油の海外調達先めぐり 第三者機関調査受け見解公表",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261207de88041",
+   "source": "NHK",
+   "desc": "日用品大手の花王は、香港の投資ファンドが環境や人権上の問題を指摘していた原材料のパーム油などの海外の調達先について、第三者機関による調査結果を受けた見解を公表しました。",
+   "img": "",
+   "time": "2026-12-07T14:42:14.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "日用品大手の花王は、洗剤や化粧品などに使われるパーム油などの海外調達先について、第三者機関による調査結果を受けた見解を発表しました。香港の投資ファンドから、環境破壊や人権侵害の問題があるのではないかと指摘を受けて調査を行っていたものです。企業が使う材料が環境や人権に配慮されているか、国際的な注目が集まっています。",
+   "points": [
+    "パーム油などの海外調達先に関する見解を発表",
+    "投資ファンドから環境や人権の課題を指摘されていた",
+    "第三者機関が調査を行い、その結果を受けたもの"
+   ],
+   "why": "普段使っている洗剤や日用品が、環境や人権に配慮して作られているかに関わってきます。",
+   "talk": "花王が洗剤とかに使うパーム油の仕入れ先について、調査結果の見解を出したらしいよ。",
+   "term": {
+    "word": "パーム油",
+    "meaning": "アブラヤシから採れる植物油で、洗剤や食品などに幅広く使われています。"
+   },
+   "emoji": "🧴"
+  },
+  {
+   "id": "2026-12-08-pm-22",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "エヌビディア問題での「トランプ大統領の政策は絶対に妥当」 ホワイトハウス新報道官に就任のウォルツ国連大使が主張",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uTEd6ZlBuOXEySU9tU19CaEUybVJYUksxU0VtQ19Nc25XWkFxZkxBOXV3eUwzNldlUS1tdVZlazA5bzd4Z2gzM3g2eVA2clRiNHRJUUo0NUp1b0xiWmREWlhrVUdlcUs0aEkwSFRJbkFTR25PQU9rTjk0UGJ3bnM?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-06T22:12:39.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "ホワイトハウスの新報道官に就任したウォルツ国連大使が、エヌビディアをめぐるトランプ大統領の政策について「絶対に妥当だ」と主張しました。米国の外交や安全保障を担う立場からの発言として注目を集めています。今後の米国の動きや国際社会への影響が気になるところです。",
+   "points": [
+    "ウォルツ国連大使が新報道官に就任",
+    "トランプ大統領の政策を「妥当」と主張",
+    "エヌビディアに関する問題での発言"
+   ],
+   "why": "アメリカのトップの動きは、巡り巡って私たちの生活や世界の経済に大きな影響を与えることがあるからです。",
+   "talk": "トランプ大統領の政策について、新しい報道官が「絶対に妥当」って主張したらしいね。",
+   "term": {
+    "word": "報道官",
+    "meaning": "政府や組織の意見をまとめて公式に発表する役割の人。"
+   },
+   "emoji": "🇺🇸"
+  },
+  {
+   "id": "2026-12-08-pm-23",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "海外の有望投資先 1位インドが5年連続 ただ収益面では課題も",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261207de87948",
+   "source": "NHK",
+   "desc": "海外に進出している日本企業に今後、どの拠点が有望かを尋ねた調査で、インドと回答した割合が6割を超え、5年連続で1位となりました。ただ、インドの拠点について営業利益率が高いと答えた割合は2割に満たず、収…",
+   "img": "",
+   "time": "2026-12-07T10:15:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "日本の企業を対象にした調査で、今後有望な投資先としてインドが6割超の支持を集め、5年連続で1位になりました。一方で、インドに進出した企業のなかで営業利益率が高いと答えたのは2割に満たず、しっかり利益を出すことには課題も残っています。大企業だけでなく、中小企業の進出後押しなども今後の注目ポイントです。",
+   "points": [
+    "海外進出の有望投資先でインドが5年連続1位",
+    "選んだ企業の割合は6割を超える",
+    "利益を出すことには課題も残る結果に"
+   ],
+   "why": "世界で人気の投資先や企業の動きを知ることで、これからの世界経済のトレンドや私たちの仕事への影響が見えてきます。",
+   "talk": "海外への投資先としてインドが5年連続で1位みたいだけど、利益を出すのは意外と難しいんだってね。",
+   "term": {
+    "word": "営業利益率",
+    "meaning": "売上高のうち、本業でどれだけ利益を出せたかの割合を示す数値。"
+   },
+   "emoji": "🇮🇳"
+  },
+  {
+   "id": "2026-12-08-pm-24",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "フランス「国民連合」のルペン氏、メローニ伊首相と会談…大統領選勝利を見据え「右派連携」模索か（読売新聞オンライン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CZ2tJX2hsdDVQSE5hSW5wdUMzZ3JXNHZxamt0Q1dCR1hDUkFza1pvUTRDYXJBdEJMNlZVeHVqVFpDU2EyMEstOUtJelhNeEdHeDgxT0trcDQzN01RdXVZMlhlX0ROSzc5S3RfaHZvRTg0VnFSNlZ0RGFCSGxWYm8?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T13:11:28.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "フランスの政党「国民連合」のルペン氏が、イタリアのメローニ首相と会談を行いました。フランスの大統領選での勝利を見据えて、右派の政党同士で連携を深めるねらいがあるのではないかと見られています。ヨーロッパの政治の枠組みがどう変わっていくのか、今後の動きに注目が集まっています。",
+   "points": [
+    "フランスのルペン氏がイタリアの首相と会談",
+    "大統領選の勝利を見据えた動きとみられる",
+    "右派の連携を模索しているもよう"
+   ],
+   "why": "海外の政治の大きな変化は、日本の外交やこれからの国際ニュースの方向性に深く関わってきます。",
+   "talk": "フランスのルペン氏がイタリアの首相と会談して、右派で協力しようとしているみたいだよ。",
+   "term": {
+    "word": "右派",
+    "meaning": "政治の考え方のひとつで、伝統や秩序、国益を大切にする傾向の強い立場。"
+   },
+   "emoji": "🇫🇷"
+  },
+  {
+   "id": "2026-12-08-pm-25",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "イスラエル“新政権の信任投票10日にも”現地メディア",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261207de87431",
+   "source": "NHK",
+   "desc": "イスラエルでは、最大野党のアイゼンコット党首が率いる新しい政権の信任投票が10日にも行われる見通しだと現地メディアが伝えていて、アイゼンコット氏が賛成多数を得てネタニヤフ首相の退任につながるのかが焦点…",
+   "img": "",
+   "time": "2026-12-07T09:58:06.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "イスラエルでは、最大野党のアイゼンコット党首が率いる新しい政権の信任投票が10日にも行われる見通しとなりました。現地メディアが伝えたもので、アイゼンコット氏が賛成多数を得られるかどうかがポイントです。長年続くネタニヤフ首相の政権から交代につながるのか、現地での大きな焦点となっています。",
+   "points": [
+    "新政権の信任投票が10日にも行われる見通し",
+    "最大野党のアイゼンコット党首が率いる",
+    "ネタニヤフ首相の退任につながるかが焦点"
+   ],
+   "why": "中東地域の政治の安定は、世界全体の平和や私たちの暮らしにもさまざまな形で影響を与えます。",
+   "talk": "イスラエルで新しい政権の信任投票が近く行われて、首相が代わるかもしれないんだってね。",
+   "term": {
+    "word": "信任投票",
+    "meaning": "議会などが、現在のリーダーや政権にそのまま任せてよいかを判断するための投票。"
+   },
+   "emoji": "🇮🇱"
+  },
+  {
+   "id": "2026-12-08-pm-26",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "中国外務省 ホーム突き落としは「悲劇」「反日教育存在せず」",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261207de87941",
+   "source": "NHK",
+   "desc": "中国外務省の報道官は、先月、東京・中央区の駅のホームで女子大学生が突き落とされ死亡し中国籍の容疑者が逮捕された事件について「誰も見たくない悲劇だ」と述べ、遺憾の意を示しました。一方、事件をめぐり、東京…",
+   "img": "",
+   "time": "2026-12-07T09:40:01.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "先月、東京・中央区の駅ホームで女子大学生が線路に突き落とされて亡くなり、中国籍の容疑者が逮捕された事件について、中国外務省の報道官が言及しました。「誰も見たくない悲劇だ」と述べ、亡くなった方に対して遺憾の意を示しています。また、一部で指摘されている反日教育の存在については否定的な見解を示しました。日々のニュースとして、今後の捜査の行方が注目されています。",
+   "points": [
+    "東京の駅ホームで女子大学生が突き落とされ死亡した事件について中国外務省が言及",
+    "報道官は「誰も見たくない悲劇だ」と述べ、遺憾の意を示した",
+    "事件をめぐり指摘されている反日教育の存在については否定した"
+   ],
+   "why": "治安や安全に関わる痛ましい事件は、私たちの身近な電車の利用時などにも通じる問題として気になりますね。",
+   "talk": "ニュースで見たんだけど、中国の外務省が東京の駅での事件について「悲劇だ」ってコメントしたらしいね。",
+   "term": {
+    "word": "遺憾",
+    "meaning": "期待通りにならず残念に思うこと。不満や気の毒に思う気持ちを表す言葉です。"
+   },
+   "emoji": "🚉"
+  },
+  {
+   "id": "2026-12-08-pm-27",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "2027年度の防衛費 10兆円超で調整",
+   "link": "https://news.yahoo.co.jp/pickup/6605423?source=rss",
+   "source": "Yahoo!ニュース",
+   "desc": "政府は2027年度防衛省予算案の規模を、過去最大の10兆円超とする調整に入った。概算要求では約8兆9千億円としていたが、ミサイル誘導に活用する「戦術AI（人工知能）衛星」の実証機試作など、金額を示さ",
+   "img": "",
+   "time": "2026-12-07T14:05:33.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "政府は、2027年度の防衛省予算案の規模を過去最大の10兆円超とする調整に入りました。当初の概算要求から金額を示さない事業などを認めて増額し、ミサイル誘導のためのAI衛星の試作などを進める方針です。さらに、他国との防衛協力を進める新しい組織の新設も予定されています。",
+   "points": [
+    "2027年度の防衛費が10兆円超えで調整中",
+    "AI衛星の試作などにより予算が大きく増える",
+    "他国との協力を担当する新しい組織も新設へ"
+   ],
+   "why": "私たちの税金が使われる防衛費が過去最大になることで、他の公共サービスや暮らしへの影響が気になりますね。",
+   "talk": "2027年度の防衛費って、10兆円を超える規模で調整されているらしいよ。",
+   "term": {
+    "word": "防衛費",
+    "meaning": "国の安全や自衛隊の活動を守るために使われる、装備品や人件費などの予算のことです。"
+   },
+   "emoji": "🛡️"
+  },
+  {
+   "id": "2026-12-08-pm-28",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "麻生コンクリートのJIS不適合コンクリ 学校校舎など13件で使用",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261207de87965",
+   "source": "NHK",
+   "desc": "福岡県の麻生コンクリート工業がJIS＝日本産業規格に不適合の生コンクリートを出荷していた問題で、福岡市は学校の校舎など市が発注した13件の工事でJISに不適合のコンクリートが使われていたことを明らかに…",
+   "img": "",
+   "time": "2026-12-07T11:02:58.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "福岡県の会社がJIS規格に合わないコンクリートを出荷していた問題で、福岡市は学校の校舎など市が発注した13件の工事でそれが使われていたと発表しました。子どもたちが毎日通う学校の建物だけに、安全面での心配や今後の対応が気になるところです。",
+   "points": [
+    "規格外のコンクリートが学校校舎など13件で使用された",
+    "福岡市が調査して事実を明らかにした"
+   ],
+   "why": "子供たちが使う学校の校舎に規格外の材料が使われていたとなると、建物の安全性や今後の調査がとても心配になりますね。",
+   "talk": "福岡の学校の校舎で、規格に合わないコンクリートが使われていたってニュースで見たよ。",
+   "term": {
+    "word": "JIS",
+    "meaning": "日本の工業製品の品質や規格が、一定の基準を満たしていることを示す国の基準のことです。"
+   },
+   "emoji": "🏫"
+  },
+  {
+   "id": "2026-12-08-pm-29",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "中国に過剰納税 共同通信が認める",
+   "link": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
+   "source": "Yahoo!ニュース",
+   "desc": "共同通信社が中国政府に対して、約1000万円分の税金を過剰に支払った末、返還を求めない方針であることが分かった。「 週刊文春 」の取材に、同社の沢井俊光社長が「経営判断です」などと述べ、事実関係を認",
+   "img": "",
+   "time": "2026-12-07T13:05:14.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "共同通信社が中国政府に対して、約1000万円分の税金を多く払いすぎていたことが分かりました。同社は払いすぎた税金の返還を求めない方針を示しており、社長も経営判断であると事実関係を認めています。",
+   "points": [
+    "共同通信社が中国に約1000万円の税金を過剰に支払っていた",
+    "会社側は税金の返還を求めない方針を認めた"
+   ],
+   "why": "海外でビジネスや活動をする際のお金の管理や税金の仕組みは、会社にとっても大きな問題ですね。",
+   "talk": "共同通信社が中国に税金を1000万円多く払っちゃって、返還も求めない方針なんだってさ。",
+   "term": {
+    "word": "過剰納税",
+    "meaning": "本来払うべき額よりも、多く税金を支払ってしまっている状態のことです。"
+   },
+   "emoji": "💴"
+  },
+  {
+   "id": "2026-12-08-pm-30",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "京都男児殺害 来年1/18に初公判",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kV3RpODRkVHU5TDBPSU5McWIyMWJpYV9qSjlqcGhRZkNTNlFnS2lidHk3MlBfUnNuRE94YUkzYVZwLWZqbUFjQkNsRHJ5Z1dt?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T12:59:59.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "京都で男児が殺害された事件について、来年の1月18日に初公判が開かれることになりました。事件の詳しい経緯や真相が法廷でどのように語られるのか、今後の裁判の行方に注目が集まっています。",
+   "points": [
+    "京都の男児殺害事件の初公判が決まった",
+    "日程は来年1月18日を予定している"
+   ],
+   "why": "痛ましい事件の裁判が始まることで、事件の真相が明らかになり、再発防止につながることを願いたいですね。",
+   "talk": "京都の男児殺害事件、来年の1月18日に初公判が開かれるらしいよ。",
+   "term": {
+    "word": "初公判",
+    "meaning": "裁判の最初に行われる法廷のことで、被告人が罪を認めているかなどが話し合われます。"
+   },
+   "emoji": "⚖️"
+  },
+  {
+   "id": "2026-12-08-pm-31",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "公費訪中、蔵内氏「専決」で強行 事務局反対「県民に説明難しい」（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWMWtvNzhlRVNjazlqQ1dtRll0SjdDX21KZE5fcTlBRjFSbTEybGRHVF92VlVJcENJb0lYa3MzdHpyYlZ5dUNaYVBCLXNxZl9yZ25ZQkpkUDBsT21Sa0hrWkN1amEzblJiWnBXR2I1MVh1X1I5Y01fVERjU1BjaVU?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T12:11:33.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "福岡県の蔵内勇夫氏が、事務局の反対を押し切って公費による中国訪問を強行していたことが分かりました。事務局からは「県民に説明するのが難しい」と慎重な意見が出ていましたが、独断を意味する「専決」という形で進められました。税金を使うことだけに、しっかりとした説明が求められますね。",
+   "points": [
+    "事務局の反対を押し切って公費での中国訪問を強行した",
+    "「専決」という形で手続きが進められた",
+    "県民への説明が難しいと事務局は懸念していた"
+   ],
+   "why": "税金が使われる公的な活動だからこそ、納得できる説明がほしいですよね。",
+   "talk": "福岡県の人が、反対を押し切って公費で中国に行ったってニュース見た？",
+   "term": {
+    "word": "専決",
+    "meaning": "本来なら会議などで決めるべきことを、担当者が自分一人の判断で決めてしまうことです。"
+   },
+   "emoji": "✈️"
+  },
+  {
+   "id": "2026-12-08-pm-32",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "帝王切開は現金給付上乗せ 出産基本単価55万円程度 無償化で厚労省検討、年内にも決定",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40WmVHRFhkRjZoZ3l6aDlkOWRxb1A4SVNoYV9NQTlUdWt0ZllYZTBZOFRUR0E3cUtZTjF6SkFSM3F2dnpaMzBaQmNDZ3VtbEVhaGpjMzZTRmxrNFpjME5jNk83WG9Nd0ItVHdncXMxUThRemMxOVE?oc=5",
+   "source": "産経ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T12:34:30.000Z",
+   "buzz": 6,
+   "top": true,
+   "summary": "厚生労働省は、出産にかかる費用を補う出産育児一時金の無償化に向け、帝王切開などの異常分娩の場合に出産基本単価を55万円程度に引き上げ、現金を上乗せする検討に入りました。年内にも正式に決定される見通しです。自己負担を減らし、子育て世帯の経済的な不安を軽くするねらいがあります。",
+   "points": [
+    "帝王切開などの異常分娩で現金を上乗せ支給する方針",
+    "出産の基本単価は55万円程度とする方向で検討",
+    "厚生労働省が年内にも正式に決定する見込み"
+   ],
+   "why": "出産費用は家計の大きな負担なので、自己負担が減るかもしれないこの動きはとても気になりますね。",
+   "talk": "帝王切開のときに出産の基本単価が55万円程度になって現金も上乗せされるらしいよ。",
+   "term": {
+    "word": "帝王切開",
+    "meaning": "お腹と子宮を切って、手術で赤ちゃんを取り出す出産方法のことです。"
+   },
+   "emoji": "👶"
+  },
+  {
+   "id": "2026-12-08-pm-33",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "【速報】給付対象3400万人、年収上限480万円",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jWTVwajV2b2syeXJNeHFfeVM1QVA5MmVfTnVzckFpd0RONEhncm96Tk9LRHk1SFhsa1B6MnFleDY5Yjh4MlItazQ3WQ?oc=5",
+   "source": "47NEWS",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T08:05:21.000Z",
+   "buzz": 5,
+   "top": false,
+   "summary": "新たな給付金の対象者が約3400万人となり、年収の上限が480万円とすることが分かりました。多くの子育て世帯や低所得層の家計を支援するための仕組みとして、政府で検討が進められています。私たちの生活に直接関わる大きなお金の動きだけに、今後の詳細が注目されます。",
+   "points": [
+    "新たな給付金の対象者は約3400万人規模になる",
+    "年収の上限は480万円に設定される方向"
+   ],
+   "why": "年収上限が480万円となると、パートで働く私たちや身近な家庭が対象に入るか気になりますね。",
+   "talk": "新しい給付金って、対象者が約3400万人で年収上限は480万円になるって知ってた？",
+   "term": null,
+   "emoji": "💴"
+  },
+  {
+   "id": "2026-12-08-pm-34",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "所得連動給付、世帯最大で28万円 予算は2兆円台後半に＝高市首相",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSVpsVHQ3Rm9uY2JKUnQ0Qm0tRkQwV1R3dUNiUV92VVFZQVQxaDBvcU5RTWRQcjlOSEN1ckxMVUMza3N2T09ZbXJ0OFA2UkNRdFZBandVT2x0NUJKdU14QTdPTmwzbGQya01CaGgtajljVjE2R1Rhd2U4VDNHbkZPbDRtUQ?oc=5",
+   "source": "Reuters",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T08:49:20.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "高市首相は、所得に応じて支給される所得連動給付について、世帯で最大28万円とする方針を示しました。これに伴う全体の予算規模は2兆円台後半にのぼる見通しです。物価高などで家計のやりくりが大変な中、どれくらい家計の助けになるのか気になるところです。",
+   "points": [
+    "所得連動給付は1世帯あたり最大で28万円になる",
+    "全体の予算規模は2兆円台後半になる見通し",
+    "高市首相が方針を明らかにした"
+   ],
+   "why": "世帯で最大28万円の給付があれば、日々のやりくりや急な出費の大きな助けになりますね。",
+   "talk": "所得連動給付って世帯で最大28万円ももらえるようになるみたいだよ。",
+   "term": {
+    "word": "所得連動給付",
+    "meaning": "収入の多さに応じて、もらえるお金の額が変わる仕組みのことです。"
+   },
+   "emoji": "💰"
+  },
+  {
+   "id": "2026-12-08-pm-35",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "遺族厚生年金は2028年4月1日から、子のない60歳未満の配偶者は男女とも原則5年に。共働きで年収850万円以上でも有期給付の対象（LIMO）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OTnVYbEcxWGMyLUNSRzlobkgzNzVpZms5dnR4V3hmXy1sLXR3Wk1tdmpCbHlIWXRrXzNIT0tGa2hmTXRHcnhoZjdvUlZRc1NJdHR0bklxYm01TG5hWC0xelpLYTFFc2tyTFdzZE5GMDdlbE1YQ3F2d3o5Q0RhbFE?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T11:05:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "遺族厚生年金の見直しにより、2028年4月1日から、子のない60歳未満の配偶者は男女ともに原則として5年間の期限付きの給付に変更されます。共働きで年収850万円以上の場合でも、この有期給付の対象に含まれることになります。将来の年金制度に関わる大切な変更です。",
+   "points": [
+    "2028年4月1日から制度が新しく変わる",
+    "子のない60歳未満の配偶者は男女とも原則5年に",
+    "共働きで年収850万円以上でも有期給付の対象に"
+   ],
+   "why": "将来の年金受給に関わることなので、夫婦の働き方や今後の生活設計を考えるきっかけになりますね。",
+   "talk": "遺族厚生年金って、2028年から子供がいない60歳未満は男女とも原則5年になるらしいよ。",
+   "term": {
+    "word": "有期給付",
+    "meaning": "一生涯ではなく、期間が決まっている給付のことです。"
+   },
+   "emoji": "📄"
+  },
+  {
+   "id": "2026-12-08-pm-36",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "農家給付、売上高の５．４％明言 資金繰り支援は無利子 消費減税で首相",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TSjhhZlp5UHdiRmljSTBRXzFLZ1N4VW5odjV1SzhIWEFOT29VQ3ZrTUx2YlRfSmJNTUtmOURiajV4emVhbE9hWEZTOGh5bm9hRWF5eE14LUZKTXlL?oc=5",
+   "source": "日本農業新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T08:20:34.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "首相が、農家への給付金について売上高の5.4％にすると明らかにしました。また、農家の資金繰りを助けるための支援として、利子のつかない無利子の貸し出しを行う方針も示しています。消費の落ち込みに対する減税についても話し合われました。私たちの食卓を支える農家さんたちの経営や、日々の買い物にどう影響するのか気になるところですね。",
+   "points": [
+    "農家への給付金は売上高の5.4％にすると首相が明言しました",
+    "農家の資金繰りを助けるため無利子での支援が行われます",
+    "消費の減税についても話題になり今後の動きが注目されます"
+   ],
+   "why": "毎日の食卓に欠かせない農家さんの経営がどうなるかは、私たちの食費や家計にも直接関わってくる大切な問題だからです。",
+   "talk": "ニュースで見たんだけど、農家への給付金って売上高の5.4％になるって首相が言ってたよ。無利子の支援もあるんだって。",
+   "term": {
+    "word": "資金繰り",
+    "meaning": "事業や生活を続けるために、必要な現金を用意やりくりすること。"
+   },
+   "emoji": "🌾"
+  },
+  {
+   "id": "2026-12-08-pm-37",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "ハーゲンダッツ『じゅわっと苺』を期間限定発売、果肉入り苺アイスクリームと濃密苺ソースの2層構造",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QWkJBT1dyVkFvenZpZlAzR2N6NTZvblpFLWY2QVJTeEsxS25FQ01nOHRRMUs2X2RITTI3SFEzd1NKcV9ZSmJ2a0NTYw?oc=5",
+   "source": "食品産業新聞社ニュースWEB",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T07:54:16.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "ハーゲンダッツジャパンは、期間限定の新商品『じゅわっと苺』を発売します。このアイスは、果肉が入った苺アイスクリームと、濃密な苺ソースの2層構造になっているのが特徴です。甘酸っぱい苺の味わいを贅沢に楽しむことができます。全国のスーパーやコンビニなどで購入可能です。",
+   "points": [
+    "果肉入り苺アイスと濃密ソースの2層構造",
+    "期間限定で全国発売される"
+   ],
+   "why": "たまの自分へのご褒美おやつの選択肢として、季節限定の美味しい楽しみが増えますね。",
+   "talk": "ハーゲンダッツから出る新しい苺のアイス、2層仕立てですごく美味しそうだったよ！",
+   "term": {
+    "word": "2層構造",
+    "meaning": "アイスクリームとソースなど、2つの異なる層が重なり合っているつくりること。"
+   },
+   "emoji": "🍓"
+  },
+  {
+   "id": "2026-12-08-pm-38",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "【NY為替オープニング】米株23時間取引開始、AI関連株安、FOMCの来年の金利見通しを睨む",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5endkU1hSNWEwcHZqX0NPQzlaelgwMWpvQjlmcGNYVVRnQUN3VlRaZUJEb0FyYnRNMmNmaGd5SXNuRXRlVWZvOUlYMklkaUt5eWc?oc=5",
+   "source": "ザイFX！",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T14:23:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "ニューヨークの為替市場で、アメリカ株の23時間取引が始まりました。しかし、AI関連の株が値下がりしたことや、来年の金利の見通しを慎重に見極める動きが出ています。今後の経済の動きに注目が集まっています。",
+   "points": [
+    "アメリカ株の23時間取引がスタート",
+    "AI関連株が安く、金利の見通しが注目されている"
+   ],
+   "why": "アメリカの株価や金利の動きは、巡り巡って日本の物価や円の価値にも影響することがあります。",
+   "talk": "アメリカの株って、いま23時間いつでも取引できるようになっているらしいよ。",
+   "term": {
+    "word": "FOMC",
+    "meaning": "アメリカの金融政策を決める重要な会議のことです。"
+   },
+   "emoji": "📈"
+  },
+  {
+   "id": "2026-12-08-pm-39",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "万博バス、EVMJ社が破産へ 民事再生断念、損害金の回収困難に（毎日新聞）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwaUZlU1NRNF85N0tvMzRibGNIc2NMX09iWXZTMFd2NG1NRm03Rk1uMHVtOEthV2phVFBxWE5QeDdkU0IzcXhTanE5Uk9EeG9TdWJVbW5CZDlwODZUeGRQQjQwMmxWT3hzZ3pTVmNfdmFyalRrOHRqT3IxUkRTQVE?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T13:42:04.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "大阪・関西万博の輸送を担う予定だった電気バスを製造する会社が、民事再生を断念し破産手続きへ進むことになりました。これにより、損害金の回収が困難になる見通しとなっています。万博の準備や関係方面への影響が心配されています。",
+   "points": [
+    "万博バスの電気バス会社が破産へ",
+    "民事再生を断念し損害金の回収が困難に"
+   ],
+   "why": "私たちがニュースで目にする大きなイベントの裏側で、こうした思わぬトラブルが起きていることが分かります。",
+   "talk": "万博のバスを作る会社が破産しちゃって、お金の回収も難しくなっているみたいだね。",
+   "term": {
+    "word": "民事再生",
+    "meaning": "経営が行き詰まった会社が、法律の力を借りて立て直しを目指す手続きのことです。"
+   },
+   "emoji": "🚌"
+  },
+  {
+   "id": "2026-12-08-pm-40",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "「史上最大の企業合併」スペースＸとテスラの経営統合、交渉打ち切り…企業価値の算定で折り合えず",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjaWN6Wk1ubmd4dm80VWVJTVdsanM3N2FoRTJUV0Y1cEJEUk9kMzcxYl9xT1lZVWpYNzlRajR1bXZtb2hSdDBQLVl1OHlCU2F6UXF5NGNwXzRidWZqeUV3djFkd2Q?oc=5",
+   "source": "読売新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T13:34:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "宇宙開発のスペースXと電気自動車のテスラによる経営統合の交渉が、打ち切りとなりました。両社の企業価値をいくらにするのか、その計算で折り合いがつかなかったためです。話題となっていた史上最大の企業合併の計画は、実現しませんでした。",
+   "points": [
+    "スペースXとテスラの経営統合交渉が終了",
+    "企業価値の算定で意見が合わなかった"
+   ],
+   "why": "大企業同士の大きなお話も、お互いの価値観が合わないとまとまらないのは私たちと同じですね。",
+   "talk": "スペースXとテスラの合併話、金額の折り合いがつかなくてなくなっちゃったんだって。",
+   "term": {
+    "word": "企業価値の算定",
+    "meaning": "会社がどれくらいの金額の価値を持っているのかを計算してはじき出すことです。"
+   },
+   "emoji": "🚀"
+  },
+  {
+   "id": "2026-12-08-pm-41",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "西武HD 会員サイトに不正アクセス 個人情報約286万人分漏えい",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pXzFmaHZkdnI3ZjZkVXZhcjRWa2dEQnpQVlB3YzNmQkpnU0FVRUZlRnEzS1dEWm91bVc4RERDWFhkLTBYSW80X0hQY0JnYzJSeFJwY2MwaUQ0cUR5S0Qw?oc=5",
+   "source": "NHKニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T12:04:34.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "西武ホールディングスは、会員サイトが不正なアクセスを受け、およそ286万人分の個人情報が漏れてしまったと発表しました。漏れた可能性のある情報には、名前や住所、生年月日などが含まれています。今のところ、クレジットカードの番号やパスワードは含まれていないということです。会社では、詳しい原因を調べるとともに、被害を受けた可能性のある人にお詫びの連絡を進めています。",
+   "points": [
+    "西武HDの会員サイトに不正アクセスがあった",
+    "約286万人分の個人情報が漏えいした可能性",
+    "クレカ情報やパスワードの漏えいは確認されていない"
+   ],
+   "why": "私たちが利用する身近な会員サイトでも、いつ情報が漏れるか分からないので他人事ではないですね。",
+   "talk": "西武HDの会員サイトで大量の個人情報が漏れちゃったらしいよ、怖いわよね。",
+   "term": {
+    "word": "不正アクセス",
+    "meaning": "許可されていない人が、コンピューターやネットワークに勝手に入り込むことです。"
+   },
+   "emoji": "🔒"
+  },
+  {
+   "id": "2026-12-08-pm-42",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "AIで看護師の離職3割減へ 政府が行動計画 2031年めど（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfRFFZTzQzWmRQeFFmTUgxNnEtQmFHNjAzZVFRY2lRNzMzVlRzOC0zTlptX1F4dUtfSUZUb1d0bW4zMVpvWnVHNlJ3c2VnVjB0dnVLSllja1dpZDVMUnBsUW9VdENfdUhmT0IzTFJOQmdSS1JtWmJLZzFMVVJtaFU?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T08:23:46.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "政府は、看護師の離職率を3割減らすことを目指した行動計画を公表しました。人工知能（AI）を活用して書類作成などの業務負担を軽くし、医療の質を高める狙いがあります。看護業界では深刻な人手不足が続いており、2031年ごろまでにこの目標を達成したい考えです。",
+   "points": [
+    "政府が看護師の離職率3割減を目指す計画を発表",
+    "AIを使って書類作成などの業務負担を減らす",
+    "2031年ごろまでの目標達成を目指している"
+   ],
+   "why": "病院の待ち時間が短くなったり、看護師さんがより丁寧に対応してくれるようになるかもしれません。",
+   "talk": "看護師さんの仕事をAIで楽にして離職を減らす計画があるんだって。病院の待ち時間も短くなるといいね。",
+   "term": null,
+   "emoji": "🏥"
+  },
+  {
+   "id": "2026-12-08-pm-43",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "楽天モバイルの「arrows Alpha2（256GB）」、値下げ＋ポイント還元で実質6万円台【スマホお得情報】 - ITmedia Mobile",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rMDJYVnVwdG1NZ2JjOW41UWpKeFFJTGZYNmNpdERZR1I5Zmpub3kzQkQwRUpaYmZuaXYxUTRDbHZRb29DMjJQZlRsWmJFaDRKSjdpT3g1LTNiNTdTcE90Z2RfY3p5cUJ0LUYxNU55WdIBaEFVX3lxTE9kMFZEQl9adnhTb04wRmVSRUJrZ0E5UlV5N2pWMmxUS2FXQjVvVmhaOWhwaGhQUUFGdlhSRnp2X2tfQ3BlaFFoNXlTdENNaE11VWQ1UFZvTFl5cjdOa1Q2QWMyMDduSS1Q?oc=5",
+   "source": "ITmedia",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T07:09:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "楽天モバイルでスマートフォン「arrows Alpha2（256GB）」が値引きされ、話題になっています。本体価格の値下げに加えてポイント還元も行われており、実質6万円台で購入できるようになりました。お得にスマホを買い替えたい人にとって注目の情報です。",
+   "points": [
+    "楽天モバイルのスマホ「arrows Alpha2」が値下げ",
+    "ポイント還元を合わせると実質6万円台で購入可能"
+   ],
+   "why": "家族のスマホ代を見直したい時や、お得に買い替えたい時の選択肢になりそうです。",
+   "talk": "楽天モバイルで新しいスマホが値下げされて、実質6万円台で買えるらしいよ。買い替えにいいかもね。",
+   "term": null,
+   "emoji": "📱"
+  },
+  {
+   "id": "2026-12-08-pm-44",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "温暖化でも豪雪リスク高まる 研究",
+   "link": "https://news.yahoo.co.jp/pickup/6605419?source=rss",
+   "source": "Yahoo!ニュース",
+   "desc": "地球温暖化が進んでも日本では冬の豪雪のリスクはむしろ高まることが明らかになったとする論文を三重大学などの研究チームが発表しました。",
+   "img": "",
+   "time": "2026-12-07T14:07:32.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "三重大学などの研究チームが、地球温暖化が進んでも日本では冬にドカ雪が降る危険性が高まるという発表をしました。気温が上がると空気中の水分が増えるため、条件が揃うと雪雲がより発達しやすくなるそうです。雪の量は気温だけでなく、風の向きや地形など様々な要素が重なって決まると説明しています。",
+   "points": [
+    "温暖化が進んでもドカ雪のリスクは高まる",
+    "気温上昇で増えた水分が強力な雪雲を作る",
+    "雪の量は風や地形など複数の理由で変わる"
+   ],
+   "why": "暖冬だからと油断できず、大雪による交通の乱れや買い物への影響に備える必要があります。",
+   "talk": "温暖化なのに、逆に大雪が増える可能性があるんだって。気をつけないとね！",
+   "term": {
+    "word": "水蒸気",
+    "meaning": "水が気体になったもので、空気に含まれると雲のもとになります。"
+   },
+   "emoji": "❄️"
+  },
+  {
+   "id": "2026-12-08-pm-45",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "テスラとスペースXが統合協議打ち切り 交渉条件折り合わず",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lZ2JoZGIxd21sRW1DNUhnRWwzR3pqbEU2MGlfQzhSajRxd05PY0QyaXQ1Tjhhb0RXZDJWWFgyR0htYjZGMTBubURVY2paNzlZbkEwZGJFVXczY1BPdTRuV20yRlpnVFlLMHM4bA?oc=5",
+   "source": "日本経済新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T12:22:18.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "電気自動車のテスラと、宇宙事業を手がけるスペースXが話し合っていた企業の統合について、話し合いが中止されたことが分かりました。お互いの条件が折り合わなかったことが理由とされています。",
+   "points": [
+    "テスラとスペースXの統合に向けた話し合いが中止に",
+    "交わす条件が合わなかったことが原因"
+   ],
+   "why": "有名な大企業どうしの組み合わせでしたが、話がまとまらなかったようです。",
+   "talk": "テスラとスペースXの統合の話、条件が合わなくてやめることになったみたいだよ。",
+   "term": null,
+   "emoji": "🚗"
+  },
+  {
+   "id": "2026-12-08-pm-46",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "Google DeepMind、数学論文2.5万本を紀元前まで遡りLeanでチェック、815件が不成立（ビジネス＋IT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvdnpkRFZyOHRJMi1uU0taZ0FTOEZvNEZySGQ5UlZSdzF6VURDbXliWXpySnNsYnBsQkh1dFpwWjdUcWdOWXF0TFJWMWdTel9aMVMzQVBPM0puTGp6eEtuM3lUV3BMMTZqSGtJZHBmM0NIV1ZzWXhFQ3FjWkYyYXc?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-07T10:30:07.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "グーグル傘下のディープマインドが、昔の数学の論文2万5000本をコンピューターを使ってチェックしました。その結果、紀元前までさかのぼる論文の中から、内容が正しくないと判明したものが815件も見つかりました。最新の技術を使うことで、これまでの難しい数学の計算や証明の間違いを次々と見つけ出すことに成功したのです。AIの進化によって、昔からの数学の常識が新しい目で確認される時代になっています。",
+   "points": [
+    "グーグルがAIで昔の数学論文2万5000本をチェック",
+    "紀元前からの論文で815件の間違いが見つかった",
+    "AIの技術で数学の計算や証明の確認が進んでいる"
+   ],
+   "why": "昔の難しい数学の間違いをAIがすぐ見つけてくれるなんて、テクノロジーの進化って本当にすごいですよね。",
+   "talk": "AIが昔の数学の論文をチェックしたら、815件も間違いが見つかったらしいよ。",
+   "term": {
+    "word": "Lean",
+    "meaning": "コンピューターを使って数学の証明が正しいかどうかを厳しくチェックする特別なプログラミング言語のことです。"
+   },
+   "emoji": "💻"
+  }
+ ]
+}
