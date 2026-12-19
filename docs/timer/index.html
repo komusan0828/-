@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <title>組手タイマー</title>
+<meta name="claude:search" content="空手の組手やボクシング向けのラウンドタイマー。ラウンド時間・インターバル・ラウンド数を設定して繰り返し計測し、30秒前・10秒前・ラスト3秒に音で知らせる。フェーズごとに画面全体の色が変わる大きな数字表示。インターバルタイマー、ボクシングタイマー。">
 <meta name="theme-color" content="#16181d">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -451,8 +452,16 @@
     show('done');
   }
 
+  // 走っている間は2回押しでリセット（誤タップ防止）
+  let resetArmed = 0;
   function reset() {
-    if (running && !paused && !confirm('タイマーをリセットして設定に戻りますか？')) return;
+    if (running && !paused && Date.now() - resetArmed > 2500) {
+      resetArmed = Date.now();
+      $('resetBtn').textContent = 'もう一度';
+      setTimeout(() => { $('resetBtn').textContent = 'リセット'; }, 2500);
+      return;
+    }
+    resetArmed = 0; $('resetBtn').textContent = 'リセット';
     stop();
     show('setup');
   }
