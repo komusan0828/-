@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>組手タイマー</title>
+<meta name="theme-color" content="#16181d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="組手タイマー">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+  :root {
+    --bg: #16181d;
+    --panel: #22252d;
+    --line: #333844;
+    --text: #f2f3f5;
+    --sub: #9aa1ad;
+    --round: #e5483b;
+    --rest: #2f9e6e;
+    --prep: #e0a21b;
+    --done: #3d6fd8;
+    --accent: #e5483b;
+    --font: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font-family: var(--font); }
+  body { overscroll-behavior: none; -webkit-user-select: none; user-select: none; }
+  button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; touch-action: manipulation; }
+  .hidden { display: none !important; }
+
+  /* ---------- 設定画面 ---------- */
+  #setup { max-width: 520px; margin: 0 auto; padding: calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 24px); }
+  h1 { font-size: 22px; margin: 4px 4px 14px; letter-spacing: .04em; display: flex; align-items: center; gap: 8px; }
+  h1 .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); display: inline-block; }
+  .presets { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 12px; scrollbar-width: none; }
+  .presets::-webkit-scrollbar { display: none; }
+  .chip { flex: none; padding: 8px 12px; border-radius: 999px; background: var(--panel); border: 1px solid var(--line); font-size: 13px; color: var(--sub); white-space: nowrap; }
+  .chip:active { background: var(--line); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 4px 14px; margin-bottom: 12px; }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .row:last-child { border-bottom: 0; }
+  .label { display: flex; align-items: center; gap: 10px; font-size: 16px; }
+  .label small { display: block; color: var(--sub); font-size: 12px; margin-top: 2px; }
+  .swatch { width: 10px; height: 28px; border-radius: 4px; flex: none; }
+  .stepper { display: flex; align-items: center; gap: 4px; }
+  .stepper button { width: 44px; height: 44px; border-radius: 12px; background: var(--line); font-size: 24px; line-height: 1; display: grid; place-items: center; }
+  .stepper button:active { background: #464c5a; }
+  .stepper .val { min-width: 76px; text-align: center; font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .toggle { position: relative; width: 52px; height: 32px; flex: none; }
+  .toggle input { opacity: 0; width: 0; height: 0; position: absolute; }
+  .toggle span { position: absolute; inset: 0; background: var(--line); border-radius: 999px; transition: background .15s; }
+  .toggle span::after { content: ""; position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 50%; background: #fff; transition: transform .15s; }
+  .toggle input:checked + span { background: var(--rest); }
+  .toggle input:checked + span::after { transform: translateX(20px); }
+  input[type=range] { width: 150px; accent-color: var(--accent); }
+  .summary { text-align: center; color: var(--sub); font-size: 14px; margin: 6px 0 14px; }
+  .summary b { color: var(--text); font-variant-numeric: tabular-nums; }
+  .big-btn { display: block; width: 100%; padding: 18px; border-radius: 16px; background: var(--accent); color: #fff; font-size: 20px; font-weight: 700; letter-spacing: .1em; }
+  .big-btn:active { filter: brightness(.9); }
+  .sub-btn { display: block; width: 100%; margin-top: 10px; padding: 12px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); color: var(--sub); font-size: 14px; }
+  .note { color: var(--sub); font-size: 12px; line-height: 1.6; margin: 14px 4px 0; }
+
+  /* ---------- タイマー画面 ---------- */
+  #run { position: fixed; inset: 0; display: flex; flex-direction: column; background: var(--phase, var(--prep)); transition: background .25s;
+         padding: calc(env(safe-area-inset-top) + 14px) 16px calc(env(safe-area-inset-bottom) + 18px); }
+  #run.paused { filter: saturate(.35) brightness(.8); }
+  .top { display: flex; justify-content: space-between; align-items: center; font-size: 15px; font-weight: 600; opacity: .9; }
+  .phase-name { text-align: center; font-size: clamp(28px, 9vw, 56px); font-weight: 800; letter-spacing: .12em; margin-top: 4vh; }
+  .round-no { text-align: center; font-size: clamp(18px, 5vw, 28px); font-weight: 600; opacity: .9; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .clock { flex: 1; display: grid; place-items: center; font-size: min(36vw, 42vh); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .clock.warn { animation: pulse 1s steps(1) infinite; }
+  @keyframes pulse { 50% { opacity: .55; } }
+  .bar { height: 8px; border-radius: 999px; background: rgba(0,0,0,.22); overflow: hidden; margin-bottom: 10px; }
+  .bar i { display: block; height: 100%; background: rgba(255,255,255,.9); width: 0; }
+  .next { text-align: center; font-size: 15px; opacity: .9; margin-bottom: 16px; min-height: 1.4em; }
+  .controls { display: grid; grid-template-columns: 1fr 1.6fr 1fr; gap: 10px; }
+  .controls button { padding: 18px 6px; border-radius: 16px; background: rgba(0,0,0,.25); font-size: 17px; font-weight: 700; }
+  .controls button:active { background: rgba(0,0,0,.4); }
+  .controls #pauseBtn { background: rgba(255,255,255,.92); color: #16181d; font-size: 20px; }
+  .paused-tag { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(0,0,0,.6); padding: 10px 22px; border-radius: 999px; font-size: 18px; font-weight: 700; letter-spacing: .2em; pointer-events: none; }
+
+  /* ---------- 終了画面 ---------- */
+  #done { position: fixed; inset: 0; background: var(--done); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; text-align: center; }
+  #done h2 { font-size: 40px; margin: 0; letter-spacing: .1em; }
+  #done p { margin: 0; font-size: 17px; opacity: .9; }
+  #done .big-btn { max-width: 360px; margin-top: 24px; background: #fff; color: var(--done); }
+
+  @media (orientation: landscape) and (max-height: 520px) {
+    .phase-name { margin-top: 0; font-size: 26px; }
+    .round-no { font-size: 16px; }
+    .clock { font-size: min(26vw, 56vh); }
+    .next { margin-bottom: 8px; }
+    .controls button { padding: 10px 6px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- 設定 -->
+<main id="setup">
+  <h1><span class="dot"></span>組手タイマー</h1>
+
+  <div class="presets" id="presets"></div>
+
+  <div class="card">
+    <div class="row">
+      <div class="label"><span class="swatch" style="background:var(--round)"></span><div>ラウンド<small>1本の試合時間</small></div></div>
+      <div class="stepper" data-key="round"><button data-d="-1" aria-label="減らす">−</button><div class="val"></div><button data-d="1" aria-label="増やす">＋</button></div>
+    </div>
+    <div class="row">
+      <div class="label"><span class="swatch" style="background:var(--rest)"></span><div>インターバル<small>ラウンドの間の休憩</small></div></div>
+      <div class="stepper" data-key="rest"><button data-d="-1" aria-label="減らす">−</button><div class="val"></div><button data-d="1" aria-label="増やす">＋</button></div>
+    </div>
+    <div class="row">
+      <div class="label"><span class="swatch" style="background:#888"></span><div>ラウンド数<small>繰り返す回数</small></div></div>
+      <div class="stepper" data-key="rounds"><button data-d="-1" aria-label="減らす">−</button><div class="val"></div><button data-d="1" aria-label="増やす">＋</button></div>
+    </div>
+    <div class="row">
+      <div class="label"><span class="swatch" style="background:var(--prep)"></span><div>準備時間<small>スタートを押してから始まるまで</small></div></div>
+      <div class="stepper" data-key="prep"><button data-d="-1" aria-label="減らす">−</button><div class="val"></div><button data-d="1" aria-label="増やす">＋</button></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="row"><div class="label">30秒前のお知らせ</div><label class="toggle"><input type="checkbox" data-opt="warn30"><span></span></label></div>
+    <div class="row"><div class="label">10秒前のお知らせ</div><label class="toggle"><input type="checkbox" data-opt="warn10"><span></span></label></div>
+    <div class="row"><div class="label">ラスト3秒カウント<small style="margin-left:0">ピッ・ピッ・ピッ</small></div><label class="toggle"><input type="checkbox" data-opt="count3"><span></span></label></div>
+    <div class="row"><div class="label"><div>インターバル中もお知らせ<small>オフにするとラウンド中だけ鳴ります</small></div></div><label class="toggle"><input type="checkbox" data-opt="restWarn"><span></span></label></div>
+    <div class="row"><div class="label">バイブ（Android）</div><label class="toggle"><input type="checkbox" data-opt="vibrate"><span></span></label></div>
+    <div class="row"><div class="label">音量</div><input type="range" min="0" max="100" step="5" data-opt="volume"></div>
+  </div>
+
+  <div class="summary" id="summary"></div>
+  <button class="big-btn" id="startBtn">スタート</button>
+  <button class="sub-btn" id="testBtn">🔊 音のテスト</button>
+  <p class="note">
+    音の合図：ラウンド開始＝ゴング1回／ラウンド終了＝ゴング3回／30秒前＝ピッピッ／10秒前＝カンカン（拍子木）／ラスト3秒＝ピッ・ピッ・ピッ。<br>
+    タイマー中は画面がつきっぱなしになります。iPhone はマナーモード（消音スイッチ）だと音が出ないことがあるので、オフにしてお使いください。
+  </p>
+</main>
+
+<!-- タイマー -->
+<section id="run" class="hidden">
+  <div class="top"><span id="totalLeft"></span><span id="soundState"></span></div>
+  <div class="phase-name" id="phaseName"></div>
+  <div class="round-no" id="roundNo"></div>
+  <div class="clock" id="clock">0:00</div>
+  <div class="bar"><i id="bar"></i></div>
+  <div class="next" id="nextInfo"></div>
+  <div class="controls">
+    <button id="resetBtn">リセット</button>
+    <button id="pauseBtn">一時停止</button>
+    <button id="skipBtn">スキップ</button>
+  </div>
+  <div class="paused-tag hidden" id="pausedTag">一時停止中</div>
+</section>
+
+<!-- 終了 -->
+<section id="done" class="hidden">
+  <h2>おつかれさま！</h2>
+  <p id="doneInfo"></p>
+  <button class="big-btn" id="backBtn">設定に戻る</button>
+</section>
+
+<script>
+(() => {
+  'use strict';
+
+  // ================= 設定 =================
+  const LIMITS = {
+    round:  { min: 10, max: 30 * 60, step: (v, d) => (v + d * (d > 0 ? stepUp(v) : stepDown(v))) },
+    rest:   { min: 0,  max: 10 * 60, step: (v, d) => (v + d * (d > 0 ? stepUp(v) : stepDown(v))) },
+    prep:   { min: 0,  max: 60,      step: (v, d) => v + d * 5 },
+    rounds: { min: 1,  max: 50,      step: (v, d) => v + d },
+  };
+  // 1分未満は5秒、5分未満は10秒、それ以上は30秒刻み
+  function stepUp(v)   { return v < 60 ? 5 : v < 300 ? 10 : 30; }
+  function stepDown(v) { return v <= 60 ? 5 : v <= 300 ? 10 : 30; }
+
+  const PRESETS = [
+    { name: '組手 1分30秒×3', round: 90,  rest: 30, rounds: 3 },
+    { name: '組手 2分×5',     round: 120, rest: 30, rounds: 5 },
+    { name: '3分×3 / 休1分',  round: 180, rest: 60, rounds: 3 },
+    { name: '1分×10 / 休15秒', round: 60, rest: 15, rounds: 10 },
+    { name: '3分×12 / 休1分', round: 180, rest: 60, rounds: 12 },
+  ];
+
+  const DEFAULTS = { round: 120, rest: 30, rounds: 5, prep: 10, warn30: true, warn10: true, count3: true, restWarn: true, vibrate: true, volume: 80 };
+  const STORE_KEY = 'kumite-timer-settings-v1';
+  let cfg = { ...DEFAULTS };
+  try { Object.assign(cfg, JSON.parse(localStorage.getItem(STORE_KEY) || '{}')); } catch (e) {}
+  const save = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(cfg)); } catch (e) {} };
+
+  const $ = (id) => document.getElementById(id);
+  const fmt = (sec) => {
+    sec = Math.max(0, Math.ceil(sec - 1e-6));
+    const m = Math.floor(sec / 60), s = sec % 60;
+    return m + ':' + String(s).padStart(2, '0');
+  };
+  const fmtLong = (sec) => {
+    const m = Math.floor(sec / 60), s = sec % 60;
+    if (m && s) return `${m}分${s}秒`;
+    return m ? `${m}分` : `${s}秒`;
+  };
+
+  // ---- 設定画面の描画 ----
+  function renderSetup() {
+    document.querySelectorAll('.stepper').forEach((el) => {
+      const k = el.dataset.key, v = cfg[k];
+      el.querySelector('.val').textContent = k === 'rounds' ? v + '回' : (k === 'prep' || k === 'rest') && v < 60 ? (v === 0 ? 'なし' : v + '秒') : fmt(v);
+    });
+    document.querySelectorAll('[data-opt]').forEach((el) => {
+      if (el.type === 'checkbox') el.checked = !!cfg[el.dataset.opt];
+      else el.value = cfg[el.dataset.opt];
+    });
+    const total = cfg.prep + cfg.round * cfg.rounds + cfg.rest * (cfg.rounds - 1);
+    $('summary').innerHTML = `${fmtLong(cfg.round)} × <b>${cfg.rounds}</b>ラウンド（休憩 ${cfg.rest ? fmtLong(cfg.rest) : 'なし'}）　合計 <b>${fmt(total)}</b>`;
+  }
+
+  function changeStep(key, d) {
+    const L = LIMITS[key];
+    let v = L.step(cfg[key], d);
+    // 刻みの境目で端数が出ないようにそろえる
+    if (key === 'round' || key === 'rest') { const st = d > 0 ? stepUp(cfg[key]) : stepDown(cfg[key]); v = Math.round(v / st) * st; }
+    cfg[key] = Math.min(L.max, Math.max(L.min, v));
+    save(); renderSetup();
+  }
+
+  // 長押しで連続して増減
+  document.querySelectorAll('.stepper button').forEach((btn) => {
+    const key = btn.parentElement.dataset.key, d = +btn.dataset.d;
+    let t1, t2;
+    const stop = () => { clearTimeout(t1); clearInterval(t2); };
+    btn.addEventListener('pointerdown', (e) => {
+      e.preventDefault();
+      changeStep(key, d);
+      t1 = setTimeout(() => { t2 = setInterval(() => changeStep(key, d), 90); }, 450);
+    });
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach((ev) => btn.addEventListener(ev, stop));
+    btn.addEventListener('contextmenu', (e) => e.preventDefault());
+  });
+
+  document.querySelectorAll('[data-opt]').forEach((el) => {
+    el.addEventListener('input', () => {
+      cfg[el.dataset.opt] = el.type === 'checkbox' ? el.checked : +el.value;
+      save(); renderSetup();
+      if (el.dataset.opt === 'volume') applyVolume();
+    });
+  });
+
+  const presetsEl = $('presets');
+  PRESETS.forEach((p) => {
+    const b = document.createElement('button');
+    b.className = 'chip'; b.textContent = p.name;
+    b.onclick = () => { Object.assign(cfg, { round: p.round, rest: p.rest, rounds: p.rounds }); save(); renderSetup(); };
+    presetsEl.appendChild(b);
+  });
+
+  // ================= 音 =================
+  // すべての合図は Web Audio の時計で「先に予約」しておくので、画面の描画が遅れても音のタイミングはずれない
+  let ctx = null, master = null, session = null;
+
+  function ensureAudio() {
+    if (!ctx) {
+      // iPhone のマナーモードでも鳴らせるよう、対応ブラウザでは再生用の音声として扱う
+      try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+      ctx = new (window.AudioContext || window.webkitAudioContext)();
+      master = ctx.createGain();
+      master.connect(ctx.destination);
+      applyVolume();
+    }
+    if (ctx.state !== 'running') ctx.resume();
+    // iOS の音声ロックを外すための無音
+    const b = ctx.createBuffer(1, 1, 22050), s = ctx.createBufferSource();
+    s.buffer = b; s.connect(master); s.start(0);
+    return ctx;
+  }
+  function applyVolume() { if (master) master.gain.value = Math.pow(cfg.volume / 100, 1.6) * 1.0; }
+
+  function newSession() {
+    if (session) { try { session.disconnect(); } catch (e) {} }
+    session = ctx.createGain();
+    session.connect(master);
+  }
+
+  function tone(t, freq, dur, { type = 'square', vol = 0.35, attack = 0.004, out = session } = {}) {
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = type; o.frequency.value = freq;
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(vol, t + attack);
+    g.gain.setValueAtTime(vol, t + Math.max(attack, dur - 0.02));
+    g.gain.linearRampToValueAtTime(0, t + dur);
+    o.connect(g); g.connect(out);
+    o.start(t); o.stop(t + dur + 0.02);
+  }
+
+  // ゴング（金属の響き）：倍音を重ねてゆっくり減衰
+  function gong(t, out = session, vol = 0.5) {
+    const base = 520;
+    const partials = [[1, 1, 2.6], [2.0, 0.55, 1.8], [2.76, 0.5, 1.5], [4.07, 0.3, 1.0], [5.4, 0.22, 0.7], [6.8, 0.12, 0.5]];
+    partials.forEach(([r, a, d]) => {
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'sine'; o.frequency.value = base * r;
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(vol * a, t + 0.005);
+      g.gain.exponentialRampToValueAtTime(0.0008, t + d);
+      o.connect(g); g.connect(out);
+      o.start(t); o.stop(t + d + 0.05);
+    });
+  }
+
+  // 拍子木（カン）：ノイズの短いアタック＋高めの共鳴
+  let noiseBuf = null;
+  function clack(t, out = session) {
+    if (!noiseBuf) {
+      noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 0.08, ctx.sampleRate);
+      const d = noiseBuf.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 3);
+    }
+    const n = ctx.createBufferSource(), bp = ctx.createBiquadFilter(), g = ctx.createGain();
+    n.buffer = noiseBuf; bp.type = 'bandpass'; bp.frequency.value = 2400; bp.Q.value = 6;
+    g.gain.value = 1.6;
+    n.connect(bp); bp.connect(g); g.connect(out);
+    n.start(t);
+    [1850, 2950].forEach((f, i) => {
+      const o = ctx.createOscillator(), og = ctx.createGain();
+      o.type = 'sine'; o.frequency.value = f;
+      og.gain.setValueAtTime(0, t);
+      og.gain.linearRampToValueAtTime(i ? 0.18 : 0.35, t + 0.002);
+      og.gain.exponentialRampToValueAtTime(0.0008, t + 0.12);
+      o.connect(og); og.connect(out);
+      o.start(t); o.stop(t + 0.15);
+    });
+  }
+
+  const SOUNDS = {
+    roundStart: (t, o) => gong(t, o),
+    roundEnd:   (t, o) => { gong(t, o); gong(t + 0.42, o); gong(t + 0.84, o); },
+    prepStart:  (t, o) => tone(t, 660, 0.12, { out: o, type: 'sine', vol: 0.5 }),
+    warn30:     (t, o) => { tone(t, 1320, 0.09, { out: o }); tone(t + 0.16, 1320, 0.09, { out: o }); },
+    warn10:     (t, o) => { clack(t, o); clack(t + 0.2, o); },
+    count:      (t, o) => tone(t, 1000, 0.11, { out: o, vol: 0.4 }),
+  };
+
+  // ================= タイマー本体 =================
+  // 全体を1本の時間軸として扱う：[準備][R1][休][R2][休]...[Rn]
+  let phases = [], total = 0;
+  let running = false, paused = false;
+  let startAt = 0;          // ctx.currentTime 上で「経過0秒」にあたる時刻
+  let pausedPos = 0;        // 一時停止した時点の経過秒
+  let events = [];          // バイブ用・表示用のイベント一覧
+  let firedUpTo = 0;
+  let wakeLock = null, raf = 0, ticker = 0;
+
+  function buildPhases() {
+    phases = [];
+    let t = 0;
+    if (cfg.prep > 0) { phases.push({ type: 'prep', start: t, dur: cfg.prep }); t += cfg.prep; }
+    for (let i = 1; i <= cfg.rounds; i++) {
+      phases.push({ type: 'round', no: i, start: t, dur: cfg.round }); t += cfg.round;
+      if (i < cfg.rounds && cfg.rest > 0) { phases.push({ type: 'rest', no: i, start: t, dur: cfg.rest }); t += cfg.rest; }
+    }
+    total = t;
+    // 合図の一覧
+    events = [];
+    phases.forEach((p, idx) => {
+      if (p.type === 'round') events.push({ at: p.start, sound: 'roundStart', vib: [400] });
+      else if (p.type === 'prep') events.push({ at: p.start, sound: 'prepStart', vib: [80] });
+      // 休憩の始まり = ラウンド終了（休憩なしで次ラウンドに進む場合は開始ゴングを優先）
+      if (p.type === 'round' && (idx === phases.length - 1 || phases[idx + 1].type === 'rest')) {
+        events.push({ at: p.start + p.dur, sound: 'roundEnd', vib: [300, 120, 300, 120, 300] });
+      }
+      const warnable = p.type === 'round' || (p.type === 'rest' && cfg.restWarn);
+      const end = p.start + p.dur;
+      if (warnable && cfg.warn30 && p.dur > 30) events.push({ at: end - 30, sound: 'warn30', vib: [100, 80, 100] });
+      if (warnable && cfg.warn10 && p.dur > 10) events.push({ at: end - 10, sound: 'warn10', vib: [60, 80, 60] });
+      if (cfg.count3) [3, 2, 1].forEach((s) => { if (p.dur > s) events.push({ at: end - s, sound: 'count', vib: [70] }); });
+    });
+    events.sort((a, b) => a.at - b.at);
+  }
+
+  function scheduleFrom(pos) {
+    newSession();
+    const now = ctx.currentTime;
+    startAt = now - pos + 0.05; // ほんの少し先から始めて、最初の音の取りこぼしを防ぐ
+    for (const ev of events) {
+      if (ev.at < pos - 0.02) continue;
+      SOUNDS[ev.sound](startAt + ev.at, session);
+    }
+    firedUpTo = pos - 0.001;
+  }
+
+  const elapsed = () => (paused || !running) ? pausedPos : Math.max(0, ctx.currentTime - startAt);
+  const phaseAt = (pos) => {
+    for (let i = phases.length - 1; i >= 0; i--) if (pos >= phases[i].start - 1e-6) return i;
+    return 0;
+  };
+
+  function start() {
+    ensureAudio();
+    buildPhases();
+    running = true; paused = false; pausedPos = 0;
+    scheduleFrom(0);
+    show('run');
+    requestWake();
+    loop();
+    clearInterval(ticker); ticker = setInterval(update, 250); // 画面が描画されない間もバイブなどを進める
+  }
+
+  function togglePause() {
+    if (!running) return;
+    ensureAudio();
+    if (!paused) {
+      pausedPos = elapsed(); paused = true;
+      newSession(); // 予約済みの音を止める
+    } else {
+      paused = false;
+      scheduleFrom(pausedPos);
+    }
+    update();
+  }
+
+  function skip() {
+    if (!running) return;
+    ensureAudio();
+    const pos = elapsed();
+    const i = phaseAt(pos);
+    if (i >= phases.length - 1) { finish(); return; }
+    const next = phases[i + 1].start;
+    if (paused) { pausedPos = next; firedUpTo = next - 0.001; }
+    else scheduleFrom(next); // 次のフェーズの開始合図から鳴らす
+    update();
+  }
+
+  function stop(keepSound = false) {
+    running = false; paused = false;
+    if (session && !keepSound) { try { session.disconnect(); } catch (e) {} session = null; }
+    cancelAnimationFrame(raf); clearInterval(ticker);
+    releaseWake();
+  }
+
+  function finish() {
+    const wasSkip = elapsed() < total - 0.05;
+    stop(!wasSkip); // 最後まで走ったときは、鳴り始めた終了ゴングを止めない
+    if (wasSkip && ctx) { newSession(); SOUNDS.roundEnd(ctx.currentTime + 0.05, session); }
+    $('doneInfo').textContent = `${fmtLong(cfg.round)} × ${cfg.rounds}ラウンド 完了`;
+    show('done');
+  }
+
+  function reset() {
+    if (running && !paused && !confirm('タイマーをリセットして設定に戻りますか？')) return;
+    stop();
+    show('setup');
+  }
+
+  // ---- 表示 ----
+  const LABEL = { prep: '準備', round: 'ラウンド', rest: 'インターバル' };
+  const COLOR = { prep: 'var(--prep)', round: 'var(--round)', rest: 'var(--rest)' };
+  let lastKey = '';
+
+  function update() {
+    if (!running) return;
+    const pos = elapsed();
+    if (pos >= total) { finish(); return; }
+
+    // バイブ（音は予約済みなので、ここでは振動だけ）
+    if (!paused && cfg.vibrate && navigator.vibrate) {
+      for (const ev of events) {
+        if (ev.at > firedUpTo && ev.at <= pos) {
+          if (pos - ev.at < 0.6) navigator.vibrate(ev.vib);
+        }
+      }
+    }
+    if (!paused) firedUpTo = pos;
+
+    const i = phaseAt(pos), p = phases[i];
+    const left = p.start + p.dur - pos;
+    const key = i + '|' + paused;
+    if (key !== lastKey) {
+      lastKey = key;
+      $('run').style.setProperty('--phase', COLOR[p.type]);
+      $('run').classList.toggle('paused', paused);
+      $('pausedTag').classList.toggle('hidden', !paused);
+      $('pauseBtn').textContent = paused ? '再開' : '一時停止';
+      $('phaseName').textContent = LABEL[p.type];
+      $('roundNo').textContent = p.type === 'round' ? `${p.no} / ${cfg.rounds}`
+        : p.type === 'rest' ? `次は ${p.no + 1} / ${cfg.rounds} ラウンド` : `全 ${cfg.rounds} ラウンド`;
+      const n = phases[i + 1];
+      $('nextInfo').textContent = n ? `次：${LABEL[n.type]}${n.type === 'round' ? ' ' + n.no : ''}（${fmt(n.dur)}）` : '最後のラウンド！';
+    }
+    $('clock').textContent = fmt(left);
+    $('clock').classList.toggle('warn', !paused && left <= 10 && p.type !== 'prep');
+    $('bar').style.width = (100 * (1 - left / p.dur)).toFixed(2) + '%';
+    $('totalLeft').textContent = '残り ' + fmt(total - pos);
+    $('soundState').textContent = cfg.volume === 0 ? '🔇 音量0' : ctx.state === 'running' ? '' : '🔇 画面をタップ';
+  }
+
+  function loop() {
+    cancelAnimationFrame(raf);
+    const f = () => { if (!running) return; update(); raf = requestAnimationFrame(f); };
+    raf = requestAnimationFrame(f);
+  }
+
+  // ---- 画面をつけっぱなしにする ----
+  async function requestWake() {
+    try { if ('wakeLock' in navigator) { wakeLock = await navigator.wakeLock.request('screen'); } } catch (e) {}
+  }
+  function releaseWake() { try { wakeLock && wakeLock.release(); } catch (e) {} wakeLock = null; }
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && running) {
+      requestWake();
+      if (ctx && ctx.state !== 'running') ctx.resume();
+    }
+  });
+  // 音が止められていたら、どこかをタップすれば復帰
+  $('run').addEventListener('pointerdown', () => { if (ctx && ctx.state !== 'running') ctx.resume(); });
+
+  function show(name) {
+    ['setup', 'run', 'done'].forEach((n) => $(n).classList.toggle('hidden', n !== name));
+    lastKey = '';
+    if (name === 'setup') renderSetup();
+  }
+
+  // ---- ボタン ----
+  $('startBtn').onclick = start;
+  $('pauseBtn').onclick = togglePause;
+  $('skipBtn').onclick = skip;
+  $('resetBtn').onclick = reset;
+  $('backBtn').onclick = () => show('setup');
+  $('testBtn').onclick = () => {
+    ensureAudio(); newSession();
+    const t = ctx.currentTime + 0.1, o = session;
+    SOUNDS.warn30(t, o); SOUNDS.warn10(t + 1.0, o);
+    SOUNDS.count(t + 2.0, o); SOUNDS.count(t + 3.0, o); SOUNDS.count(t + 4.0, o);
+    SOUNDS.roundStart(t + 5.0, o);
+  };
+  document.addEventListener('keydown', (e) => {
+    if (!running) return;
+    if (e.code === 'Space') { e.preventDefault(); togglePause(); }
+  });
+
+  renderSetup();
+})();
+</script>
+</body>
+</html>
