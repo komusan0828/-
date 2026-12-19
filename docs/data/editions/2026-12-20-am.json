@@ -1,0 +1,1233 @@
+{
+ "id": "2026-12-20-am",
+ "date": "2026-12-20",
+ "slot": "am",
+ "label": "朝",
+ "generatedAt": "2026-12-19T21:49:37.960Z",
+ "intro": "寒い日が続きますが、動物園のほっこりニュースや今役立つ情報など、今日も気になる話題を分かりやすくお届けしますね！",
+ "ai": true,
+ "categories": [
+  {
+   "id": "saitama",
+   "name": "埼玉",
+   "emoji": "📍"
+  },
+  {
+   "id": "fun",
+   "name": "ほっこり・話題",
+   "emoji": "😊"
+  },
+  {
+   "id": "politics",
+   "name": "政治",
+   "emoji": "🏛️"
+  },
+  {
+   "id": "economy",
+   "name": "経済",
+   "emoji": "💴"
+  },
+  {
+   "id": "world",
+   "name": "国際",
+   "emoji": "🌏"
+  },
+  {
+   "id": "society",
+   "name": "社会",
+   "emoji": "🏙️"
+  },
+  {
+   "id": "life",
+   "name": "くらし",
+   "emoji": "🛒"
+  },
+  {
+   "id": "business",
+   "name": "ビジネス",
+   "emoji": "💼"
+  },
+  {
+   "id": "science",
+   "name": "科学・IT",
+   "emoji": "🔬"
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-20-am-0",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "テレ玉20日に埼玉県入間市誕生60周年特番を放送、リポーターはお笑いコンビ入間国際宣言（日刊スポーツ）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IRFJ4a0JiU3I2MFhPelplTDJtZ2NRTWMzQm1GTDJXODlVVThVM1ZFcVYwMjR6NkxWdnJnVWpxRVVjdkRrSXJXbmNiWXZJRmFmZ052ZjhPT0Z6OEhNVDgycmVlMThzSmM3cDc2Z3hBYWd5a3piTHdHRWNhc3hkdXM?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-17T00:47:29.000Z",
+   "buzz": 5,
+   "top": false,
+   "summary": "テレビ埼玉が、20日に埼玉県入間市の誕生60周年を記念した特別番組を放送します。番組のリポーターを務めるのは、名前に市名が入っているお笑いコンビ「入間国際宣言」です。市の節目を祝う内容で、地元ならではの魅力や歴史が紹介されるとみられます。埼玉にゆかりのある方には特に気になる話題ですね。",
+   "points": [
+    "テレ玉で20日に入間市60周年の特番を放送",
+    "リポーターはお笑いコンビの入間国際宣言が担当"
+   ],
+   "why": "地元の歴史や身近な街の魅力に改めて触れるきっかけになりそうです。",
+   "talk": "テレ玉で入間市の60周年特番やるらしいよ、芸人さんも出るみたい！",
+   "term": null,
+   "emoji": "📺"
+  },
+  {
+   "id": "2026-12-20-am-1",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "地域資源を生かした探究学習、JERAとQuizKnockが三重県立川越高校で実践",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zMmRrRVQ5WHY5a3d5My1ZYjVManFXekpjVnpISFN6SExmblB2bXJCcDkwOExmNjlNcWdPek4yQ3pONFhTYWNwaXFWdVFoaTRpRndid1JNUFJxWVFOdTAtTXI2ZXo?oc=5",
+   "source": "こどもとIT",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-18T01:30:00.000Z",
+   "buzz": 4,
+   "top": false,
+   "summary": "三重県立川越高校で、エネルギー企業のJERAと人気知識集団「QuizKnock」による探究学習の授業が行われました。地元の地域資源を活用することをテーマにした取り組みです。生徒たちが地域の魅力や課題について深く考える貴重な機会となりました。有名グループと企業が連携した学びとして注目されています。",
+   "points": [
+    "JERAとQuizKnockが川越高校で授業を実施",
+    "地元の地域資源を生かした探究学習を実践"
+   ],
+   "why": "子どもの学びの場に企業や人気グループが関わる新しい教育の形ですね。",
+   "talk": "QuizKnockが高校で出前授業したんだって、楽しそうで羨ましいね！",
+   "term": {
+    "word": "探究学習",
+    "meaning": "生徒自身が身近な疑問や課題を見つけて調べ、解決策を考える学習方法。"
+   },
+   "emoji": "✏️"
+  },
+  {
+   "id": "2026-12-20-am-2",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "放送枠・初回放送日決定＆KV公開！ - 「if 魔フィア」最新情報 - アニメ「魔入りました!入間くん if Episode of 魔フィア」",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XRlJkc3RxZ19rbmprR0x5U01mN1dDZ003V21KZWNXSlRxcmxxTFNJeGl6SHVQQ3oxTkpZcU5FMTYxcXhZT3o4LVJqNVFrcngzbUpGWktCc3JpMEdSajRxQ1ZJNWtUdUp3VnBmLThicWk5TmFScXUw?oc=5",
+   "source": "NHK",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-18T09:51:34.000Z",
+   "buzz": 4,
+   "top": false,
+   "summary": "人気アニメ「魔入りました！入間くん」のスピンオフ作品「if 魔フィア」の最新情報が発表されました。テレビの放送枠や初回の放送日が決まり、メインビジュアルも新しく公開されています。これまでのファンはもちろん、家族でアニメを楽しんでいる方にとっても注目のニュースです。今後の詳しい放送開始が待ち遠しいですね。",
+   "points": [
+    "アニメ「if 魔フィア」の初回放送日と枠が決定",
+    "作品の世界観を伝える新ビジュアルも公開"
+   ],
+   "why": "子どもと一緒に楽しめる新しいアニメの放送予定としてチェックできます。",
+   "talk": "入間くんのスピンオフアニメ、放送日と新しい画像が出たらしいよ！",
+   "term": {
+    "word": "KV",
+    "meaning": "「キービジュアル」の略で、作品の雰囲気を伝えるメインの宣伝用ポスター画像。"
+   },
+   "emoji": "✨"
+  },
+  {
+   "id": "2026-12-20-am-3",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "廃部の危機から17年…川越狭山ラガッツの練習拠点が一新、リーグワン初の母体企業所有スタジアムに",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13ZmVGU0NEZ2RTX2hIYnh3VGp2ekRkaG9qcEdzSjNJQTZVNGR1Nkx6WDVPQlR2aURQVnpzWnpMT3FGSFlzdXJLRWlLeXVsb2F5QWE4?oc=5",
+   "source": "東京新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T20:00:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "ラグビーチーム「川越狭山ラガッツ」の練習拠点が新しく生まれ変わりました。かつて廃部の危機に直面してから17年を経て、リーグワンで初めてとなる母体企業が所有するスタジアムになったということです。厳しい時期を乗り越えて施設が一新されたことで、今後のチームのさらなる活躍が期待されています。",
+   "points": [
+    "川越狭山ラガッツの練習拠点が新しくリニューアル",
+    "廃部の危機を乗り越え、企業所有スタジアムへ"
+   ],
+   "why": "地元のスポーツチームが地域で頑張っている姿は応援したくなりますね。",
+   "talk": "川越狭山ラガッツ、廃部の危機を乗り越えて新しい拠点ができたんだって！",
+   "term": {
+    "word": "リーグワン",
+    "meaning": "日本の社会人ラグビーの最高峰に位置する公式の全国リーグのこと。"
+   },
+   "emoji": "🏉"
+  },
+  {
+   "id": "2026-12-20-am-4",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "【特別公開／水と歩く】狭山稲荷山公園～入間川～ジョンソンタウン（埼玉県狭山市・入間市）",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03Rl80YWdjX1MtWlV1UV9wTXBWeTR1ZHJYM0I1bTdnOGpJUFNUOXdlTHMtYmJsbzluVmI5NTZrZHp1b295aWRQTDBPMlNKZ081cmdiMG9iMDRtdkVCOG83aVBhNUkwd0FWeVRfbWlB?oc=5",
+   "source": "au Webポータル",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T19:38:31.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "埼玉県狭山市と入間市にまたがるエリアで、水辺の自然や街並みを楽しむ散策ルートが紹介されています。狭山稲荷山公園から入間川沿いを歩き、アメリカ風の街並みで有名なジョンソンタウンを巡る内容です。近場でお散歩やお出かけを楽しみたいときにぴったりのコースになっています。",
+   "points": [
+    "狭山稲荷山公園から入間川、ジョンソンタウンを巡るルート",
+    "水辺の自然やアメリカ風の街並みが楽しめるコース"
+   ],
+   "why": "週末に家族で出かけたり、近場でのんびりお散歩を楽しんだりする計画の参考になります。",
+   "talk": "入間川のあたりからジョンソンタウンにかけて歩くお散歩ルートが紹介されてたよ。",
+   "term": null,
+   "emoji": "🚶‍♀️"
+  },
+  {
+   "id": "2026-12-20-am-5",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "＜少年サッカー＞エネクル杯、牛島FC・FCLIEN合同が初V チームが一つになった勝利、初の合同チーム王者が誕生 決勝でレアル狭山FCを下す 3位は上尾朝日FC・Aと江南南",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0a2NLVThXdXdkWTcwRkJUaVNXS2dYRFFPZEJ2R2NTdU8yMzFFTnJ6M09ibzA1Q1c4dTZTbklKTVRyd2hLR2N5Wm8zQzg4Um1jTGpnNnd0M1dmOFRZU1VXcWk0ajA?oc=5",
+   "source": "埼玉新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-17T05:51:00.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "埼玉県の少年サッカー大会「エネクル杯」で、牛島FCとFC LIENの合同チームが初めての優勝を果たしました。決勝戦ではレアル狭山FCを相手に見事勝利をおさめ、大会で初めてとなる合同チームでの王者が誕生しています。なお、3位には上尾朝日FC・Aと江南南が入りました。",
+   "points": [
+    "少年サッカー「エネクル杯」で牛島FCなどの合同チームが初優勝",
+    "大会で初めて合同チームの王者が誕生",
+    "3位には上尾朝日FC・Aと江南南が入賞"
+   ],
+   "why": "子どもたちのスポーツの話題として、習い事や大会の応援の席で自然と盛り上がれそうです。",
+   "talk": "埼玉の少年サッカー大会で、初めて合同チームが優勝したんだって！",
+   "term": null,
+   "emoji": "⚽"
+  },
+  {
+   "id": "2026-12-20-am-6",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "無許可「モスク」に市が撤去命令 埼玉・川越、来年9月期限",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcExIRzlHTWF0Tl9yWkxLVVg3SUVrenc1aU9nOFIzYnkxTHg0b1NkdTlsajRBcGZYWW8zamh3RmlubFpqT0Z1MlpnWXdfb2MtaE9MX3hydXFJNUxrek1hSWdYaEpJdDA2OC1FLXhHLWNtdDJ2WnlHV09iZ1o4Sm5KTWlKY3Z0ZDdl?oc=5",
+   "source": "北海道新聞デジタル",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T13:12:09.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "埼玉県川越市にあるイスラム教の礼拝所「モスク」について、市が許可を出していないとして撤去命令を出しました。撤去の期限は来年の9月までと定められています。建物をめぐるルールが守られていなかったことに対する市の対応となります。",
+   "points": [
+    "埼玉・川越市が無許可のモスクに撤去命令を出した",
+    "撤去の期限は来年9月までに設定されている"
+   ],
+   "why": "地域のルールや街の安全に関わるニュースで、身近な自治体の動きとして気になります。",
+   "talk": "川越にある無許可のモスクに、市が来年9月までの撤去命令を出したらしいよ。",
+   "term": {
+    "word": "モスク",
+    "meaning": "イスラム教の信者たちが集まってお祈りなどをする礼拝堂のことです。"
+   },
+   "emoji": "🏛️"
+  },
+  {
+   "id": "2026-12-20-am-7",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "【所沢市】※積雪や路面凍結に注意※ 12/20(日)〜21(月)にかけて積雪予報、 月曜朝の通勤通学に影響する可能性も。",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NRmJORzBVRXdINVRVbWFwMmZtUnc2eEVldUNPSHNScThJTk5pOHk5RnZMUnFjSHl6bDkyaDE2Z0F1ZW1fSzljYXhzXzBsYnVOVDMxM0JVbmlXa3ZCdlNQRWJzVkNydw?oc=5",
+   "source": "号外NET 所沢市",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T18:33:44.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "埼玉県所沢市周辺で、12月20日日曜から21日月曜にかけて雪が積もる予報が出ており、注意が呼びかけられています。雪が積もったり路面が凍結したりすると、月曜日の朝の通勤や子どもの通学に影響が出るおそれがあります。お出かけの際は足元や車の運転に十分な警戒が必要です。",
+   "points": [
+    "12月20日から21日にかけて積雪の予報が出ている",
+    "月曜朝の通勤や子どもの通学に影響が出る可能性がある",
+    "路面の凍結や積雪による転倒・事故に注意が必要"
+   ],
+   "why": "月曜の朝は子どもたちの登校や自分の出勤時間に直結するため、早めの備えが大切です。",
+   "talk": "所沢のあたり、日曜から月曜にかけて雪が積もる予報だから通勤通学は気をつけてね。",
+   "term": null,
+   "emoji": "⛄"
+  },
+  {
+   "id": "2026-12-20-am-8",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "よちよち行進「ペンギン散歩」はじまる 旭川市旭山動物園 （動画）",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4Yno3OUlYQXJEVUNSUExfbEliUld5TldCNG93cGE1SUpmMHZYV0xYbHFxTlcyODktOHI3Nk1xYnQtWDM5aENNWHJhVUdlWjN2NHBuOExsVWR3MFVxYVR1ZVdSX3g3MTlsZVE?oc=5",
+   "source": "北海道新聞デジタル",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T09:28:00.000Z",
+   "buzz": 2,
+   "top": true,
+   "summary": "北海道旭川市の旭山動物園で、冬の風物詩である「ペンギン散歩」が始まりました。ペンギンたちが雪の上をよちよちと行進する愛らしい姿が見られます。冬の運動不足を解消するために行われている恒例のイベントで、寒さを吹き飛ばすような可愛い姿が動画などでも話題になっています。",
+   "points": [
+    "旭山動物園で冬恒例のペンギン散歩が開始",
+    "雪の上をよちよち歩いて行進する愛らしい姿",
+    "冬の運動不足解消のために行われる恒例行事"
+   ],
+   "why": "可愛い動物のニュースは、家族とのだんらんや忙しい毎日のちょっとした癒やしになりますね。",
+   "talk": "旭山動物園でペンギンの散歩が始まったらしいよ、よちよち歩く姿がすごく可愛いよね！",
+   "term": null,
+   "emoji": "🐧"
+  },
+  {
+   "id": "2026-12-20-am-9",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "荷物の気分が味わえる？“日本一”乗り心地悪い乗りもの「カーレーター」の点検風景が公開される",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWJScElJcmQ2U1M0QldDOEVGU3Y1eF9kQUdyYkgtajlZbmxXMTBPOEZ6S2NmbXpIelkwWk1mRk9ibVA3aWNWc09rUkh1Tzd6aGJkYmtVM1gxRVlaS1NJSjUySEFxaS1DWS1QT05UU2pmdWUyTHFtZjNHZ1phSXdsaDM4cGhFVWhwU1diXzVn?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T08:12:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "「荷物の気分が味わえる」や「日本一乗り心地が悪い」などと話題の乗りもの「カーレーター」の点検風景が公開され、注目を集めています。独特の揺れやガタゴト感が特徴的なレトロな乗りもので、普段は見られないメンテナンスの様子に驚きや面白さを感じる人が増えています。",
+   "points": [
+    "日本一乗り心地が悪いと言われるカーレーター",
+    "荷物の気分が味わえる乗りものの点検風景を公開",
+    "独特な揺れとレトロな雰囲気がネットで話題"
+   ],
+   "why": "変わった乗りものやユニークな名所の話題は、おでかけの計画や雑談の楽しいネタになります。",
+   "talk": "日本一乗り心地が悪くて荷物の気分になれる乗りものの点検動画が話題なんだって、面白そうだよね。",
+   "term": {
+    "word": "カーレーター",
+    "meaning": "動く歩道とエスカレーターを合わせたような、人を乗せて運ぶスロープ状の乗りものです。"
+   },
+   "emoji": "🛗"
+  },
+  {
+   "id": "2026-12-20-am-10",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "「やばっ！って…」小林悠が現役ラストマッチでまさかの“出遅れ”。先制弾のアタッカーを待たせた理由は？ スタンドからは笑い声も（SOCCER DIGEST Web）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HckpTckxpRHp6X29TUm9qTjVNTVVwZFVWd1lpbTkzb2ZpQ0l3MV9wNFYya0I4NlpEUXc0cHpKT0ZjTDMxT1NyaVdPTnV2NHpnV012SGZrWlp1RkN2T1FoVkdwV3B3UDVkSTJjX2tyMXhBQTVKTkdSSzZKYTBZWWM?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T12:00:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "サッカーの小林悠選手が現役ラストマッチで、まさかの出遅れをしてしまう珍事がありました。先制ゴールを決めた仲間を待たせてしまう事態となり、本人は「やばっ！」と焦ったそうですが、スタンドからは笑い声が起きるなど和やかな雰囲気に包まれました。引退試合で見せたお茶目な一幕が話題になっています。",
+   "points": [
+    "小林悠選手が現役最後の試合でまさかの出遅れ",
+    "ゴールを決めた仲間を待たせてスタンドも思わず笑顔に",
+    "本人も焦ったという微笑ましい引退試合の珍事"
+   ],
+   "why": "スポーツの珍プレーや温かいハプニングは、家族や職場での気軽な雑談にぴったりの話題です。",
+   "talk": "サッカーの小林悠選手が引退試合でまさかの出遅れをして、会場が笑いに包まれたらしいよ！",
+   "term": null,
+   "emoji": "⚽"
+  },
+  {
+   "id": "2026-12-20-am-11",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "世界のヒツジを学ぼう いしかわ動物園で干支展｜社会｜石川のニュース",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uNExqMzd1ZnhmQkJrYk1IQXN2Y05jQWVkNkRPcGtxU250TVV6anM5ajR2VnR0eFllU2FvS2RwcGRscENkZkRIeHFfLTJEWWhpY0NYQzJkbw?oc=5",
+   "source": "北國新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T20:00:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "石川県能美市にある「いしかわ動物園」で、来年の干支にちなんで世界のヒツジについて学べる「干支展」が始まりました。世界各地に生息するさまざまな種類のヒツジの特徴や生態が紹介されています。年末年始のおでかけにもぴったりで、干支の動物について親子で楽しく知ることができる企画です。",
+   "points": [
+    "いしかわ動物園で来年の干支にちなんだ企画展",
+    "世界各地のさまざまなヒツジの特徴や生態を学べる",
+    "年末年始のおでかけや家族での学びにぴったり"
+   ],
+   "why": "お正月の干支にちなんだ展示は、季節の移り変わりを感じたり子どもとのお出かけ先を選んだりする参考になります。",
+   "talk": "いしかわ動物園で干支のヒツジ展が始まったみたいだよ、いろんな種類のヒツジがいるんだって！",
+   "term": {
+    "word": "干支展",
+    "meaning": "その年や次の年の干支（十二支の動物）をテーマにして開かれる特別な展示のことです。"
+   },
+   "emoji": "🐑"
+  },
+  {
+   "id": "2026-12-20-am-12",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "巨人内野手が「小宮山悟すぎる」 まさかの眼鏡投手…“激変”でも「面影がしっかり」（Full-Count）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoSmN2ZUtmb2gyNV9Sd1B1d1ltc1ppUHdDUDJFaVdtZTRvNWFOdk4wbGQ1OFlLYXF1TXFQbnlqN002b1JSUEZoMmNnbUs3WGhNdnNIOUJ2NWd0UENKV0QzWHJIQWYxT3RVRVpvREdjQTU2SjF5RG5IN3dpdERqazA?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T05:20:49.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "巨人の内野手が眼鏡をかけて投球する姿が、元プロ野球選手の小宮山悟さんにそっくりだと話題になっています。いつもと雰囲気が大きく変わりつつも、よく見ると面影がしっかり残っている様子がファンの注目を集めました。普段とは違う意外な姿が、思わずクスッと笑ってしまうような楽しい話題として盛り上がっています。",
+   "points": [
+    "巨人の内野手が眼鏡姿で投球し話題に",
+    "元投手の小宮山悟さんに似ていると注目",
+    "雰囲気が激変しても面影が残ると評判"
+   ],
+   "why": "普段と違うギャップのある姿は、家族や職場でのちょっとした雑談のネタにぴったりです。",
+   "talk": "巨人の選手が眼鏡をかけて投げてる姿が、小宮山さんにそっくりって話題らしいよ！",
+   "term": {
+    "word": "内野手",
+    "meaning": "野球で、グラウンドのダイヤモンド周辺を守る選手のことです。"
+   },
+   "emoji": "⚾"
+  },
+  {
+   "id": "2026-12-20-am-13",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "与野党、定数減で最終攻防 首相出席の集中審議焦点 ２３日会期末、日程窮屈｜四国新聞WEB朝刊",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92NXZiZVEtbEtBVmNwUWRERlFMQUhQck8tZy1RMGktaXdneFNZQVlUc2pKOGpHNzZnTlcwS19CdHNqYjlGUTN2UnpGSHRUNG1rSWk5TVNpZTRXWjNmZk9XSHBxTGlyU2pxLTk5WG9INTNqQjlJTHM00gF8QVVfeXFMUFBkMktCYk5nMmtVWWpXSlRnYTR1LWxrSl9taVdwaXIyQ2JCcjB2NlRZNDZQV2haTXFFSlFLblAzTVgyMmp4TGtTLV9Fa1oyNjNfd243YXI0dUdEYTB5UDB6azVEblBrVFFnZTZTbE9ZRnd6dlBoaGFoTGx0VQ?oc=5",
+   "source": "四国新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T20:07:38.000Z",
+   "buzz": 3,
+   "top": true,
+   "summary": "四国新聞によりますと、国会が23日に会期末を迎えるのを前に、議員の定数を減らす改革をめぐって与党と野党の駆け引きが続いています。日程がとても詰まっており、首相が出席する集中審議の開催などが大きな焦点となっている状況です。限られた時間の中で議論がどこまで進み、どのような結論が出るのかが注目されています。",
+   "points": [
+    "国会会期末の23日に向け定数減の議論が山場",
+    "首相が出席する審議の開催が焦点となっている",
+    "限られた日程の中で与野党の駆け引きが続く"
+   ],
+   "why": "国会議員の人数や進める政策の行方は、税金の使い道など私たちの暮らしにも関わってきます。",
+   "talk": "国会の議員定数を減らす議論、今度の23日までにまとまるのかな？",
+   "term": {
+    "word": "定数減",
+    "meaning": "法律などで決められている議員の席の数を減らすこと。"
+   },
+   "emoji": "🏛️"
+  },
+  {
+   "id": "2026-12-20-am-14",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "＜主張＞与党税制大綱 財源確保に課題を残した 社説",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zR2VTWDJacFBZUXI0eEsxaGFyUTYyWVhlR0FVcEx1X09OeWNiQU1tblEzZ1hVTDl1ZXhCTURrMmtNZXBBSTROM3k1OXJXaWJpZkVXaUlNNDh2R0xmZHBzd3BhYmRIWkNHcGF1VUYzaFBaWXBkS2c?oc=5",
+   "source": "産経ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T20:00:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "産経新聞の社説によりますと、政府・与党がまとめた来年度以降の税制改正大綱について、政策を進めるための安定した財源の確保に課題が残ったと指摘されています。税金の仕組みの見直しが進められる一方で、必要となるお金をどうやってしっかりと賄っていくのかという点について、今後も丁寧な議論や検討が求められています。",
+   "points": [
+    "与党が決定した税制大綱について社説が指摘",
+    "政策に必要な財源の確保に課題が残る結果に",
+    "今後の税制や安定した財源作りが注目される"
+   ],
+   "why": "税制の変更や財源の行方は、家計の負担や身近な行政サービスに直接つながる問題です。",
+   "talk": "新しい税金の計画が決まったみたいだけど、財源の確保に課題があるらしいね。",
+   "term": {
+    "word": "税制大綱",
+    "meaning": "政府や与党が毎年まとめる、今後の税金の見直し方針のこと。"
+   },
+   "emoji": "🪙"
+  },
+  {
+   "id": "2026-12-20-am-15",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "防衛費増額 市民ら抗議 国会前「主権者は私たち」",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FdE5RSnVMMHhxVmpLeUdTM1FoYW8zblVLMmluSjB3cWpPeXFySnJxT1VRN05lX0FRQ1FvLVJXV0ZwWW1RYWFPQ01aTkUtMzEtdHhKRGFTMEFEeG8?oc=5",
+   "source": "山陰中央新報デジタル",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T19:00:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "山陰中央新報デジタルによりますと、国の防衛費を増やす方針に対して、市民らが国会の前で抗議の声を上げました。集まった人たちは「主権者は私たち」と訴え、防衛予算を大幅に増やす動きに反対しています。国の予算の使い道や安全保障のあり方をめぐり、国民の間でも様々な意見が出ている中での集会となりました。",
+   "points": [
+    "防衛費の増額に対して国会前で市民が抗議した",
+    "「主権者は私たち」と訴え、反対の声を上げた"
+   ],
+   "why": "国の予算の使い道や税金の使われ方は、私たちの普段の生活や家計にも関わってきます。",
+   "talk": "国会の前で、防衛費を増やすことに反対する市民の抗議があったらしいね。",
+   "term": {
+    "word": "主権者",
+    "meaning": "国の政治のあり方を最終的に決める最高の権利を持っている人のことです。"
+   },
+   "emoji": "📢"
+  },
+  {
+   "id": "2026-12-20-am-16",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "『芸人総選挙2026』",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ORmlEUXk5Y3dmNUNIZVJTSTlCRURGNFlJZ3d5YlVXcGFQR3hzZzI3dEtuU3MxS09XelU3enBvN1lTdXdnOW9TZHE4VlRNeVl3V2IyX3pydw?oc=5",
+   "source": "TBSテレビ",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T18:19:37.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "TBSテレビが『芸人総選挙2026』という番組に関する情報を伝えています。現時点では見出しのみの公表となっており、番組の詳細な企画内容や出演者などの具体的な情報は明かされていません。今後の詳しい発表が待たれます。",
+   "points": [
+    "TBSテレビが『芸人総選挙2026』の情報を伝えた",
+    "詳しい放送内容や出演者は今後の発表が待たれる"
+   ],
+   "why": "テレビのお笑い番組や特番の情報は、毎日の家族のだんらんや息抜きの話題になります。",
+   "talk": "テレビで『芸人総選挙2026』っていう企画があるみたいだよ、気になるね。",
+   "term": null,
+   "emoji": "📺"
+  },
+  {
+   "id": "2026-12-20-am-17",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "今年日本一面白かった芸人決定★",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lOHdLVVhPWEYwQ3JBUTZCTURuUkFMeUVoY2MzNWdjbGdzQmktb20yTnlvYkEtZ05qSF9PQmk1S0pYalY1MEZNaWE4QQ?oc=5",
+   "source": "TVer",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T13:17:08.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "動画配信サービスのTVerで、今年日本一面白かった芸人を決定する企画が配信されています。タイトルに政治という言葉が含まれていますが、詳細は明らかにされていません。どんな内容なのか、お笑い好きなら思わず気になってしまう話題ですね。",
+   "points": [
+    "TVerで今年日本一面白かった芸人を決める企画が配信中",
+    "タイトルに政治という言葉があるが詳細は不明"
+   ],
+   "why": "忙しい家事やパートの合間の息抜きに、家族や友人と最近の面白いテレビ番組として楽しくおしゃべりできそうです。",
+   "talk": "TVerで今年日本一面白かった芸人を決める番組が配信されているみたいだよ。",
+   "term": null,
+   "emoji": "📺"
+  },
+  {
+   "id": "2026-12-20-am-18",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "日銀追加利上げ 物価抑制と景気注視して",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5dS1Pc2tpbUVSLV9tekJzeVhVNFphY0JIb1lPUkZUYUpHZjN3NVdYaFkyUUMzMUppaVNkWEFBanFDVHZXdkNWXzRIRGNDSjQ?oc=5",
+   "source": "熊本日日新聞社",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T20:00:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "日銀が追加の利上げを決めました。物価の上がり方を抑えつつ、景気の様子をしっかり見ながら進めていく方針です。私たちの暮らしにどう影響するのか、これからの動きに注目が集まっています。",
+   "points": [
+    "日銀が追加の利上げを決定しました",
+    "物価の抑制と景気の様子を見極めます",
+    "今後の暮らしへの影響に注目です"
+   ],
+   "why": "金利や物価の動きは、住宅ローンや貯金の利息などを通じて私たちの家計に直接関わってきます。",
+   "talk": "日銀がまた利上げしたってニュースで見たけど、これからのローンや貯金への影響が気になるよね。",
+   "term": {
+    "word": "利上げ",
+    "meaning": "中央銀行が政策金利を引き上げることで、世の中の金利が上がり、物価の安定などを図る仕組みです。"
+   },
+   "emoji": "💴"
+  },
+  {
+   "id": "2026-12-20-am-19",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261218de93978",
+   "source": "NHK",
+   "desc": "ファミリーマートは、スマートフォンのアプリで登録した写真や書類などを店舗のコピー機で印刷できるサービスが不正アクセスを受け、36万件あまりの印刷データが漏えいしたおそれがあると発表しました。 漏えい…",
+   "img": "",
+   "time": "2026-12-18T11:10:50.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "ファミリーマートは、スマホアプリから店舗のコピー機で書類などを印刷するサービスが不正アクセスを受けたと発表しました。登録された写真や書類などの印刷データ、およそ36万件が漏えいしたおそれがあります。",
+   "points": [
+    "ファミマの印刷サービスが不正アクセスを受けました",
+    "約36万件の印刷データ漏えいのおそれがあります",
+    "スマホアプリを使ったサービスに関するトラブルです"
+   ],
+   "why": "スマホを使った便利なサービスは身近ですが、思わぬトラブルで個人情報が漏れる危険があると知っておきたいですね。",
+   "talk": "ファミマのスマホプリントでデータ漏えいのおそれがあるみたいだから、ちょっと心配になっちゃうね。",
+   "term": {
+    "word": "不正アクセス",
+    "meaning": "許可されていない人が、コンピューターネットワークやシステムに侵入することです。"
+   },
+   "emoji": "🖨️"
+  },
+  {
+   "id": "2026-12-20-am-20",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "日銀が12月18日に利上げ。ゆうちょ銀行の定期貯金に100万円を1年預けた利息は5578円。金利が上がったいま、定期に預けるべき？それとも投資に回したほうがいい？（LIMO）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ocDMxYVJEWHJNcTdsVURDRDNCUnVmUlp4WG9uYS1qbEk2eU1JckNOOUVBM0l6T1BtakxDYmFicXJFcjBxcXVYYUZ6UXNXTmVKZWFfTFVMenM4NmQ2al92MmtGWk00amdvRVlUZURFWVZQMEoydHBmU0tMRVdaSW8?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T12:48:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "日銀の利上げにより、ゆうちょ銀行の定期貯金などの金利にも変化が出ています。100万円を1年預けた場合の利息が変わるなか、お金を定期貯金に預けたままにするか、投資に回すか悩むところです。",
+   "points": [
+    "日銀の利上げで金利や利息が変わってきています",
+    "100万円を預けた場合の利息に変化が出ています",
+    "定期貯金にするか投資にするか悩ましいところです"
+   ],
+   "why": "金利が上がってきた今、貯金と投資のどちらにお金を回すべきか、我が家の家計管理を考えるきっかけになります。",
+   "talk": "最近金利が上がってきたから、貯金と投資のどちらにするか本当に迷っちゃうよね。",
+   "term": {
+    "word": "政策金利",
+    "meaning": "中央銀行が一般の銀行に貸し出すときの金利で、世の中の預金やローンの金利の基準になります。"
+   },
+   "emoji": "🏦"
+  },
+  {
+   "id": "2026-12-20-am-21",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "「外国人職員がいなければ回らない」介護現場、賃上げへの切実な願い",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xel93MnkyTDN2MVRHaDl0VlpCZTNLRUUtLWphcDdwZjlaRW43eFJ4cGJLMUZsaHgyNUtJcVBwMGRMQmd4OUdORURZVWRKSWtXNEI2X0VseG56REZnanhZdzlHaGdxeGM?oc=5",
+   "source": "朝日新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T21:00:00.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "人手不足が続く介護の現場では、外国人職員の存在が不可欠になっています。現場からは、仕事の重要性に見合った賃上げを求める切実な声があがっており、働きやすい環境づくりが求められています。",
+   "points": [
+    "介護現場は外国人職員がいないと回らない状態です",
+    "賃上げに対する切実な願いがあがっています",
+    "働きやすい環境づくりが急務となっています"
+   ],
+   "why": "私たちの身近にある介護サービスを支える現場の事情を知ることは、これからの福祉を考えるうえで大切です。",
+   "talk": "介護の現場って外国人の人たちにすごく支えられているんだね。もっと賃金も上がってほしいよね。",
+   "term": {
+    "word": "賃上げ",
+    "meaning": "働く人たちの給料や時給の金額を引き上げることで、生活の安定や労働意欲の向上につながります。"
+   },
+   "emoji": "👵"
+  },
+  {
+   "id": "2026-12-20-am-22",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "＜主張＞日銀が追加利上げ 景気見極め物価高抑制を 社説",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uZlMyaHo5akprS0hCbDF6MEszMTVyaWJFUXFDeGJRc2pVbE8yU0V6ZktmSTF4R0dOS0ZWQ3NNRzNZT0xRUGVGSFdIa05LS2ZTb1VHZXJ1cGJDaDI1dHY0WlhQU2E3MXBuWi1tUk43dTFsdFNuV1E?oc=5",
+   "source": "産経ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T20:01:00.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "日本銀行が新たに追加の利上げを行いました。これは、私たちの生活に負担をかけている物価高を抑えるためのものです。今後は景気の様子をしっかりと見極めながら進めていくことが大切だと社説で伝えられています。",
+   "points": [
+    "日本銀行が新たに追加の利上げを行いました",
+    "物価が高くなっているのを抑えるためです",
+    "今後は景気の様子をよく見極めることが大切です"
+   ],
+   "why": "金利や物価の動きは、私たちの住宅ローンや毎日の買い物などの家計に直接関係してくるので気になりますね。",
+   "talk": "日銀が追加で利上げをしたらしいんだけど、これからの物価やローンの金利はどうなるか気になるよね。",
+   "term": {
+    "word": "利上げ",
+    "meaning": "金利を引き上げることで、高くなりすぎた物価の上がり方を抑えるなどの効果があります。"
+   },
+   "emoji": "📈"
+  },
+  {
+   "id": "2026-12-20-am-23",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261220de94441",
+   "source": "NHK",
+   "desc": "ルーマニア沖の黒海であわせて3隻の商船が無人機による攻撃を受け、1人が行方不明になっていて、ルーマニアの大統領はロシアによる攻撃だったとして非難しました。",
+   "img": "",
+   "time": "2026-12-19T21:11:30.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "ルーマニア沖の黒海で、あわせて3隻の商船が無人機による攻撃を受けました。この攻撃で1人が行方不明となっています。ルーマニアの大統領は、この攻撃はロシアによるものだと強く非難しました。ウクライナ周辺の海域で緊張が続いています。",
+   "points": [
+    "ルーマニア沖の黒海で商船3隻が無人機攻撃を受ける",
+    "1人が行方不明になりルーマニア大統領がロシアを非難",
+    "ウクライナ周辺での緊迫した状況が続いている"
+   ],
+   "why": "海外の紛争や海でのトラブルは、私たちの生活で使うエネルギーや輸入品の価格に影響することがあります。",
+   "talk": "黒海の方で商船が無人機に攻撃されたってニュースで言ってたよ。1人行方不明だって...",
+   "term": {
+    "word": "無人機",
+    "meaning": "人が乗らずに、遠隔操作や自動で飛行や航行をする機械のことです。"
+   },
+   "emoji": "🚢"
+  },
+  {
+   "id": "2026-12-20-am-24",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も”",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94207",
+   "source": "NHK",
+   "desc": "アメリカのトランプ大統領は韓国のイ・ジェミョン（李在明）大統領と会談し、韓国に対するアメリカの貿易赤字などに不満を示した上で、韓国に駐留するアメリカ軍について「よい解決策がみつかればよいが、そうでなけ…",
+   "img": "",
+   "time": "2026-12-19T06:11:48.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "アメリカのトランプ大統領が韓国のイ・ジェミョン大統領と会談しました。トランプ大統領は、韓国に対するアメリカの貿易赤字などに不満を示しました。さらに、韓国にいるアメリカ軍の駐留についても言及し、今後の動向が注目されています。",
+   "points": [
+    "トランプ大統領と韓国のイ・ジェミョン大統領が会談",
+    "アメリカの貿易赤字などにトランプ大統領が不満を示す",
+    "在韓米軍の撤退についても言及された"
+   ],
+   "why": "アメリカと韓国の関係の変化は、日本の安全保障やアジア全体の経済にも大きく関わってきます。",
+   "talk": "トランプ大統領が韓国との貿易赤字に不満を持っていて、在韓米軍の撤退にも触れたらしいよ。",
+   "term": {
+    "word": "貿易赤字",
+    "meaning": "国同士のモノの売買で、外国から買った金額（輸入）が、売った金額（輸出）よりも多い状態のことです。"
+   },
+   "emoji": "🤝"
+  },
+  {
+   "id": "2026-12-20-am-25",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "日韓 LNGの緊急融通などで覚書締結",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261218de93936",
+   "source": "NHK",
+   "desc": "中東情勢を受けてエネルギーの安定調達が課題となるなか、政府は韓国との間で、LNG＝液化天然ガスを緊急時には互いに融通しあうことなどを盛り込んだ覚書を交わしました。",
+   "img": "",
+   "time": "2026-12-18T10:10:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "中東情勢が不安定になる中、日本政府は韓国との間でエネルギーの安定確保に向けた覚書を交わしました。LNG＝液化天然ガスが万が一足りなくなった際、お互いに融通しあう仕組みを作ります。エネルギーの確保は暮らしに直結する重要な課題です。",
+   "points": [
+    "日本と韓国の間でLNGを緊急時に融通しあう覚書を締結",
+    "中東情勢を受けてエネルギーの安定調達が課題に",
+    "いざという時に助け合える仕組みを作る"
+   ],
+   "why": "電気やガスなどのエネルギーが安定して手に入るかどうかは、毎月の光熱費や私たちの生活に直接関わります。",
+   "talk": "日本と韓国で、ガスが足りなくなったときに助け合えるように取り決めをしたんだって。",
+   "term": {
+    "word": "LNG",
+    "meaning": "液化天然ガスのことで、天然ガスを冷やして液体にして、船などで運びやすくしたものです。"
+   },
+   "emoji": "⚡"
+  },
+  {
+   "id": "2026-12-20-am-26",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "フィリピンのドゥテルテ副大統領、罷免され公職追放 2028年大統領選に出られず",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRUXBsbnFfMW8zR054MHEwMURTcHRYVWxQY1dyWkdqblJVVkhjempCWEw4dWNwa0l4dTJLb01LYTE1VzZZdFo4czRUclp0WFZia3gzZVZ5S0ZONXpfaVYtc9IBZkFVX3lxTE9xVmtZUVBNUUs1emFmNWV1QWF2bHdxVE90WE5VSHdmNkVDNTRvRGRLRHV5MTZVbFVURE94aXkzUnh4dEJERU9uTlVqODlFYTZQZ3VoSFFGRUJlMlVuYnhkR2lCQ1pDdw?oc=5",
+   "source": "BBC",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-18T13:58:48.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "フィリピンのドゥテルテ副大統領が罷免され、公職から追放されることになりました。これにより、2028年に行われる次期大統領選挙に出馬することができなくなります。現地の政治状況に大きな影響を与えるニュースです。",
+   "points": [
+    "フィリピンのドゥテルテ副大統領が罷免される",
+    "公職追放となり次の大統領選に出られなくなる",
+    "今後のフィリピンの政治の動きに注目が集まる"
+   ],
+   "why": "アジアの近隣国の政治の大きな変化は、日本との外交や国際関係にも影響を与えることがあります。",
+   "talk": "フィリピンのドゥテルテ副大統領が罷免されて、次の大統領選に出られなくなったってニュースで見たよ。",
+   "term": {
+    "word": "罷免",
+    "meaning": "その人の仕事や役職を、上の立場の人や組織の決定で無理やり辞めさせることです。"
+   },
+   "emoji": "🇵🇭"
+  },
+  {
+   "id": "2026-12-20-am-27",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "ウクライナで人気のザルジニー元司令官が駐英大使辞表提出、次期大統領選準備の憶測も",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXpjN3FGQUdDOWt6OUNjSU5DMXZOV09LM0FQRmpyaVVmTk1LQ1JkbkVvY3Q5TzdMS2l5TmtrZFZ1MXhXNDZKcEJFUFIwRHU0YjAxbk90OUM1SWE2UUd3LWhORVBUTUVSbEJwNFlWbXl6NVhER3V5X1hQckhXbHVtRVdqUUhINTFLNTVpOQ?oc=5",
+   "source": "産経ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T15:01:21.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "ウクライナで国民的人気誇るザルジニー前司令官が、駐英大使の辞表を提出しました。次期大統領選に向けた動きではないかと憶測が広がっています。今後のウクライナの政治の動きに注目が集まっています。",
+   "points": [
+    "ウクライナの人気政治家が駐英大使の辞表を提出",
+    "次期大統領選への出馬準備の憶測が出ている"
+   ],
+   "why": "ウクライナのリーダーが変わるかもしれないニュースは、世界の平和や私たちの暮らしにも影響する大切な話題です。",
+   "talk": "ウクライナの人気者が大使を辞めたらしいよ。次の大統領選に出るんじゃないかって噂されてるんだってね。",
+   "term": {
+    "word": "憶測",
+    "meaning": "はっきりとした証拠がないまま、あれこれと推測して想像すること。"
+   },
+   "emoji": "🇺🇦"
+  },
+  {
+   "id": "2026-12-20-am-28",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "「家族じまい」相談 年末増加の訳",
+   "link": "https://news.yahoo.co.jp/pickup/6606858?source=rss",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T11:51:49.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "親との関係に悩む子どもからの縁切り相談が年末に増える傾向にあるため、民間サービスが専用の窓口を開設しました。背景には、虐待や過干渉による長年のストレスや恨みがあるといいます。代表の男性は本を出版し、絶縁だけでなくそれぞれの形での関係の見直しを呼びかけています。",
+   "points": [
+    "親との縁切りを考える子どもの相談が年末に増加",
+    "虐待や過干渉によるストレスが主な背景",
+    "専門窓口の代表が書籍を出版し、後悔のない方法を提案"
+   ],
+   "why": "身近な家族であっても、関係性を見直す選択肢があることを知るきっかけになります。",
+   "talk": "最近は親との関係を断つ「家族じまい」なんて言葉もあるみたいだよ。",
+   "term": {
+    "word": "過干渉",
+    "meaning": "子どもに対して親が干渉しすぎて、自由にさせないこと。"
+   },
+   "emoji": "🏠"
+  },
+  {
+   "id": "2026-12-20-am-29",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "国民民主大阪、都構想に反対「副首都と別のもの」 元維新市議3人目擁立",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQaHk2NmJzaTJfXzdYRVBVNDhTWTB0LW5LRUdaSGs4ajBadzZVWEwzR1N1ZTU2YUJZejhjcEtHRTY0TUxFaEhaWDI0YTZwREhralFPNmFTOEhzWGpmZWFGT1RfYVNxR1RZM3djT0t3cUgwT0N2Wnc?oc=5",
+   "source": "産経ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T11:14:57.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "国民民主党の大阪府連は、大阪都構想について「副首都と別のもの」として反対する立場を示しました。また、元維新の市議を3人目として擁立するなど、動きを活発化させています。今後の政治的な動向に注目が集まっています。",
+   "points": [
+    "国民民主大阪が都構想に反対の姿勢を示す",
+    "「副首都と別のもの」という考えを表明",
+    "元維新の市議を3人目として新たに擁立"
+   ],
+   "why": "地域の政治や行政のあり方は、私たちの暮らしや税金の使われ方に直結します。",
+   "talk": "国民民主の大阪府連が都構想に反対しているってニュースで見たよ。",
+   "term": {
+    "word": "擁立",
+    "meaning": "選挙などで、特定の人を候補者として立てること。"
+   },
+   "emoji": "🗳️"
+  },
+  {
+   "id": "2026-12-20-am-30",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "北海道震度5強、太平洋プレート内で発生 巨大地震の切迫状況「変化はない」と専門家",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3a0VFQkN4M0NwWnZBN2tudGRNRUY5RjVwcTRSeUo2cHo2S3VtQnZSX01mWC03U0ZOWFB2ejFibTRoRjg0aHdMVmNqVVhjZ3VOajhKY0Nwc3FQcFhnUVRnZ24zX25NNTNSZ3l6emRFMkp1Y3pFbFE?oc=5",
+   "source": "産経ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T10:58:29.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "北海道で観測された震度5強の地震について、専門家は太平洋プレート内で発生したものだと分析しました。今回の地震によって、将来心配されている巨大地震の切迫した状況には「変化はない」としています。日頃からの地震への備えを改めて確認することが大切です。",
+   "points": [
+    "北海道で震度5強の地震が太平洋プレート内で発生",
+    "専門家は巨大地震の切迫状況に「変化はない」と説明",
+    "日頃からの地震への備えが重要"
+   ],
+   "why": "いつ起きるかわからない地震への備えを、家庭でも再度確認しておきたいですね。",
+   "talk": "北海道の地震があったけど、巨大地震の切迫度には変化はないんだってね。",
+   "term": {
+    "word": "プレート",
+    "meaning": "地球の表面を覆う、岩盤の大きな板のこと。"
+   },
+   "emoji": "震"
+  },
+  {
+   "id": "2026-12-20-am-31",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "住宅で腹部に包丁が刺さった７８歳女性死亡、帰宅した息子が発見…群馬・太田",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEeDBZamhtWXJMRVIwRlMzRUxadG5rQ2NSaThVVlowZ0lEVkR4Q3BmcU1GNC1xWm40NDhzcEU4bjV3eGE0a0ZXdmlUZ0ZDWG5hX3RZZFByRTRHcjNWWVF3UTcyZmhNT2JSVUtUUDZBM1pIdw?oc=5",
+   "source": "読売新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T06:18:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "群馬県太田市の住宅で、78歳の女性が腹部に包丁が刺さった状態で死亡しているのが見つかりました。仕事を終えて帰宅した息子が発見し通報しました。警察が当時の詳しい状況や経緯について慎重に調べています。",
+   "points": [
+    "群馬県太田市の住宅で78歳女性が死亡しているのが見つかる",
+    "腹部に包丁が刺さった状態で、帰宅した息子が発見",
+    "警察が詳しい状況を調査中"
+   ],
+   "why": "身近な住宅街で起きた痛ましい事件として、地域の安全について考えさせられます。",
+   "talk": "群馬の家で、帰宅した息子さんが包丁が刺さったお母さんを見つけたらしいよ。",
+   "term": null,
+   "emoji": "⚠️"
+  },
+  {
+   "id": "2026-12-20-am-32",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "陸自隊員死亡事件「主催者側は責任負わない」同意書出させたか",
+   "link": "https://news.web.nhk/newsweb/na/nd-20261219de94391",
+   "source": "NHK",
+   "desc": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加したあと死亡した事件で、逮捕された元自衛隊員らが、死亡した隊員に「訓練中のけがなどについて主催者側は責任を負わない」とする趣旨の「同意書」を…",
+   "img": "",
+   "time": "2026-12-19T20:41:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "陸上自衛隊の25歳の隊員が「私的な訓練」と称した集まりに参加した後に死亡した事件で、逮捕された元自衛隊員らが、死亡した隊員に対して訓練中のけがなどの責任を主催者は負わないとする同意書を出させていたことが分かりました。警察は事件の詳しい経緯を調べています。",
+   "points": [
+    "陸自隊員の死亡事件で元自衛隊員らが逮捕された",
+    "訓練中の責任を負わないとする同意書を出させていた",
+    "警察が事件の詳しい経緯について調べている"
+   ],
+   "why": "安全管理や個人の活動に関する責任のあり方は、身近な私たちの生活や安全を考える上でも気になりますね。",
+   "talk": "自衛隊の人の私的な訓練で、ケガの責任を負わない同意書があったってニュースで見かけたよ。",
+   "term": null,
+   "emoji": "⚠️"
+  },
+  {
+   "id": "2026-12-20-am-33",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "タリーズ 一部商品10～40円値上げ",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yUG9Bei1NRjBYT2llWUlzQmxqdlowYVRjc0lzSFljclVOcWNEZ2hHWDh3RVlCSmRBWTFNVlhMWmVRbHhOV01oM0dZYUVRMVpV?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-18T12:13:59.000Z",
+   "buzz": 4,
+   "top": true,
+   "summary": "カフェチェーンのタリーズコーヒーで、一部のメニューが10円から40円値上げされることが分かりました。コーヒー豆をはじめとした原材料費や、人件費などのコスト上昇が主な理由とみられます。普段からパート帰りや休憩時間にお店を利用している人にとっては、お財布への影響が少し気になるニュースです。",
+   "points": [
+    "タリーズの一部商品が10〜40円値上げ",
+    "原材料や人件費の高騰が背景",
+    "カフェの利用時に出費が少し増える見込み"
+   ],
+   "why": "お茶やランチでよく利用するお店のメニューが高くなると、日々の息抜きにかかる出費に直結します。",
+   "talk": "タリーズの一部メニューが10円から40円値上げされるらしいよ。",
+   "term": null,
+   "emoji": "☕"
+  },
+  {
+   "id": "2026-12-20-am-34",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "【お得品】年末年始はお部屋を映画館にしよう！ニトリの「コンパクト プロジェクター」が期間限定値下げ中！8991円なのは31日までだから急いで！",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rOTRMRkVZaW5TRlBPdGFKa294UWtSZFUzNk9PXzZuMnlQdll5TG9lM1E3bVFVZ1hYQXRvRGNBRV9fUzdwN0xFMENnVFA?oc=5",
+   "source": "LIMO | くらしとお金の経済メディア",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T21:10:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "ニトリで販売されている人気の「コンパクトプロジェクター」が、12月31日までの期間限定でお得に値下げされています。価格は税込み8991円になっており、年末年始におうちで映画や動画を楽しみたい方にぴったりです。小型で場所を取らないため、家族が集まるリビングや寝室などで手軽に大画面を楽しめます。",
+   "points": [
+    "ニトリの小型プロジェクターが値引き中",
+    "12月31日までの限定価格で8991円",
+    "年末年始の映画鑑賞などにおすすめ"
+   ],
+   "why": "年末年始におうちで過ごす家族の団らんや娯楽を手頃な予算で充実させられます。",
+   "talk": "ニトリの小型プロジェクターが、大晦日まで8991円に値下げしてるって知ってた？",
+   "term": {
+    "word": "プロジェクター",
+    "meaning": "パソコンやスマホなどの映像を、壁やスクリーンに大きく映し出す機器のことです。"
+   },
+   "emoji": "📽️"
+  },
+  {
+   "id": "2026-12-20-am-35",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "繰り上げ受給で年金月19万円「家計の足しにと始めた定食屋が月10万円の赤字」62歳男性の年金生活",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RQldzSVhFb3ZkQ0Q0RGFsd0NWSEZWTmtFTTJ4Sk1SSHlqNWZVd2hqdDVZZlU2WnpFeVZMN1NwZ2xPRTRkZmpJT1l2azdwSGpmWHVwanBzVmpaS1BCV3R3?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T13:44:21.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "年金を早めに受け取る繰り上げ受給を選び、月19万円をもらいながら暮らす62歳の男性の事例が紹介されています。男性は家計の足しにしようと定食屋を始めましたが、毎月およそ10万円の赤字が出てしまっているそうです。老後の生活費を補うための自営業が、かえって負担になってしまう厳しい現実が浮き彫りになっています。",
+   "points": [
+    "62歳男性が年金を繰り上げ受給し月19万円",
+    "家計の足しの定食屋が月10万円の赤字に",
+    "老後の収入づくりが裏目に出るケースも"
+   ],
+   "why": "老後の暮らしを支えるための働き方や年金の受け取り時期について、慎重に考えるきっかけになります。",
+   "talk": "定食屋さんを始めても月10万円赤字になっちゃう年金生活の話、結構身につまされるよね。",
+   "term": {
+    "word": "繰り上げ受給",
+    "meaning": "本来65歳からもらえる年金を、60歳から64歳の間に前倒しして受け取ること。受給額は減ります。"
+   },
+   "emoji": "🍚"
+  },
+  {
+   "id": "2026-12-20-am-36",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "「2028年4月になると年金は今よりも増えますよ」子2人を育てる46歳父が知らなかった “障害年金増額”のカラクリ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VSHRpMXZTbWJDOGplTDZNZ291SmJGMGg4NDktMTdJS21qM1dHdlJmOXJzeU9UYlZ1cWVyejJqOXY1ZGVVLVlHMi1EaHN6MEpjTDdmakhiRDBvRGJEVjY4?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T12:04:31.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "2人の子どもを育てる46歳の父親が、受給している障害年金について知らなかった仕組みが取り上げられています。ある条件が整うことで「2028年4月になると年金が今よりも増える」という説明を受け、増額のカラクリを知ることになりました。年金の制度や将来もらえる金額の変化には、本人が気づきにくいポイントもあるようです。",
+   "points": [
+    "子2人を育てる46歳父の障害年金の話",
+    "2028年4月に年金が増額される仕組み",
+    "知られていない年金受給のルールに注目"
+   ],
+   "why": "公的な年金制度には知られていないルールも多く、将来の家計管理や備えに関わってきます。",
+   "talk": "障害年金って、条件次第で将来増額されるタイミングがあるらしいよ。知ってた？",
+   "term": {
+    "word": "障害年金",
+    "meaning": "病気やケガなどで生活や仕事に制限が出たときに、国から支給される公的な年金のこと。"
+   },
+   "emoji": "📝"
+  },
+  {
+   "id": "2026-12-20-am-37",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "交通事故賠償の計算 障害年金控除後 過失相殺…最高裁初判断",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lOXRNMjItR0d5eDNSS1RCTmpNcWVJTVR0VWxTcURYSXgyOVJYUUxQNDVuR2U2ZXJnU0hZVXVJTUJQVEVVR3NPdkVhNW1qcVlISjJfYm1WeU8yRGx2MTZsT0h5YnFCQQ?oc=5",
+   "source": "読売新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T20:00:00.000Z",
+   "buzz": 1,
+   "top": false
+  },
+  {
+   "id": "2026-12-20-am-38",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "防衛財源は法人税含め検討､賃上げ税制は廃止見送り－自民税制改正大綱",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTbGtPd2kzOElQX3lnX1dhTlNIaGJwUE43eDhuOW1TenpId0J1Vk42VUpQMy1GNHk2clp0QTRUTTcxcTFaaTlUVFMteGpDR05rNm5CcU90dzNRUmRoZ09KWVNXYkQ3cVlhNW5TRUlWM1JTYktMRGh2YTIyUzc?oc=5",
+   "source": "TBS NEWS DIG",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T06:40:22.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "自民党は税制調査会で、防衛費を増やすための財源として法人税を含めて検討することを決めました。一方で、企業の給料アップを応援する「賃上げ税制」は廃止を見送り、継続することになりました。これらは今年の自民党の税制改正大綱に盛り込まれます。私たちの税金や暮らしにどう影響するのか、今後の動きが注目されます。",
+   "points": [
+    "防衛費の財源として法人税を含めて検討する",
+    "企業の給料アップを応援する賃上げ税制は継続へ",
+    "自民党の税制改正大綱に盛り込まれる方針"
+   ],
+   "why": "私たちの給料や会社の業績、そして将来の税負担に直接関わる大切なニュースだからです。",
+   "talk": "防衛費の財源に法人税も検討されるみたいだけど、私たちの税金はどうなるんだろうね。",
+   "term": {
+    "word": "税制改正大綱",
+    "meaning": "政府や与党が、来年度に向けて税金の仕組みをどう変えるかまとめた方針のことです。"
+   },
+   "emoji": "📈"
+  },
+  {
+   "id": "2026-12-20-am-39",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "個人投資家は損切りラインを決めてもAIに投資を任せても結局バブルにまみれてしまう…最後の最後に登場する厄介な存在",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fZjJMaVlkdkJVNldsdk5uaENjTWk0TGZfTldJMGdQaDNqdW43empRNXdodzdSSUZPSkhZMFRUTWVOMElwdU5oX2ZuMzhNZWxGRFdNQ09QWkoxc3d3R0FBb2tGQmhhTmEwNjB5ZWRCVGc0YllNOWNVRTgxemxuRFk?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T21:00:46.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "個人投資家が自分で損をする限界ラインを決めたり、AIに投資をお任せしたりしても、結局は株価が急上昇するバブルの波に巻き込まれてしまうという記事です。投資の世界では、最後の最後に思わぬ落とし穴が待っていることがあるようです。お金を増やすことの難しさや、世の中の仕組みを考えさせられる内容となっています。",
+   "points": [
+    "損切りラインを決めてもAIに任せてもバブルに巻き込まれる",
+    "投資の世界で最後に登場する厄介な存在とは何か",
+    "個人投資家が陥りやすいお金の落とし穴について"
+   ],
+   "why": "最近身近になりつつある投資について、リスクを改めて考えるきっかけになるからです。",
+   "talk": "AIに投資を任せても、結局バブルには巻き込まれちゃうって話、なんだか怖いよね。",
+   "term": {
+    "word": "損切り",
+    "meaning": "持っている株の値段が下がったとき、これ以上損が大きくならないうちに売り払うことです。"
+   },
+   "emoji": "💸"
+  },
+  {
+   "id": "2026-12-20-am-40",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "《経済なんでもデータ》零細企業4割近く人手不足 給与水準過半数が引き上げ",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0SjVaRHVFVmQ5RXZmRWp3c0tCVFFiNFdJS2lVVGswa2NZbUhjc3dRRWVUb2puaE1DdVliYy1nbDNrVTdNVlhxcTVYUllhRjYtVS1paHVPOGFaQQ?oc=5",
+   "source": "上毛新聞電子版",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T20:00:00.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "小さな企業のうち4割近い会社で人手不足が続いており、過半数の企業が給料の水準を引き上げていることが分かりました。人手不足を解消して働き手を集めるため、賃上げの動きが広がっています。景気の良し悪しや物価高が続く中で、中小企業の経営や私たちの働き方に大きな影響を与えている現状が浮き彫りになりました。",
+   "points": [
+    "零細企業の4割近くで深刻な人手不足が続いている",
+    "人手不足を解消するため過半数の企業が給料を引き上げ",
+    "物価高や働き方の変化の中で賃上げの動きが広がる"
+   ],
+   "why": "パートや中小企業の給料や働きやすさに直接関わる、私たちの生活に身近な問題だからです。",
+   "talk": "小さな企業でも4割が人手不足で、給料を上げているところが多いみたいだよ。",
+   "term": {
+    "word": "零細企業",
+    "meaning": "従業員数がごく少数である、非常に規模の小さな会社のことです。"
+   },
+   "emoji": "人"
+  },
+  {
+   "id": "2026-12-20-am-41",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "企業の忘新年会開催６３％ 民間調査、働き方多様化で低下",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44dU9GUEpGMkJZMWNVWG9vcVdtT0drRTlGQkxuQWpZVEw3RkJqdUxOcDBaaVVXQUg2MkV0aFk3ZDhua0VHQWw5OEdnRm9YZjF6STBwOERHMGF5bFE5ZHc?oc=5",
+   "source": "福井新聞社",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T20:00:00.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "民間調査によると、今年の忘年会や新年会を開く予定の企業は63％であることが分かりました。働き方が多様になったことなどを理由に、開催する割合は低下傾向にあります。かつてと比べて会社の飲み会のスタイルや社員同士の付き合い方が大きく変わってきていることがよく分かる調査結果となっています。",
+   "points": [
+    "企業の忘新年会を開催すると答えた割合は63％",
+    "働き方の多様化などの理由で開催率は低下している",
+    "会社の飲み会に対する意識や習慣が変わりつつある"
+   ],
+   "why": "夫や自分自身のパート先の職場の付き合い方や、会社のイベント事情の変化につながるからです。",
+   "talk": "今年の忘新年会を開く企業は63％だって。働き方が変わって飲み会も減っているみたいだね。",
+   "term": {
+    "word": "働き方の多様化",
+    "meaning": "正社員やパートなど、一人ひとりのライフスタイルに合わせて柔軟な働き方を選ぶことです。"
+   },
+   "emoji": "乾杯"
+  },
+  {
+   "id": "2026-12-20-am-42",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "地域企業の深刻な人手不足を「清掃BPO」で解決。独自の“完全分業FCモデル”で稼働する『阪奈地区本部』を12月1日に奈良で新設",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbTE3VjdXY2M1RnpHQzhMdjlzcGd0Wk96YTMwTDZXSzVSdm5VTEg5WDVYY1FPeTUzdEoxNGhSRUtOTFZ0M19aSTdpSUdaWWNEV0JpRXhranl3Q0ZfYTl6OGdlYXNxTmpjRE9BREFTLURCazVGQTEwaWRlQUJDaXAzRUlVdlJJYV9F?oc=5",
+   "source": "北海道新聞デジタル",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T19:23:18.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "12月1日に奈良で、地域企業の深刻な人手不足を解決するための新しい清掃ビジネスの拠点『阪奈地区本部』が新設されます。この事業は、独自の完全分業という仕組みを使って清掃を行うものです。人手不足に悩む地域企業の助けになることが期待されています。",
+   "points": [
+    "12月1日に奈良で新しい清掃ビジネスの拠点が新設されます",
+    "独自の完全分業の仕組みで人手不足の解決を目指します"
+   ],
+   "why": "私たちの身近な地域企業の人手不足が解消されると、街のお店やサービスがこれまで通り便利に使えるようになりますね。",
+   "talk": "奈良で新しい仕組みの清掃ビジネスが始まるらしいよ。人手不足の解決につながるといいよね！",
+   "term": {
+    "word": "BPO",
+    "meaning": "企業の仕事の一部を、外部の専門的な会社にまとめてお願いすることです。"
+   },
+   "emoji": "🧹"
+  },
+  {
+   "id": "2026-12-20-am-43",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "防犯カメラに救護せず走り去る車 自転車の女性が意識不明 警察がひき逃げ事件として捜査 大阪・和泉市",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQelI2MDRjODZteExmRW8zTzRzRWhXN3lPbWU0R1ltV3FPSWJ4SzRZUllyRHZySjVuakVUMkV6dktKUlpuNlU0ZFVuRGZMZ3BraWhmTzhYQnY0eGE0cEpxTUV1NVJnOGFybW1yVlRZMWY5WUlOMnRSQnZxUm1aMnZfOVlnRnFkVG8?oc=5",
+   "source": "日テレNEWS NNN",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T03:07:00.000Z",
+   "buzz": 1,
+   "top": false
+  },
+  {
+   "id": "2026-12-20-am-44",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "ドコモ5G SAの3連続障害で浮き彫りになった完全仮想化の運用課題 「宝の持ち腐れ」だった自動復旧機能：石野純也のMobile Eye（3/3 ページ） - ITmedia Mobile",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yNE11anA5N1BpVEE3WEZZNkFKSGphSHJ1WEMzUXhhbllvSjQxSHRPaUVaQ1J3bXZwSlRfd25mVkpMT24zOTRoVEEweGNiV2NuS3Fpd0NMY0VDNmZtQjdmSDRZNEpvRzhWWU1yUFd4T3ZJUdIBa0FVX3lxTE8wcFpIa1cyM01BVzBTb0ZqcXpaaTBPZGozRE5JVmVCRGVMeVJRMm5UMklRd2wtbjlWc0dZTW4takZqaXZKWm9nX3ZSelJWZzdzSDY2eE4xYUhaUi1OT0lJbWRRZG9aSVJCVGtF?oc=5",
+   "source": "ITmedia",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-18T21:00:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "ドコモの5Gサービスで短期間に3回の通信障害が発生し、最新技術である「完全仮想化」の運用課題が浮き彫りになりました。トラブル時に働くはずの自動復旧機能がうまく使えず、宝の持ち腐れ状態になっていたようです。最新システムであっても、それを使いこなす運用面の難しさが改めて指摘されています。スマホを毎日使う私たちにとっても、通信インフラの安定がいかに大切か考えさせられる出来事ですね。",
+   "points": [
+    "ドコモの5Gで短期間に3回の通信障害が発生した",
+    "最新の自動復旧機能がうまく働かなかった",
+    "新しいシステムを使いこなす難しさが課題となっている"
+   ],
+   "why": "スマホの通信は毎日の生活に欠かせないものだから、トラブルのない安定した環境を願いたいですね。",
+   "talk": "ドコモの通信障害って、最新システムを使いこなすのが難しかったのが原因らしいよ。",
+   "term": {
+    "word": "完全仮想化",
+    "meaning": "専用の機械を使わず、ソフトウェアだけで通信網の機能をすべて再現する最新の仕組みのこと。"
+   },
+   "emoji": "📱"
+  },
+  {
+   "id": "2026-12-20-am-45",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "福島のゴルフ場、いつのまにか6万3千枚のソーラーパネルになってた",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObGJxU05CQldEUXpUOEd3T2lDU0ZaQlNsUk5LN1lKQW9GcG1fM2JXbFZqNmdGT20tNzRuNzJmZXRib05vSy0tYXI0QXJ5ZmpwWDloM24yRWdEOE9nUVNpQTNlRi1mU1dXYlpqQmJfTnZPSUYxeEE1ZmpSeVRndmtsSm5vbw?oc=5",
+   "source": "Gizmodo",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T14:00:00.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "福島のゴルフ場が、いつの間にか約6万3千枚ものソーラーパネルが並ぶ巨大な太陽光発電所に変わっていたことが分かりました。緑豊かなゴルフ場から、一面のパネルへと様変わりした様子に驚きの声が上がっています。再生可能エネルギーへの移行が進む中、身近な場所の思わぬ変化に注目が集まっています。こうした大規模な土地の利用変更は、これからの私たちの暮らしや景色にも大きな影響を与えそうですね。",
+   "points": [
+    "福島のゴルフ場が巨大な太陽光発電所に変わっていた",
+    "約6万3千枚ものソーラーパネルが設置された",
+    "見慣れた場所が大きく様変わりして驚きをもたらしている"
+   ],
+   "why": "身近なゴルフ場が太陽光発電所に変わるなんて、私たちの周りの景色もこれから大きく変わるかもしれませんね。",
+   "talk": "福島のゴルフ場が、いつの間にか6万3千枚のソーラーパネルに変わってたって知ってた？",
+   "term": null,
+   "emoji": "☀️"
+  },
+  {
+   "id": "2026-12-20-am-46",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "メタ、民生GPU1枚で動く300億パラメータのAI「Muse Glimmer 1.5」をApache 2.0で公開（ビジネス＋IT）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FbHV6OXBDVGkzZkJ4a003b3JHVzkwSzFrT2JnRklJcTJQc1UxNlNzSzlhTVhNN1V4Ukgzd1MydzVTNE1oMWFUOVpjTkt5M0huLXpfeEY1WWY4OTNXaFpuN3RlelFmc1FtaGpmVXV1MWJONkExaGFSekRXYTlfbHM?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T13:55:06.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "メタが、パソコン用の普通のGPU1枚だけで動かすことができる、新しいAIを発表しました。このAIは「Muse Glimmer 1.5」という名前で、AIの頭の良さを表すパラメータが300億もあります。特別な大きな機械を使わなくても動くのが大きな特徴です。誰でも自由に使える形で公開されました。これからのAI技術が、もっと身近で便利になりそうですね。",
+   "points": [
+    "パソコン用の普通のGPU1枚で動く新しいAIが公開されたよ。",
+    "AIの頭の良さを表すパラメータが300億もあるんだって。",
+    "誰でも自由に使えるオープンなライセンスで公開されたよ。"
+   ],
+   "why": "特別な機械がなくてもすごいAIが動くようになると、私たちのスマホやパソコンの便利機能がもっと身近になりそうだね。",
+   "talk": "普通のパソコンでも動く高性能なAIをメタが公開したって知ってた？なんだか色々便利になりそうだよね。",
+   "term": {
+    "word": "GPU",
+    "meaning": "画像をきれいに映したり、AIの難しい計算を猛スピードでしたりするパソコンの部品のことだよ。"
+   },
+   "emoji": "💻"
+  },
+  {
+   "id": "2026-12-20-am-47",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "【速報】逮捕の元自衛官のスマホに過去の“私的訓練動画”（日テレNEWS NNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1famJMaE43RzhfRGZKVXFUekxMZVA4R2U1eE02QWhtXzJlbEo4OUd1N2N0Y3l6Zzk4a2pHMnAtc3RSZDQwLUtjejZUU0NTWmhYNExfME9KSlJjSm9ILTJSQnVEeDZvNXdVQjg2R1pWWHI0eDFqVGdDalkyckdNdU0?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T13:34:01.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "逮捕された元自衛官のスマートフォンの中から、過去に撮影された私的な訓練の動画が見つかったことがわかりました。警察は、この動画やスマホのデータなどを詳しく調べて、事件との関係や当時の状況を調べています。詳しい経緯や目的については、今後の捜査が進められる予定です。",
+   "points": [
+    "逮捕された元自衛官のスマホが見つかる",
+    "過去の私的な訓練動画が保存されていた",
+    "警察がスマホのデータを詳しく調べている"
+   ],
+   "why": "身近なニュースとして、事件の背景や捜査の行方が気になりますね。",
+   "talk": "逮捕された元自衛官のスマホから私的な訓練動画が見つかったらしいよ。",
+   "term": {
+    "word": "元自衛官",
+    "meaning": "かつて自衛隊で働いていた人のことです。"
+   },
+   "emoji": "📱"
+  }
+ ]
+}
