@@ -1,0 +1,1193 @@
+{
+ "id": "2026-12-20-pm",
+ "date": "2026-12-20",
+ "slot": "pm",
+ "label": "夜",
+ "generatedAt": "2026-12-20T12:17:21.350Z",
+ "intro": "こんにちは！寒さや値上げが気になる時期ですが、カピバラのゆず湯などほっこりニュースも届いています。今日も身近な話題をサクッとチェックしていきましょう！",
+ "ai": true,
+ "categories": [
+  {
+   "id": "saitama",
+   "name": "埼玉",
+   "emoji": "📍"
+  },
+  {
+   "id": "fun",
+   "name": "ほっこり・話題",
+   "emoji": "😊"
+  },
+  {
+   "id": "politics",
+   "name": "政治",
+   "emoji": "🏛️"
+  },
+  {
+   "id": "economy",
+   "name": "経済",
+   "emoji": "💴"
+  },
+  {
+   "id": "world",
+   "name": "国際",
+   "emoji": "🌏"
+  },
+  {
+   "id": "society",
+   "name": "社会",
+   "emoji": "🏙️"
+  },
+  {
+   "id": "life",
+   "name": "くらし",
+   "emoji": "🛒"
+  },
+  {
+   "id": "business",
+   "name": "ビジネス",
+   "emoji": "💼"
+  },
+  {
+   "id": "science",
+   "name": "科学・IT",
+   "emoji": "🔬"
+  }
+ ],
+ "items": [
+  {
+   "id": "2026-12-20-pm-0",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "越谷レイクタウンで車が歩道に突っ込む 3人はねられ重軽傷か 埼玉・越谷市（FNNプライムオンライン（フジテレビ系））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jNy16Ynp2RHpCVHpuLWIxU05jM0FOV0pyZDB1aHB0bE5CNEVEVTY1YzBpWVEwY28xaWZlVmxVWW5pdVFvOFhmYzY5d3MzUGFsaVJvTmZPbjRrbFl2dkVpM0tFOHNWb2Q4QlRaVm1wV19tTU02MEx6RXBKOUhTVmM?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T08:17:20.000Z",
+   "buzz": 4,
+   "top": false,
+   "summary": "埼玉県越谷市の「越谷レイクタウン」近くで、車が歩道に突っ込む事故が起きました。歩行者など3人がはねられ、重軽傷を負ったとみられています。商業施設周辺の身近な場所で起きた事故として心配が広がっています。",
+   "points": [
+    "越谷レイクタウン付近で車が歩道に突っ込む",
+    "歩行者ら3人がはねられ重軽傷の模様"
+   ],
+   "why": "買い物などでよく利用する身近な場所でも、歩道を歩く際は周囲の車に注意が必要です。",
+   "talk": "越谷レイクタウンの近くで車が歩道に突っ込む事故があったみたい。気をつけないとね。",
+   "term": null,
+   "emoji": "🚗"
+  },
+  {
+   "id": "2026-12-20-pm-1",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "狭山市 中学生が紙でランプシェード作り／埼玉県",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTY2NtYzFMSU4ycDVWQndQTER4dTlRZVB1UW9nbGtFWi16ZUotV2xOTXhPTVVxVjRjNWRRbWpVa2h5U2tuX0hDcGJYQXN0RFlXUmdhYWlCaW1rTWZtM3BLZmhMTXVCaXppXzIybzduSV9nbERW?oc=5",
+   "source": "Excite エキサイト",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T09:50:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "埼玉県狭山市で、地元の中学生たちが紙を使ってランプシェードを作る体験を行いました。生徒たちは工夫を凝らしながら、温かみのある手作りのあかりを仕上げました。ものづくりの楽しさを学ぶ素敵な取り組みとなっています。",
+   "points": [
+    "埼玉県狭山市の中学生が参加",
+    "紙を使って手作りランプシェードを制作"
+   ],
+   "why": "子どもたちが地域の活動を通してものづくりの楽しさに触れる良いきっかけになります。",
+   "talk": "狭山の中学生が紙でランプシェードを作ったんだって。温かい明かりで素敵そうだよね。",
+   "term": {
+    "word": "ランプシェード",
+    "meaning": "電球などの明かりを覆って、光をやわらげたり飾ったりする傘のことです。"
+   },
+   "emoji": "💡"
+  },
+  {
+   "id": "2026-12-20-pm-2",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "味つけは◯◯だけ！YouTubeで再注目の川越達也シェフが教える爆速絶品パスタ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8taWFqclcyMTRCdjM3NnlXQ0oyMVFQU25QRFZDZEllYXlfc1NKV21oUWprSEwzRXRCbFlpWmxBNV9pa2dnWjJEYzVYemhyWjY3Z09yMHQyV05RZjJ2OFFZ?oc=5",
+   "source": "ライブドアニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-18T11:00:00.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "YouTubeで再び注目を集めている川越達也シェフが、手早く作れる絶品パスタの作り方を紹介しています。使う味つけはとてもシンプルで、忙しい日でもパパッと作れるのが魅力です。料理の手間を減らしたい毎日のごはん作りに役立ちます。",
+   "points": [
+    "川越達也シェフが教える時短パスタ",
+    "シンプルな味つけだけで驚きの美味しさに"
+   ],
+   "why": "パート終わりや忙しい日の夕食に、手軽に真似できるプロの時短ワザとして役立ちます。",
+   "talk": "川越シェフがYouTubeで簡単なパスタを紹介してるよ。忙しい日のごはんに良さそう！",
+   "term": null,
+   "emoji": "🍝"
+  },
+  {
+   "id": "2026-12-20-pm-3",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "QuizKnockとJERA、川越高校で探究学習プログラムを開始",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5icW9UdTEtQXNTbmhWemxlUnJTVFZ2d1hWTmc4UjZwZ2haMU1pOWUyNGJzR1FDbHBGYkhDbTZ4NVdETS04SDFN?oc=5",
+   "source": "Dellows News",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-18T14:21:21.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "知識集団のQuizKnockとエネルギー企業のJERAが連携し、埼玉県立川越高校で新しい探究学習プログラムを始めました。高校生たちが身近な疑問や社会の課題について深く考える授業が行われます。生徒たちの自主的な学びを応援する試みです。",
+   "points": [
+    "QuizKnockとJERAが連携した新授業",
+    "埼玉県立川越高校で探究学習を開始"
+   ],
+   "why": "人気グループが関わる授業を通して、これからの教育がどう進化していくのか注目されます。",
+   "talk": "川越高校でQuizKnockが関わる新しい授業が始まったらしいよ。楽しそうだよね！",
+   "term": {
+    "word": "探究学習",
+    "meaning": "自分で問いを見つけ、調べたり考えたりして解決を目指す学びの授業のことです。"
+   },
+   "emoji": "✏️"
+  },
+  {
+   "id": "2026-12-20-pm-4",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "【リーグワン】狭山の新スタジアムが竣工 リーグ初の母体企業所有の専用スタジアム 27日にこけら落とし（スポニチアネックス）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZaUt0MnR4R2pkRlhEV3luLWl3SVpvR2F3QVg1RUV4bFpUSmNRZ2ZPWWxoWGZESXpEQ3h5blJ4WVJScGNCaVBvenB5OVRNT19KeW1lbTZCV1Rmd242NW1mQjhBYWhWUWFYcUgxX18xZFBrTGNiUWFxeDRBVE14Zzg?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-17T12:25:51.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "ラグビーの国内リーグ「リーグワン」で、埼玉県狭山市に新しいスタジアムが完成しました。リーグでは初となる、母体企業が所有する専用のスタジアムです。今月27日には、完成を記念した初めての試合（こけら落とし）が行われる予定となっています。新しい拠点ができたことで、地元のスポーツ観戦がさらに盛り上がりそうです。",
+   "points": [
+    "埼玉・狭山市にラグビー専用の新スタジアムが完成",
+    "母体企業が所有する専用スタジアムはリーグ初",
+    "今月27日に初の記念試合が行われる予定"
+   ],
+   "why": "地元に新しい観戦スポットができると、家族でのお出かけや休日の楽しみの選択肢が広がりますね。",
+   "talk": "狭山にラグビーの新しいスタジアムができたんだって、27日に初試合らしいよ。",
+   "term": {
+    "word": "こけら落とし",
+    "meaning": "新しく建てられた劇場や競技場などで、初めて一般向けに行われる公演や試合のこと。"
+   },
+   "emoji": "🏉"
+  },
+  {
+   "id": "2026-12-20-pm-5",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "乗用車が歩道に乗り上げ3人ケガ 埼玉・越谷市（日テレNEWS NNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14OXJjRVpIVTNXdzNsWkQwQjhTR3FIX1gxX1BRVXZNLTdXcVozSVNyM0M2UGV1bXM5NmZaTWlKNEl6NS1zbHI4TkljMElyYTlTYlNBay1rcS02NXNiVnczYXdFR0dhcXFteEI5QmlRbk5uWWxkSVpwZFIwT25ITFk?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T07:39:01.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "埼玉県越谷市で、乗用車が歩道に乗り上げる事故が発生しました。この事故により、3人がケガをしています。現場の詳細や原因などは報道で確認中ですが、歩行者にとっても非常に危険な状況でした。普段歩き慣れている道でも、思いがけない事故に巻き込まれないよう周囲への警戒が必要です。",
+   "points": [
+    "埼玉・越谷市で乗用車が歩道に乗り上げる事故",
+    "歩行者など3人がケガをした",
+    "見出し情報のため詳しい原因は確認中"
+   ],
+   "why": "普段のお買い物やお子さんの登下校など、身近な道路の安全について改めて気を引き締めたいニュースです。",
+   "talk": "越谷で車が歩道に乗り上げて3人ケガした事故があったみたい、気をつけないとね。",
+   "term": null,
+   "emoji": "🚗"
+  },
+  {
+   "id": "2026-12-20-pm-6",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "画像4 / 28＞都心から約1時間！「三井アウトレットパーク 入間」で楽しむ1日たっぷりショッピングの休日！",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zTjNqS05EeS1qUFVWR0l1VnNrU2JBdVpqNGY3TmpyRXMtMVlYVXhScld1U29EWWVIUFloR0xxTmFNMUtqNTZNcWwxa3ZsbW11NFR0SnhiY1FIbW9BbWNhYTRrQl80X1dZOWlDUW1B?oc=5",
+   "source": "ウォーカープラス",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T09:12:37.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "都心から約1時間で行ける「三井アウトレットパーク 入間」を紹介するお出かけ記事です。広大な敷地にたくさんのお店が集まっており、1日かけてたっぷりお買い物を楽しむ休日プランが提案されています。アクセスも良好なため、週末に家族や友人とリフレッシュする行き先としてぴったりです。",
+   "points": [
+    "都心から約1時間で行ける入間のアウトレット",
+    "1日中たっぷりお買い物が楽しめるお出かけ先",
+    "休日のリフレッシュプランとして紹介"
+   ],
+   "why": "週末の家族とのお出かけや、自分へのご褒美のお買い物先を考えるときの参考になります。",
+   "talk": "入間のアウトレットって都心から1時間くらいで行けるし、1日楽しめそうじゃない？",
+   "term": null,
+   "emoji": "🛍️"
+  },
+  {
+   "id": "2026-12-20-pm-7",
+   "category": "saitama",
+   "categoryName": "埼玉",
+   "title": "as-is川越(アズイズ川越)の今日・明日の天気 週末の天気・紫外線情報【お出かけスポット天気】",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAybnVDZzNXa3J1R0lCRWI3RGlRUzVoZnA3UmtHZEotTW9DRTZvNVVTbmo4bFNfU3pwYzBKNEk1OEtDQnhaQnRSVVhWNWRNZmJ3Znc?oc=5",
+   "source": "tenki.jp",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T07:17:55.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "埼玉県川越市にあるお出かけスポット「as-is川越（アズイズ川越）」の天気情報です。今日や明日の天気に加えて、週末の予報や紫外線情報などが提供されています。お出かけ前に現地の空模様や日焼け対策の情報をチェックすることで、安心してレジャーの予定を立てることができます。",
+   "points": [
+    "川越のお出かけスポット「as-is川越」の天気予報",
+    "今日・明日のほか週末の天気や紫外線情報もわかる",
+    "お出かけ前の持ち物や服装選びに役立つ"
+   ],
+   "why": "お出かけ当日の服装選びや、日焼け止めや雨具などの準備をスムーズにするのに役立ちます。",
+   "talk": "川越にお出かけするなら、アズイズ川越の天気や紫外線情報を事前に見ておくと便利だよ。",
+   "term": null,
+   "emoji": "☀️"
+  },
+  {
+   "id": "2026-12-20-pm-8",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "“初スタイ”にルンルンご機嫌なポメラニアンが可愛すぎる!ニコニコ笑顔でクローバーの中を駆け抜けるお散歩ショット【激かわアニマル奇跡の瞬間】 (めざましmedia)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWZvbS1ZRjhuM2dyUmYteWJqVXlzVTVZUDRIamMxX3lMUURsSEYwUTE2Y01Bd3E4VG51dUhnREh3UkdiaTBPeU9mQlliblhMRFNyM0VyOFlpeWFBVEpqTWFfcWRsT1J1SHp1UHBmYTZRb3FmZ1ZfR04xaFZmMGdoR1dKcFd1a0xrc2JOTTVR?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T06:26:08.000Z",
+   "buzz": 2,
+   "top": true,
+   "summary": "ポメラニアンが初めてよだれかけ（スタイ）を身につけて、ご機嫌にお散歩する姿が話題になっています。クローバーが広がる中をニコニコ笑顔で駆け抜ける様子がとても可愛らしく、多くの人を癒やしています。お気に入りのスタイをつけて嬉しそうにする姿は、見ているだけで温かい気持ちになれますね。",
+   "points": [
+    "初めてのスタイをつけてご機嫌なお散歩",
+    "クローバー畑を笑顔で駆け抜ける姿が話題",
+    "愛くるしい表情が多くの人を癒やしている"
+   ],
+   "why": "かわいらしい動物の話題は、忙しい毎日の合間に気持ちをほっと和ませてくれますよ。",
+   "talk": "初めてスタイをつけたポメラニアンが嬉しそうにお散歩してる動画、すごく可愛くて癒やされるよ！",
+   "term": {
+    "word": "スタイ",
+    "meaning": "赤ちゃんやペットの首元につける、よだれかけのこと。"
+   },
+   "emoji": "🐶"
+  },
+  {
+   "id": "2026-12-20-pm-9",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "冬至前に「カピバラ」へゆず湯 宮崎市フェニックス自然動物園",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IMmlyX3kyVzRWcGZsLV85RUdIWG1NSW8zV25fOXZLNUs4M2tRdGxyZGlYSWY2RVRPaG1PdzBoRi1BMVRaRmw4ck5VVnZQYlI5NEN3a1JBMk8tV1FRbzhZckNMUEY1Ty0zbGFj?oc=5",
+   "source": "宮崎日日新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T10:11:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "宮崎市のフェニックス自然動物園で、冬至の時期を前にお風呂にゆずを浮かべた「ゆず湯」がカピバラにプレゼントされました。温かいお湯に浸かって気持ちよさそうに過ごすカピバラの姿は、冬ならではの風物詩です。見ているだけで心がぽかぽかと温まるような、ほっこりする話題ですね。",
+   "points": [
+    "宮崎市の動物園でカピバラに「ゆず湯」をプレゼント",
+    "冬至の時期に合わせたほっこりする恒例イベント",
+    "気持ちよさそうにお湯に浸かる姿が可愛い"
+   ],
+   "why": "季節の行事を感じられる話題で、おうちでもゆず湯に入りたくなるきっかけになりますね。",
+   "talk": "動物園のカピバラがゆず湯に入ってるんだって！気持ちよさそうで見てるだけで癒やされるよね。",
+   "term": {
+    "word": "冬至",
+    "meaning": "1年の中で最も昼の時間が短く、夜が長い日のこと。"
+   },
+   "emoji": "♨️"
+  },
+  {
+   "id": "2026-12-20-pm-10",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "遠鉄百貨店が浜松市動物園に寄贈する羊、「命名権」に応募できる福袋を１００個限定販売 (読売新聞オンライン)",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUhHeFdTek4xTHBuU0FicXVaNHdCX1NPZ1dDYlBUX2VrWklBM1VsSzhtcFFnaWlqRXMteEg5a3ZKa2tjWkpFbHZzOWl6OGhqbnNuYlFqdWF5RXJRNlA0MUhNTzRfWlRnZjdLMXM0dy1aN1IzOTBEc0JpUVlMaUVIeVA2U1NSYW5qRFA3WWV3?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T05:57:59.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "遠鉄百貨店が浜松市動物園へ羊を贈ることに合わせて、その羊の「名前をつける権利」に応募できる福袋を100個限定で販売します。自分たちの考えた名前が動物園の羊につくかもしれない、特別な体験ができるお楽しみ企画です。新年ならではの夢のある限定福袋として注目を集めています。",
+   "points": [
+    "動物園に寄贈される羊の「命名権」が当たる福袋",
+    "遠鉄百貨店が100個限定で販売する特別な企画",
+    "自分が付けた名前が動物園の羊になるチャンス"
+   ],
+   "why": "地域の動物園や百貨店の珍しい福袋のニュースは、お正月の話題作りにぴったりです。",
+   "talk": "浜松市動物園の羊に名前をつけられる権利が当たる福袋が限定で出るらしいよ！面白そうよね。",
+   "term": {
+    "word": "命名権",
+    "meaning": "施設や動物などに自分の好きな名前をつけることができる権利。"
+   },
+   "emoji": "🐑"
+  },
+  {
+   "id": "2026-12-20-pm-11",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "石川雅規が「松井秀喜のバットを折った意外な方法」とは？50本塁打を放った年に“1本だけ折れた”珍しい場面だった",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAybWRQSG1BVkRPN3UwTXA2b1A1TC1BXzVPTl93M0FRN085N1hjZlZKaUFzVjJZaTYwOWt6R3NSQ0VGZ1VjMUUzNmhKaFBHcHNBaERKcWVib2s4RC1NeHhj?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T10:56:12.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "プロ野球の石川雅規投手が、かつて大打者の松井秀喜さんのバットを折った時の意外なエピソードが明かされました。松井さんが年間50本のホームランを打ったすごい年に、石川投手が投げた球でたった1本だけバットが折れた珍しい場面があったそうです。プロ同士のすごさが伝わるエピソードですね。",
+   "points": [
+    "石川投手が松井秀喜さんのバットを折った秘話",
+    "松井選手が50本塁打を記録した年の珍しい出来事",
+    "プロ野球ファンにはたまらない意外な対決エピソード"
+   ],
+   "why": "スポーツの裏話や珍しい記録の話題は、家族や野球好きな友人との会話で盛り上がれます。",
+   "talk": "昔、松井秀喜が年間50本もホームラン打った年に、1本だけバットを折ったのが石川投手だったんだって！",
+   "term": null,
+   "emoji": "⚾"
+  },
+  {
+   "id": "2026-12-20-pm-12",
+   "category": "fun",
+   "categoryName": "ほっこり・話題",
+   "title": "埼玉栄 39年ぶり日本一!!「信じる力、可能性は無限大」／全国高校駅伝・男子",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QVWNOWWFNWDNIZWJMU0FrWk9DbVZzMUNMV3kwdkxtbzlSYVpCZXFjN0N0RlI5bmN6NHVWc3lhOGpfNW1CVnlGbGZraUJyQVF3WFJmeFdIZVZZZw?oc=5",
+   "source": "月刊陸上競技",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T10:18:45.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "全国高校駅伝の男子の部で、埼玉栄高校が39年ぶりとなる日本一に輝きました。「自分たちの可能性は無限大」と信じ合い、仲間とともに力を合わせて勝ち取った見事な勝利です。最後まで諦めずに走り抜く高校生たちの姿は、多くの人に勇気と大きな感動を与えてくれました。",
+   "points": [
+    "埼玉栄高校が全国高校駅伝の男子で優勝",
+    "39年ぶりとなる感動的な日本一の座を獲得",
+    "「可能性は無限大」と信じて走った選手たち"
+   ],
+   "why": "一生懸命頑張る高校生たちの姿に、毎日の家事やパートへの勇気がもらえますね。",
+   "talk": "全国高校駅伝で、埼玉栄が39年ぶりに優勝したんだって！諦めない姿って本当にかっこいいね。",
+   "term": null,
+   "emoji": "🏃"
+  },
+  {
+   "id": "2026-12-20-pm-13",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "佐賀県知事選挙 現職山口祥義氏が４回目の当選確実",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JaU9NN1I2dVg4MVZfMktHbjY1WjdDcE5URURQdlJnaDU1aWRGcy01N05xZ2RzMDNUUndhbFY0djF2djJtdWgwQzI5dGV5MlBxUGlEc3R2VVBHaXZPOW5v?oc=5",
+   "source": "NHKニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T11:08:10.000Z",
+   "buzz": 5,
+   "top": true,
+   "summary": "佐賀県知事選挙が行われ、現職の山口祥義氏が4回目の当選を確実にしました。これまでの県政の進め方などが評価された形です。投票が締め切られた直後から当選が確実視されるなど、支持を広く集めた結果となりました。これから4年間、どのような県政が行われるのか注目が集まります。",
+   "points": [
+    "佐賀県知事選で現職の山口氏が4選確実",
+    "これまでの実績や県政への評価が決め手に"
+   ],
+   "why": "地方選挙の結果は、子育て支援や地域経済など私たちの暮らしの政策に直結します。",
+   "talk": "佐賀県の知事選、現職の山口さんが4回目の当選を決めたみたいだね。",
+   "term": {
+    "word": "当選確実",
+    "meaning": "開票作業の途中や直後に、メディアの調査などから当選が確実と判断されること。"
+   },
+   "emoji": "選挙"
+  },
+  {
+   "id": "2026-12-20-pm-14",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "【速報】佐賀県知事選挙 出口調査の結果は",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15S1dyUUVySm9tcWFDdXNfbWZMZnE2VkJHU2JrOWd1WEktZVNvR3lGZ3M1OWpjQTl6OUZCZ2g1Q1Znc2NTRi1CU3N2TzR0WFFxSWk3emc5WFE1a3p2UlFB?oc=5",
+   "source": "NHKニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T11:02:18.000Z",
+   "buzz": 4,
+   "top": true,
+   "summary": "佐賀県知事選挙の投票が終了し、出口調査の結果がまとめられました。投票を終えた有権者への取材をもとに、投票の傾向や候補者の支持状況が分析されています。詳しい調査内容や結果は速報として伝えられています。",
+   "points": [
+    "佐賀県知事選の出口調査結果が発表",
+    "投票者の傾向や支持が集まった背景が判明"
+   ],
+   "why": "みんながどんな基準で政治家を選んでいるのかを知るきっかけになります。",
+   "talk": "佐賀県知事選の出口調査速報が出てたけど、みんな関心が高いんだね。",
+   "term": {
+    "word": "出口調査",
+    "meaning": "投票所の出口で、投票を終えた人に誰に投票したかなどを直接聞き取る調査。"
+   },
+   "emoji": "📊"
+  },
+  {
+   "id": "2026-12-20-pm-15",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "イスラエル新首相を評価",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ESzZOM1lESGJSWjZJTEo4NElZMHpXUG9xTVRydFgwVldiYTIwaExNSk91d2tRdVBZS1RBODJ2X0hBZ3VmUDAteGY3ekxOdWRoS1ZwVkktQk5VUVE?oc=5",
+   "source": "山陰中央新報デジタル",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T06:33:12.000Z",
+   "buzz": 4,
+   "top": false,
+   "summary": "イスラエルで新しい首相が就任したことを受け、その政治姿勢や今後の対応について評価が行われています。中東地域の安定や日本を含む国際社会との関係にどのような影響を与えるかが関心事となっています。今後の外交政策の動きが注視されています。",
+   "points": [
+    "イスラエルの新首相に対する評価が発表",
+    "今後の国際関係や中東情勢への影響が注目される"
+   ],
+   "why": "世界情勢の動きはガソリン代や物価など、巡り巡って身近な生活にも関わってきます。",
+   "talk": "イスラエルの新しい首相について、色々と評価が出ているみたいだね。",
+   "term": null,
+   "emoji": "🌐"
+  },
+  {
+   "id": "2026-12-20-pm-16",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "江田島市長選挙 新人2人が立候補（2026年12月20日掲載）",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeWpUSTVSR18tTk92cTZONDQ4ckhSbGpSb3VpVVFsaXBJelF1TGNpT2paNlFyLVBReHN1cEk1dmFGcnR3U3paQ0pXX1VjM0J3a1lYbHZvZ2RwTlhlYlpqd2tBaDM3WDlocEJhYmEwNTFIdFd6eWJoSjlRLUplbGtwcERJSWJlQXM?oc=5",
+   "source": "日テレNEWS NNN",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T10:21:01.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "広島県江田島市の市長選挙が告示され、新人2人が立候補しました。街の将来や市民の暮らしをどう良くしていくかを巡り、一騎打ちの選挙戦が始まります。地域の課題解決に向けた両候補の訴えに注目が集まっています。",
+   "points": [
+    "江田島市長選に新人2人が立候補",
+    "新しいリーダーを巡る一騎打ちの選挙戦がスタート"
+   ],
+   "why": "身近な市区町村の選挙は、ゴミ出しルールや地域の安全など日々の生活に関わります。",
+   "talk": "江田島市の市長選、新人さん2人の一騎打ちになったんだってね。",
+   "term": {
+    "word": "立候補",
+    "meaning": "選挙で議員や市長などの職に就くために、名乗りを上げること。"
+   },
+   "emoji": "🗳️"
+  },
+  {
+   "id": "2026-12-20-pm-17",
+   "category": "politics",
+   "categoryName": "政治",
+   "title": "佐賀県知事選 午後4時時点の投票率は前回上回る（KBC九州朝日放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzSEVrcHR1ZkZnRVpIdE96VXdWQUY1Ukc5T3ZfWHQtb1lYbGJKSU1NR1hLc05lVFdseEx4UFVOaXZoeWI0T0FSVDFXUXJRdXZkZzdZeXJEdVN2VzZKZ1hjZHJ6U3JaQlhNU1FlZ3hhZXJueFVCTE11NU15UGZ5NVU?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T08:45:02.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "佐賀県知事選挙の投票が行われており、午後4時時点での投票率は28.87％となっています。これは前回の同じ時間と比べて、1.31ポイント上回っている状態です。今回の選挙にはこれまでに無所属の現職と新人のあわせて2人が立候補しています。投票は夜8時に締め切られ、即日開票される予定です。",
+   "points": [
+    "午後4時時点の投票率は28.87％",
+    "前回の同じ時間より1.31ポイント高い",
+    "夜8時に投票が締め切られ即日開票される"
+   ],
+   "why": "他地域の選挙の話題ですが、政治への関心の高まりを感じるニュースですね。",
+   "talk": "佐賀県の知事選挙、前回のときより投票率が上がっているらしいよ。",
+   "term": {
+    "word": "即日開票",
+    "meaning": "投票が締め切られたその日のうちに、すぐに票を数え始めること。"
+   },
+   "emoji": "🗳️"
+  },
+  {
+   "id": "2026-12-20-pm-18",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "帰省時の費用負担 親側のモヤモヤ",
+   "link": "https://news.yahoo.co.jp/pickup/6606975?source=rss",
+   "source": "Yahoo!ニュース",
+   "desc": "物価高が続く中、実家への帰省に伴う交通費や手土産代、滞在費などの費用負担、さらには夫婦がそれぞれ別々に帰省する「セパレート帰省」といった新しいスタイルが注目を集めている。帰省する側、迎える側の双方が",
+   "img": "",
+   "time": "2026-12-20T10:43:19.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "物価高が続く中、実家への帰省にかかる交通費や手土産代などの費用負担が大きな問題になっています。お盆や年末年始は移動費が高くなり、子育て世帯の家計を直撃しています。こうした中、夫婦がそれぞれ別々に実家に帰る「セパレート帰省」という新しいスタイルも注目を集めています。負担をどう分けるか、家族の間で悩む人が増えているようです。",
+   "points": [
+    "物価高や繁忙期料金で帰省の費用負担が増加",
+    "夫婦が別々に帰省するセパレート帰省が注目",
+    "費用の分け方が曖昧になりがちで悩みが多い"
+   ],
+   "why": "私たちの生活でも、長期休みの帰省費用は家計の大きな負担になるので他人事ではありませんね。",
+   "talk": "最近は夫婦別々に帰省するセパレート帰省っていうやり方もあるらしいよ。",
+   "term": {
+    "word": "セパレート帰省",
+    "meaning": "夫婦が一緒にではなく、それぞれ別々のタイミングで自分の実家に帰省すること。"
+   },
+   "emoji": "🚄"
+  },
+  {
+   "id": "2026-12-20-pm-19",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "予防的通行止めも 各地の交通情報",
+   "link": "https://news.yahoo.co.jp/pickup/6606963?source=rss",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T09:08:13.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "各地の交通情報に関するニュースです。天候などの影響に備えて、早めに道路を通行止めにする「予防的通行止め」が行われることがあります。お出かけの際は、最新の交通情報をこまめに確認することが大切です。",
+   "points": [
+    "各地の交通情報に関するニュース",
+    "安全のため予防的通行止めを実施"
+   ],
+   "why": "お出かけの予定がある時に交通規制があると困るので、事前の情報チェックが欠かせませんね。",
+   "talk": "最近は安全のために早めの予防的通行止めをすることも多いみたいだね。",
+   "term": {
+    "word": "予防的通行止め",
+    "meaning": "災害が起きる危険性が高まった時に、被害を防ぐ目的で前もって道路を通行止めにすること。"
+   },
+   "emoji": "🚗"
+  },
+  {
+   "id": "2026-12-20-pm-20",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "植田日銀総裁、利上げが基調物価2%の安定に作用する－参院特別委 フォトギャラリー | TBS CROSS DIG with Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlcHc2YVRiVFhZaDBOcUpsQnEySHYwVjRUQ0o3LW5TS2NJUjRwRkNBa3Fad0YtU09LY2I1dGdvNGZMVmdVX2hlVWk5YmJQTU1taEd0NGFZYlFBSkhZTXkyenhSMllHakt2ck1zNFhlVHdRc2NCa2JZUHA2Sno?oc=5",
+   "source": "TBS NEWS DIG",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T06:25:32.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "植田日銀総裁が参院の特別委員会に出席し、利上げを行うことが物価を安定させるためにどのように働くかなどについて説明しました。今後の経済の動きや私たちの生活への影響が注目されています。",
+   "points": [
+    "植田日銀総裁が参院特別委に出席",
+    "利上げと物価の安定について言及"
+   ],
+   "why": "金利や物価の動きは、私たちの住宅ローンや日々の買い物にも直結するので気になりますね。",
+   "talk": "日銀の総裁が国会で利上げと物価について話をしていたみたいだよ。",
+   "term": {
+    "word": "利上げ",
+    "meaning": "中央銀行が政策金利を引き上げることで、世の中の金利が全体的に上がる仕組みのこと。"
+   },
+   "emoji": "🏦"
+  },
+  {
+   "id": "2026-12-20-pm-21",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "日銀、利上げ１・５％に 今年３回目、３７年ぶり",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40dVpCclZjT2VZOXI2VVdvVnl6QzAxNFNKRXRpVmRac3VDSS1maUxjQmhiRjdMaWZ4c05mTTVrX2twbHQ2ajJDSzdaN3hRaUlWbTFCcExMY2trMHI0MTZyU2hxbWhXckU?oc=5",
+   "source": "山陽新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T05:46:58.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "日本銀行が今年3回目となる利上げを行い、金利が1.5%になりました。これは37年ぶりの水準となる大きな動きです。物価や景気の状況を見ながら、金融政策の調整が進められています。",
+   "points": [
+    "日本銀行が今年3回目の利上げを実施",
+    "金利は1.5%となり37年ぶりの水準に"
+   ],
+   "why": "金利が上がると預金や借入金の利息が変わるため、私たちの家計管理にも大きく関係してきますね。",
+   "talk": "日銀が今年3回目の利上げをして、37年ぶりの水準になったってニュースで言ってたよ。",
+   "term": {
+    "word": "利上げ",
+    "meaning": "日銀が金利を高くすることによって、景気の過熱や物価の急激な上昇を抑えようとする政策のこと。"
+   },
+   "emoji": "📈"
+  },
+  {
+   "id": "2026-12-20-pm-22",
+   "category": "economy",
+   "categoryName": "経済",
+   "title": "日銀利上げ 奨学金負担増にがく然",
+   "link": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
+   "source": "Yahoo!ニュース",
+   "desc": "日銀が政策金利を１・５％程度へ引き上げることを決めた。利上げペースが一段と早まる中、住宅ローンや企業の借り入れだけでなく、日本学生支援機構が運営する有利子の奨学金にも影響が及んでいる。低金利時代に入",
+   "img": "",
+   "time": "2026-12-20T01:57:18.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "日銀が政策金利を1.5％程度へ引き上げることを決めました。これに伴い住宅ローンだけでなく、日本学生支援機構の利子つき奨学金の利率も上昇しています。金利が低い時期に進学した学生たちにとって、卒業後の返済額が想定より増えることになり、各地で不安が広がっています。奨学金の返済計画が崩れる心配も出ています。",
+   "points": [
+    "日銀の利上げで利子つき奨学金の利率が上がっている",
+    "低金利時に入学した学生の返済負担が想定以上に増加",
+    "貸与型奨学金には上限3％などのルールがある"
+   ],
+   "why": "子どもの進学で有利子の奨学金を借りている場合、将来の返済額が増える可能性があります。",
+   "talk": "日銀の利上げで、奨学金の利子も上がって返済が増えるって知ってた？",
+   "term": {
+    "word": "有利子の奨学金",
+    "meaning": "借りたお金を返すときに、元金だけでなく利息を上乗せして支払う仕組みのことです。"
+   },
+   "emoji": "🎓"
+  },
+  {
+   "id": "2026-12-20-pm-23",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "安倍元首相の銅像建立 台湾・台南",
+   "link": "https://news.yahoo.co.jp/pickup/6606945?source=rss",
+   "source": "Yahoo!ニュース",
+   "desc": "【台南時事】台湾南部・台南市山上区にある道教の廟（びょう）「広済宮」で20日、故安倍晋三元首相の銅像の除幕式が行われた。",
+   "img": "",
+   "time": "2026-12-20T06:58:51.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "台湾南部の台南市にある道教の廟「広済宮」で20日、亡くなった安倍晋三元首相の銅像の除幕式が行われました。台湾では、安倍氏は中国へのプレッシャーがある中で日本を支持してくれた政治家として記憶されています。台南は親日的な雰囲気が強く、これまでも民間同士の交流が政治のつながりを支えてきた地域です。",
+   "points": [
+    "台湾・台南市の廟で安倍元首相の銅像除幕式が開催された",
+    "台湾では中国に対して日本を支持した政治家として知られている",
+    "台南は親日色が強く民間交流が盛んな地域である"
+   ],
+   "why": "日本と台湾のこれまでの温かい民間交流のつながりを感じられますね。",
+   "talk": "台湾の台南に安倍元首相の銅像ができたってニュースで見たよ！",
+   "term": {
+    "word": "廟",
+    "meaning": "神様や亡くなった人をまつる建物のことです。"
+   },
+   "emoji": "🗽"
+  },
+  {
+   "id": "2026-12-20-pm-24",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "イスラエル新政権に大規模抗議デモ ネタニヤフ氏呼びかけ、43人負傷",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VTWdzcGlrRXdvcklsM2FMUUYtdGlzTVJoQlZFdjFMN0YzajM5RnVfd1A4bjRkVlYzcHZidXp1cW43VGVVVUwydGZGRTh4LVhpRlRwLXNwcjJkaWZSX1lBMWcxb1NoSkpyM0NwRw?oc=5",
+   "source": "日本経済新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T03:12:21.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "イスラエルの新政権に対して、大規模な抗議デモが発生しました。ネタニヤフ氏の呼びかけによって行われたこのデモでは、43人が負傷する事態となっています。",
+   "points": [
+    "イスラエルの新政権に対して大規模なデモが起きた",
+    "ネタニヤフ氏がデモを呼びかけた",
+    "デモにより43人が負傷した"
+   ],
+   "why": "遠い国の政情不安ですが、中東情勢の混乱は原油価格や身近な物価に影響することもあります。",
+   "talk": "イスラエルで新政権に対する大きなデモがあって、けが人も出たらしいね。",
+   "term": null,
+   "emoji": "🌍"
+  },
+  {
+   "id": "2026-12-20-pm-25",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "安保3文書改定 米が「補足声明」",
+   "link": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
+   "source": "Yahoo!ニュース",
+   "desc": "米国防総省の当局者は19日、日本の安全保障関連3文書の改定に対する「補足の声明」として、トランプ米政権が「同盟国とパートナー国が義務を果たすために防衛費を増額しなければならないと明確にしてきた」と強",
+   "img": "",
+   "time": "2026-12-20T11:23:41.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "米国防総省の当局者は19日、日本の安全保障関連3文書の改定に関して補足の声明を出しました。トランプ米政権が同盟国に防衛費の増額を求めてきたことを強調し、日本に対してもさらなる防衛費の引き上げを改めて念押ししました。米国防総省は防衛費を国内総生産の5％に引き上げるよう要求しています。",
+   "points": [
+    "米国防総省が日本の安保関連3文書改定への補足声明を発表した",
+    "トランプ米政権が同盟国へ防衛費の増額を求めてきたことを強調した",
+    "日本に対して防衛費のさらなる引き上げを改めて要求している"
+   ],
+   "why": "防衛費の増額は私たちの税金や国の予算の使い道に大きく関わる問題です。",
+   "talk": "アメリカが日本にさらなる防衛費の増額を求めているみたいだね。",
+   "term": {
+    "word": "国内総生産（GDP）",
+    "meaning": "国内で一定期間に生み出されたモノやサービスの付加価値の合計です。"
+   },
+   "emoji": "🛡️"
+  },
+  {
+   "id": "2026-12-20-pm-26",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "１７００人死傷のセルビア軍需工場爆発、「ロシアの破壊工作」と米情報機関が判断か…ロシア側は関与否定",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BTGx4b1U1YTc0QXJ5R0E3dVhuS3M0S0FPMmd0X3IwbFQzTHZ2ZlNadU5RbzJqRUJhQlFhMVpicXRGOUpMeWtjTzgzQWxpUm04QTBmNHZfdU5pb2tIWU5OLWVR?oc=5",
+   "source": "読売新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T10:56:17.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "セルビアにある軍需工場で1700人が死傷する大規模な爆発が起きました。アメリカの情報機関は、ロシアによる破壊工作の可能性があるとみているようです。一方で、ロシア側はこの爆発への関与を全面的に否定しています。真相の究明や今後の国際関係への影響が注目されます。",
+   "points": [
+    "セルビアの軍需工場で爆発が起き1700人が死傷",
+    "アメリカの情報機関はロシアの破壊工作と判断か",
+    "ロシア側は事件への関与を否定している状況"
+   ],
+   "why": "海外の大きな争いや事件は、世界情勢を不安定にして物価高などに影響することもあります。",
+   "talk": "セルビアの工場で大爆発があって、ロシアの仕業かもって言われてるらしいよ。",
+   "term": {
+    "word": "軍需工場",
+    "meaning": "戦争や防衛のために使う武器や弾薬などの道具を作る工場の事です。"
+   },
+   "emoji": "💥"
+  },
+  {
+   "id": "2026-12-20-pm-27",
+   "category": "world",
+   "categoryName": "国際",
+   "title": "アメリカ・バンス副大統領に“逆風” 政権支えてきたMAGA派大規模集会で激しいヤジ 「バンスはダメだ」年明けに次期大統領選出馬判断する考え示すが…（TBS NEWS DIG Powered by JNN）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzczEwb2F6cjZuMTc5S0JWWUw0NmUxN3JZSVNCakdzS1BiaXpPdDV3bHJJRVBieDZIZTUwVXRXS0VxcERySU9YRDVCcTcwQnMtY1lCclYzaTVBMF9CTlFvOVZHZ3lCbWN1Y3d4WUhOMmtUZVBQbVIxV3ZlcnFSckk?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T09:00:02.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "アメリカのバンス副大統領が、自身を支えてきた保守派の集会で厳しいヤジを飛ばされました。政権の要として活動してきましたが、最近は風当たりが強くなっているようです。バンス氏は年明けにも次期大統領選への出馬を判断する考えを示していますが、今後の動きが注目されています。",
+   "points": [
+    "アメリカのバンス副大統領が支持者集会で激しいヤジを受けた",
+    "政権を支えてきた保守派の間で風当たりが強くなっている",
+    "年明けにも次期大統領選への出馬を判断する考えを示している"
+   ],
+   "why": "アメリカの政治の動きは、日本の物価や為替にも影響するので気になるところですね。",
+   "talk": "アメリカのバンス副大統領、支持者の集会ですごいヤジを飛ばされちゃったらしいね。",
+   "term": {
+    "word": "MAGA派",
+    "meaning": "アメリカを再び偉大にしようというスローガンに賛同する、トランプ氏を支持する人たちのこと。"
+   },
+   "emoji": "🇺🇸"
+  },
+  {
+   "id": "2026-12-20-pm-28",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "東国原氏が一歩リード 現職河野氏が追う 宮崎県知事選情勢 共同通信調査",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hWFFEM0I2VEdBRUNGRjA4cHVGeUtnVzdibGdfRUJzRlM1dS01em55Qk1PSm1nU0RzdWNISXJ5ZzVTbG1WLVpfSUVvNEhBd0RxVW1wNU9yT21ndGlRU29kWVR4VE9VNHk5UE5HaGxfaDhRVEdRN2c?oc=5",
+   "source": "産経ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T09:21:18.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "共同通信社が実施した宮崎県知事選の情勢調査によると、東国原氏が一歩リードし、現職の河野氏がこれを激しく追う展開となっています。選挙戦は終盤に向けてさらに熱を帯びており、県民の関心が高まっています。今後の動向から目が離せない状況が続いています。",
+   "points": [
+    "東国原氏が一歩リードしている",
+    "現職の河野氏が懸命に追う展開",
+    "共同通信社が情勢調査を実施した"
+   ],
+   "why": "私たちが暮らす地域のリーダーを選ぶ選挙の動きは、今後の県政や生活に直接関わる大切なニュースです。",
+   "talk": "宮崎県知事選、東国原さんが一歩リードしていて河野さんが追っているらしいね。",
+   "term": {
+    "word": "情勢調査",
+    "meaning": "選挙などで、有権者の支持動向や候補者の優劣の勢いを調べること。"
+   },
+   "emoji": "🗳️"
+  },
+  {
+   "id": "2026-12-20-pm-29",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "＜佐賀県知事選2026＞データ分析 最終盤3日間、両候補はどこへ… 選挙カーの位置情報から各市町での滞在時間を集計",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11X0k0VG5VM1JlWDUxUVJQRWRNcEhRQlVZSkFUc0d0UHNDMWRvUVZNODhKUXlhS2pnbzlrWV9uSDRJakJzTUFleUE2RFZjQ0V5Wl9RNjdn?oc=5",
+   "source": "佐賀新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T23:00:00.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "佐賀県知事選の最終盤の3日間において、両候補がどこへ行きどれだけ滞在したのかを、選挙カーの位置情報を使って集計・分析しました。データを見ることで、候補者がどの地域に力を入れて選挙活動を行ったのかがハッキリとわかります。選挙戦の裏側を科学的に読み解く興味深い試みです。",
+   "points": [
+    "選挙カーの位置情報を集計して分析した",
+    "最終盤の3日間の候補者の動きがわかる",
+    "各市町での滞在時間の違いが判明した"
+   ],
+   "why": "候補者がどこを重視して回ったかを知ると、選挙の裏側や地域の課題が見えてきて面白いですね。",
+   "talk": "佐賀県知事選の選挙カーの位置情報を分析して、どこに長くいたかがわかるって面白いよね。",
+   "term": {
+    "word": "位置情報",
+    "meaning": "GPSなどを使って、人や物が今どこにいるのかを示す具体的な場所の情報。"
+   },
+   "emoji": "📍"
+  },
+  {
+   "id": "2026-12-20-pm-30",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "特定技能人材1万人を日本就労へ ウズベク移民庁長官、ロシア偏重の就労先を多角化",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1peTFYV2kwYXVXRk9GQUMyeUJVbGRLNkFjMEhDLTlEVjdmM2ZWUUFnSnlJeXEyeFpZa2pQZGgxbTRpNE9ncVhxRXlXLVVCUW9mU3hGdnhZcFVJUF8wUGJlSkJldGU5al9FMDR2NERwNkFTMUY0TFE?oc=5",
+   "source": "産経ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T07:19:32.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "ウズベキスタンの移民庁長官は、日本へ新たに1万人の特定技能人材を就労させる方針を明らかにしました。これまでロシアに偏っていた働き先を日本などへ多角化させる狙いがあります。日本国内の人手不足解消に向け、外国人材の受け入れがさらに進むことになりそうです。",
+   "points": [
+    "ウズベキスタンから1万人の人材を日本へ",
+    "ロシア偏重だった働き先を多角化させる",
+    "日本国内の人手不足解消への期待が高まる"
+   ],
+   "why": "私たちの身近な職場やお店でも、外国から来た人と一緒に働く機会がこれからもっと増えそうですね。",
+   "talk": "ウズベキスタンから日本へ1万人も働きに来るようになるって知ってた？",
+   "term": {
+    "word": "特定技能",
+    "meaning": "日本で人手不足が深刻な分野で働くために、一定の専門性と日本語能力を持つ人が取得できる在留資格。"
+   },
+   "emoji": "🌏"
+  },
+  {
+   "id": "2026-12-20-pm-31",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "社員寮３０年ぶり増加、交流促し人材育成・孤独や孤立感も軽減…他企業とのシェア型も好評",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DZlFaeFBtUGlia1hIOWtScF9vREVLQ3FWNmhJQmxfQXc0bnJQTmxrQzNRTVBMcnZITHpWVjMwbm9ueDBxc2pzTV9qTk1USmkzT1ZfdXIzTmRYOVZZRGtlb0k5cUprQQ?oc=5",
+   "source": "読売新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T06:13:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "企業の社員寮が30年ぶりに増加傾向にあります。社員同士の交流を促して人材を育成するだけでなく、孤独や孤立感を和らげる効果も期待されています。最近では、他企業と共同で利用するシェア型の社員寮も人気を集めています。",
+   "points": [
+    "企業の社員寮が30年ぶりに増加している",
+    "社員同士の交流や人材育成に役立っている",
+    "他企業とシェアするタイプも人気を集める"
+   ],
+   "why": "働き方の変化に伴い、若い世代の暮らしを支える福利厚生の形も時代に合わせて進化していますね。",
+   "talk": "最近、社員同士の交流のために社員寮を増やす会社が30年ぶりに増えているんだって。",
+   "term": {
+    "word": "福利厚生",
+    "meaning": "企業が従業員の生活を豊かにするために、給料以外に提供する住宅手当や施設などの様々なサポート。"
+   },
+   "emoji": "🏢"
+  },
+  {
+   "id": "2026-12-20-pm-32",
+   "category": "society",
+   "categoryName": "社会",
+   "title": "関東は平地でも大雪の恐れ 注意",
+   "link": "https://news.yahoo.co.jp/pickup/6606979?source=rss",
+   "source": "Yahoo!ニュース",
+   "desc": "月曜日の朝にかけて、関東では断続的に雪が降り、平地でも大雪のおそれがあります。朝は冷え込みも強まるため、積雪や路面の凍結に注意が必要です。交通機関に影響が出る可能性もあるため、時間に余裕をもっておく",
+   "img": "",
+   "time": "2026-12-20T10:55:56.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "月曜日の朝にかけて関東では断続的に雪が降り、平地でも大雪となるおそれがあります。朝の強い冷え込みによる積雪や路面の凍結に注意が必要です。交通機関への影響も予想されるため、時間に余裕を持って行動することが大切です。日中も平年を下回る厳しい寒さが続く見込みです。",
+   "points": [
+    "月曜朝にかけて関東の平地でも大雪の恐れ",
+    "積雪や路面凍結による交通機関への影響に注意",
+    "日中も平年を下回る厳しい寒さが続く予報"
+   ],
+   "why": "雪に慣れない関東での大雪や路面凍結は、通勤や子供の登校など毎日の生活や交通機関に大きな影響を与えます。",
+   "talk": "関東も月曜の朝にかけて平地で大雪になるかもしれないって。路面も凍りそうだから早めに家を出ないとだね。",
+   "term": {
+    "word": "南岸低気圧",
+    "meaning": "本州の南岸を進む低気圧で、冬場に太平洋側で大雪を降らせる原因になります。"
+   },
+   "emoji": "❄️"
+  },
+  {
+   "id": "2026-12-20-pm-33",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "そば粉に昆布・かつお節まで…年越しそばに値上げの波 「予約が静か」店主苦悩",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QNTdmdDBxOEpzZlBJVGxOeW5GcTVvTzlaTGk4MWRTNjJWWEZCZ3ZNMllkbHpJbXhRUm9Wck1xNGV0MURBVjhTOWtUZXJNSnFNQjlVemo0V2l5b28ydHlXaDIySDVBa0xDdVZLM3NrX0xHdw?oc=5",
+   "source": "テレ朝NEWS",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T03:57:00.000Z",
+   "buzz": 3,
+   "top": false,
+   "summary": "年末の風物詩である年越しそばにも値上げの波が押し寄せています。そば粉だけでなく、だしに欠かせない昆布やかつお節まで食材の価格が上がっているためです。お店側も値上げを余儀なくされており、例年に比べて予約の集まりが鈍いと頭を抱える店主も出ています。",
+   "points": [
+    "そば粉や昆布、かつお節など材料費が高騰",
+    "仕入れ値の上昇により年越しそばも値上げ傾向に",
+    "価格高騰の影響か、予約の動きが鈍く店主も苦悩"
+   ],
+   "why": "年末の恒例行事であるおそばまで値上がりすると、年末年始の家計のやりくりに響きますね。",
+   "talk": "今年の年越しそば、そば粉だけじゃなくておだしの材料まで値上がりしてるんだって。",
+   "term": null,
+   "emoji": "🥢"
+  },
+  {
+   "id": "2026-12-20-pm-34",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "クリスマスケーキ1200個を無料配布 子育て支援する協会が主催（テレビ朝日系（ANN））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92Q01sLWZaejU2Y1dGYzY0Y0JSQWV2bnN6SW1xWGl3NTE3NXNyVEN1OENJQmlNR0FPNW9RU2N5RjZDcGpGR0EtOXNqMjJFQlkyY2JleXo5QTNNV1dnZFNvRjBDVjUxb01xWnBDOF9FR2pUMS1pVWQ0cW9yZWFJV1U?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T09:46:31.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "子育て家庭を応援する協会が、クリスマスケーキ1200個を無料で配る取り組みを行いました。物価高などで家計の負担が増えるなか、子どもたちに笑顔を届けようと企画されたものです。受け取った家庭からは感謝や喜びの声が上がっています。",
+   "points": [
+    "子育て支援協会がクリスマスケーキ1200個を無料配布",
+    "物価高で苦しい子育て世帯に笑顔を届ける取り組み"
+   ],
+   "why": "物価が上がってイベント費用のやりくりも大変ななか、心温まる支援の動きです。",
+   "talk": "子育て世帯にクリスマスケーキを無料で配ってくれる支援があったらしいよ。",
+   "term": null,
+   "emoji": "🎂"
+  },
+  {
+   "id": "2026-12-20-pm-35",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "【遺族年金】厚生年金の平均月額は「8万5250円」、受給者は587万人に。厚労省の最新統計で見る5年間の変化（LIMO）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TVDU4N3Fvd1NZR0l3dmI2SVJfbG1XNGtXTV82ZkE2b2liMU02TFY4RTF4NVh2UVduMDRIbzdnWGRfWkV0aHBFY0ZpMmlJbmRQaC1lQjY2NzdKaUgzNGtJR3lJZ3o4UnlLbWp4bVNWSW1BNU1XUkw3RmxnZDBYQ0k?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T10:05:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "厚生労働省の最新データで、遺族厚生年金の受給者が約587万人にのぼり、受給額の平均は月額「8万5250円」であることがわかりました。5年間の変化をまとめた統計で明らかになったものです。万が一のときに家族へ支払われる年金ですが、実際の平均的な支給水準が数字として示されています。",
+   "points": [
+    "遺族厚生年金の受給者は約587万人",
+    "受給額の平均は月あたり「8万5250円」"
+   ],
+   "why": "万が一の備えとして気になる遺族年金の現実的な金額を知る目安になります。",
+   "talk": "遺族厚生年金ってもらえる平均が月に約8万5000円なんだって。知ってた？",
+   "term": {
+    "word": "遺族厚生年金",
+    "meaning": "会社員など厚生年金に入っていた人が亡くなったとき、遺族に支給される公的年金です。"
+   },
+   "emoji": "💰"
+  },
+  {
+   "id": "2026-12-20-pm-36",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "真冬の電気代が“1万7000円台→約4万5000円”に！？ブレーカーを落としても原因不明⇒最後に開けた納戸で、夫婦「うそでしょ！？」まさかの光景に衝撃",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RYnoteXNndWFxWk9LQ0RYTUozVlBYaU54LTlndzRic0tUemMxY3BFV25OaEk5RHZSbGNRa25lQzNZMHZtMHFZajNfMkJET0U1a2VIYg?oc=5",
+   "source": "www.hotosena.com",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T08:00:58.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "真冬のある家庭で、電気代が普段の約1万7000円から約4万5000円へと急上昇する出来事がありました。ブレーカーを落として調べても原因が分からず困り果てていましたが、最後に納戸の扉を開けたところ、驚きの光景を目にすることになりました。普段使わない場所で思わぬ電気の使いすぎが起きていたようです。冬場の電気代が高くなったときは、見落としがちな場所も確認が必要です。",
+   "points": [
+    "電気代が約1万7000円から約4万5000円に急増",
+    "ブレーカーで探しても原因が分からず苦戦した",
+    "納戸を開けてまさかの原因を発見した"
+   ],
+   "why": "冬の電気代の急な跳ね上がりは、普段見落としがちな部屋や場所にある家電が原因かもしれません。",
+   "talk": "真冬に電気代が普段の倍以上に跳ね上がって、納戸で原因が見つかった家があるらしいよ。",
+   "term": {
+    "word": "ブレーカー",
+    "meaning": "電気を使いすぎたり異常が起きたりしたときに、自動で電気を止める安全装置のことです。"
+   },
+   "emoji": "💡"
+  },
+  {
+   "id": "2026-12-20-pm-37",
+   "category": "life",
+   "categoryName": "くらし",
+   "title": "就業者半数以上に現金給付と首相 対象３千万人超、最大２・５万円",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WbEpxMDQ4OFZCYXZQcWRrYlo2WllEQnpsR0VwTHFxWl9JRzlieWVfVmdwM3QydmFKaVFIUk5icG9RZ0lfYVpXSDFqVnJBd2NTaVFMQ0NoMEtfdmtmVG53?oc=5",
+   "source": "山陽新聞",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T05:08:05.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "政府は、物価高への対策として、住民税が非課税の世帯などを中心に、就業者の半数以上にあたる3千万人を超える人を対象として現金給付を行う方針を固めました。支給額は1人あたり最大2万5千円となる見通しです。首相が検討を進めており、生活を支えるための支援として注目を集めています。",
+   "points": [
+    "対象者は3千万人超で、就業者の半数以上が該当します",
+    "支給額は1人あたり最大2万5千円となる見通しです",
+    "住民税非課税世帯などが中心に対象となります"
+   ],
+   "why": "私たちの家計にも直接関わる物価高対策の現金給付なので、対象になるのか気になりますね。",
+   "talk": "住民税が非課税の人たちを中心に、最大2万5千円の現金給付があるらしいよ。",
+   "term": {
+    "word": "住民税非課税世帯",
+    "meaning": "所得が少なく、市区町村に納める住民税がかからない世帯のことです。"
+   },
+   "emoji": "💴"
+  },
+  {
+   "id": "2026-12-20-pm-38",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "検索後の「ゼロクリック」7割超 グーグル、AI要約表示で上昇（共同通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10Wm1GUjIxakdDRU9BWmZhY0FWSGdDZHVxNi1VRG1kLS1jR1pRT2VfQ0MxVFdKUEhxWEZaRXpfblFWSUlVMVZPYk1DSDFHbXBDa3pCYUdNdmFWMFdXS19SRkpvbVg2dW0yNlgzeFNjTk1Oa3pXVy00Vlh6RFd4RXM?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T05:44:33.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "グーグルなどで調べ物をした後にウェブサイトを開かない「ゼロクリック」の割合が、7割を超えていることが分かりました。検索結果の画面の上にAIが作った要約が表示されるようになったことで、サイトを訪れなくても答えが分かる人が増えたためです。知りたいことがすぐに分かる一方で、情報を発信しているサイトの閲覧数が減ってしまうという影響も出ています。",
+   "points": [
+    "検索後にサイトを開かない人が7割以上に達した",
+    "AIが画面の上に要約を表示するようになった影響",
+    "すぐ答えが分かる反面、情報元サイトの閲覧が減る"
+   ],
+   "why": "スマホでの調べ物が手軽になる一方で、便利なお役立ちサイトなどが減ってしまう心配があります。",
+   "talk": "ネットで検索してもサイトを開かない人が7割超えなんだって。AIの要約で済んじゃうかららしいよ。",
+   "term": {
+    "word": "ゼロクリック",
+    "meaning": "検索結果の画面だけを見て、表示されたサイトのリンクを一度も押さずに調べるのを終えることです。"
+   },
+   "emoji": "🔍"
+  },
+  {
+   "id": "2026-12-20-pm-39",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "生活保護申請、5年で16％増 増加率30％超の政令市も",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QZXZPZDluUkMxYUcyazBSeXRpdXNhRFg4b1JFYWpZWGRERkJNLWVHR3h5QUkzc2VEcklCZnVmT0dsRlZETk9FZ2l6RQ?oc=5",
+   "source": "47NEWS",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T07:51:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "ここ5年間で、生活保護の申請件数が全国的に約16％増えていることがわかりました。物価の上昇や高齢化、コロナ禍による影響などが理由とされています。中には増加率が30％を超える大きな都市もあり、支援を必要とする人が増えています。今後は、生活に苦しむ人をどのように支えていくかが大きな課題となっています。",
+   "points": [
+    "生活保護の申請が5年で約16％増加した",
+    "物価高や高齢化、コロナの影響が主な要因",
+    "都市によっては30％以上増えたところもある"
+   ],
+   "why": "物価高が続く中、私たちの身近でも生活に困る人が増えている現状が分かります。",
+   "talk": "最近物価も上がってるし、生活保護の申請が5年で16％も増えたらしいよ。",
+   "term": {
+    "word": "生活保護",
+    "meaning": "生活に困っている人に対して、国が最低限の生活を保障し支援する制度のこと。"
+   },
+   "emoji": "📉"
+  },
+  {
+   "id": "2026-12-20-pm-40",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "【画像まとめ】シュレッダー細断文書を最新AIが20分で復元 米大学生が実験動画を公開",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORUNmeVY3WDk0UVl3TXF1VXpNVElhNzNBV3FyczhwS2RxZzV5U2Vwc24xQzBXZUtoVWdjazl5eHdMZHR0akd6YVc3cUxhUDRrOElBZVhXZURMREpqWTBlQjAyMVpZYzBvMHlsRU1ua3FRc2hnRlFhNXE5R3NTUG5waE5mOGFXZ3MwTEpmdVJtRHpUZnoxR1VhemRhNVUzX3psTHlVaUgteGhXSXNFREk4aFNfQ043SUVT?oc=5",
+   "source": "テレ朝NEWS",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-19T03:52:00.000Z",
+   "buzz": 2,
+   "top": false,
+   "summary": "アメリカの大学生が、シュレッダーで細かく切られた紙の文書を、最新のAIを使ってたった20分で復元する実験動画を公開しました。手作業だと膨大な時間がかかる作業ですが、AIの技術によってあっという間に元通りにできたそうです。この驚きの結果は、ネット上でも大きな話題となっています。",
+   "points": [
+    "シュレッダーで切られた文書をAIが復元した",
+    "復元にかかった時間はわずか20分",
+    "アメリカの大学生が実験動画を公開して話題に"
+   ],
+   "why": "AIの技術がここまで進歩していると知ると、身近なデータの扱い方にも関心が湧きますね。",
+   "talk": "シュレッダーで切った紙をAIが20分で元通り復元したんだって！すごすぎない？",
+   "term": {
+    "word": "AI",
+    "meaning": "人工知能のこと。人間の代わりに考えて作業を行うコンピューター技術です。"
+   },
+   "emoji": "🤖"
+  },
+  {
+   "id": "2026-12-20-pm-41",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "アメリカ商務省、日本企業3社を輸出規制リストに追加 先端半導体の流出に関与と判断（FNNプライムオンライン（フジテレビ系））",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rZlJVY3RMcVVDNVhzaFhVb0w0enVNTjFMWURwN28xSUdHVEdTLWNQam81Xzl1am15MV9haUJXNUtPZEd4VmlEV09DNFU2YS0xT08wTmdzUEFSZ1ZJUDJETGNUZm8xbmhPeXZfcVBiVnprN2hiQ0p3Z3ZINlZLQXM?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T04:36:24.000Z",
+   "buzz": 1,
+   "top": false
+  },
+  {
+   "id": "2026-12-20-pm-42",
+   "category": "business",
+   "categoryName": "ビジネス",
+   "title": "「普通は逆では」消費減税に反対した野党とメディアは大失敗 公約守って叩かれる高市首相 メディアウオッチ 皆川豪志",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxNDI5ZTVmWEktdjVFQzRaVjktUjZ4V0ZZNGN6NVpOWjRTT0x0S1J0QWttOUpiVUFIRTN2R0NhX05jcWYtYkVtUWlwMFpLWVJZS0wtaF9IOTRUa2pDRzRDMDV6NHlseF94SHA5TzNwNXQ1SE1laGc?oc=5",
+   "source": "産経ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T04:00:00.000Z",
+   "buzz": 1,
+   "top": false,
+   "summary": "産経ニュースのメディアウオッチで、消費減税に反対した野党やメディアの姿勢が疑問視されています。公約を守ろうとした高市首相が逆に叩かれる状況に対し、筆者は「普通は逆では」と指摘しています。消費減税をめぐる政治やメディアの動きについて報じた記事です。",
+   "points": [
+    "消費減税に反対した野党やメディアの姿勢に疑問が持たれている",
+    "公約を守った高市首相が叩かれるおかしな状況が起きた"
+   ],
+   "why": "私たちの生活に直結する税金の話題なので、政治やメディアがどう動いているのか気になりますよね。",
+   "talk": "公約を守った人が叩かれるなんて、なんだか変な感じがするよね。",
+   "term": {
+    "word": "メディアウオッチ",
+    "meaning": "テレビや新聞などの報道機関が、正しく公平な情報を伝えているか監視し、批評すること。"
+   },
+   "emoji": "📰"
+  },
+  {
+   "id": "2026-12-20-pm-43",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も（窓の杜）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SdFROVDZITEZsd3pnenZET0E5MTl6azhPSEJVZUtaSGhLdlozelJDVWdYVnl1X1VkX0Nia0d3TmdDV3RPWGxJVWpCQ3hxeHltV3FobmxDWTJZeVA5ZjZFVUZ0a0Z2UjdSZUpWdmZ0R01sT2tYS3Z1RmhyTlZtaG8?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T09:18:00.000Z",
+   "buzz": 2,
+   "top": false
+  },
+  {
+   "id": "2026-12-20-pm-44",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "記憶力が50代並みの80代女性は頭を使う趣味の時間ではなく種類が多かった",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkbW92Y2wyZXJlaEtWa016SmZwa2R5czFod19DazVXb1FxVm1HWVdRaDZxa0lieHl3YnRqUlpDT2VmYTVSNktZSzNsd1BtUXlxcHgyUTJEbk03SkE?oc=5",
+   "source": "ナゾロジー",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T08:30:00.000Z",
+   "buzz": 1,
+   "top": false
+  },
+  {
+   "id": "2026-12-20-pm-45",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "Nokiaに育てられ、折りたたみスマホが手放せなくなった25年 世界中で海外端末を追い続けた歩み：私とモバイルの25年（1/2 ページ） - ITmedia Mobile",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBibUJnWEtDaERyV0FVZ0U4NTJELThsVXE2YW9ITVJfZzFmQ255VmxtNFpVUWFyUHJSLWN3Qm82TkphbmZVTU45RVk1ZHZXNVJvWkhRQlVDRFhVaVdkbG5yeHFIbGlXSHBNR0YwVndVUdIBaEFVX3lxTE5IdzJhNUprQnJzV3JZR3BPMHptYV9zMzlwalc5VnRsZlVZMlUwZW9XM09JR2hEWHAwOHE4ZFdwSV93ODlYOTc0VHB4aDNlejhfTE1GSDV6dnM3eDA3QVlJUVprUXk5T25f?oc=5",
+   "source": "ITmedia",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T02:30:00.000Z",
+   "buzz": 1,
+   "top": false
+  },
+  {
+   "id": "2026-12-20-pm-46",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "録音しかできないスマートリング。数週間使ってみたら、むしろそれがよすぎた（ライフハッカー・ジャパン）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wN0JFZnN5SnRDQmdYUmg4aHJOOEdqNjlvdlB6Z05YdU9qc2NMN3RIWTJKbzBpeDdnNjBZZHFIUTdZVTdUQlN0WU1JOHZkMVNGRmREMXNMWXJ1OGxMTjAzTENPWjJVV0JzNEl3bm03YWEyQml4aDVzMnpXQmxLN1E?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T11:01:01.000Z",
+   "buzz": 0,
+   "top": false
+  },
+  {
+   "id": "2026-12-20-pm-47",
+   "category": "science",
+   "categoryName": "科学・IT",
+   "title": "北九州市“小学校横”データセンター計画 地域住民が建設中止訴え（KBC九州朝日放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44SnZLXzZNTlNTRFU5a1lMVjRLdE55SWQxQVNCV0lEYTJIbkEwMnJnQy12Sy00aUhkNmE4WVROR2I4OEJfTEVtcWpmOFlUSm9XODREV3lhWmh4SXhtcXRjbllEOWVRV2p0MmwzYW1obzkwQUtxTG9ucG1KR3ZvV3M?oc=5",
+   "source": "Yahoo!ニュース",
+   "desc": "",
+   "img": "",
+   "time": "2026-12-20T10:00:04.000Z",
+   "buzz": 0,
+   "top": false,
+   "summary": "北九州市の小学校のすぐ横でデータセンターの建設計画が進められており、地域の住民たちが建設の中止を訴えています。子どもたちの学びや生活の環境への影響を心配しているためです。住民の声を受け、今後の計画がどうなるのか注目が集まっています。",
+   "points": [
+    "小学校のすぐ横でデータセンターの建設計画がある",
+    "地域の住民が子どもたちの環境を心配し中止を訴えている"
+   ],
+   "why": "身近な地域で大きな建物ができるとき、私たちの生活環境や子どもの安全にどう影響するか気になりますよね。",
+   "talk": "北九州市の小学校の横にデータセンターができるみたいで、住民の人が心配して中止を訴えているんだってね。",
+   "term": {
+    "word": "データセンター",
+    "meaning": "インターネットのデータや大量の情報を保存するためのコンピューターがたくさん集められた施設のことです。"
+   },
+   "emoji": "🏫"
+  }
+ ]
+}
